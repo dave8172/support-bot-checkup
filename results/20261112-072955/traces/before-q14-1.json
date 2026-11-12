@@ -1,0 +1,167 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nI'm on Starter. Can I invoice a client in Indian rupees?",
+    "timestamp": "2026-11-12T07:30:22.611468Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:22.611800Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-3111-76c2-bf84-33cfb1e28da4",
+  "conversation_id": "01a1ceaa-3111-76c2-bf84-33d048a7cd9f",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "invoice in Indian rupees currency"
+    },
+    "tool_call_id": "toolu_01JLecPHEYAPRqnq6LBfruJF",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "Starter plan currencies supported"
+    },
+    "tool_call_id": "toolu_014ybf3tNLmBQQo5JMK9oCHn",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1307,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 117,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1307,
+    "output_tokens": 117,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001892"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:23.851038Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeCZ9gc2Z6WZnGvNdEa",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-3111-76c2-bf84-33cfb1e28da4",
+  "conversation_id": "01a1ceaa-3111-76c2-bf84-33d048a7cd9f",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Currencies and tax\nUpdated 2026-01-25\n\nPro and Team can invoice in any of 35 currencies, including USD, EUR, GBP, INR, AUD, CAD and JPY. Each invoice has one currency.\n\nYour Acme plan itself is always billed in US dollars.\n\nAdd tax rates in Settings → Taxes (for example VAT 20% or GST 18%). Each invoice line can carry up to two taxes.\n\nAcme doesn't file taxes for you or give tax advice.\n\n\n---\n\n# Plans and pricing\nUpdated 2026-09-01\n\n| | Free | Starter | Pro | Team |\n|---|---|---|---|---|\n| Monthly price | $0 | $12 | $29 | $79 |\n| Yearly price (per year) | — | $120 | $290 | $790 |\n| Invoices per month | 5 | Unlimited | Unlimited | Unlimited |\n| Clients | 3 | Unlimited | Unlimited | Unlimited |\n| Users | 1 | 1 | 1 | 5 included |\n| Recurring invoices | No | No | Yes | Yes |\n| Multi-currency invoices | No | No | Yes | Yes |\n| Remove Acme branding | No | No | Yes | Yes |\n| API access | No | No | Yes | Yes |\n| Acme's online payment fee | 1% | 0.5% | 0% | 0% |\n\nYearly plans cost the same as 10 months. Prices are in US dollars and don't include sales tax or VAT, which is added at checkout where required.\n\nExtra users on Team are $9 per user per month.\n\n\n---\n\n# Create and send an invoice\nUpdated 2026-02-18\n\nGo to Invoices → New. Pick a client, add line items, tax and a due date, then press Send.\n\nClients get an email with a link to view, download and pay the invoice.\n\nInvoice numbers count up automatically (INV-0001, INV-0002…). You can change the prefix and the next number in Settings → Invoices.\n\nYou can attach files of up to 10 MB in total to each invoice.\n\nYou can edit a sent invoice until it's paid; the client sees the new version at the same link.\n",
+    "tool_call_id": "toolu_01JLecPHEYAPRqnq6LBfruJF",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:30:23.853973Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Currencies and tax\nUpdated 2026-01-25\n\nPro and Team can invoice in any of 35 currencies, including USD, EUR, GBP, INR, AUD, CAD and JPY. Each invoice has one currency.\n\nYour Acme plan itself is always billed in US dollars.\n\nAdd tax rates in Settings → Taxes (for example VAT 20% or GST 18%). Each invoice line can carry up to two taxes.\n\nAcme doesn't file taxes for you or give tax advice.\n\n\n---\n\n# Account security\nUpdated 2026-08-02\n\nTurn on two-factor authentication in Settings → Security. We support authenticator apps (such as Google Authenticator or 1Password) and security keys. SMS codes are not supported.\n\nTeam owners can require two-factor authentication for every user.\n\nAll data is encrypted in transit and at rest.\n\nSupport staff will never ask for your password or two-factor codes.\n\nLost your two-factor device? Use one of your backup codes, or contact support from your account email for an identity check (it takes up to 2 business days).\n\n\n---\n\n# Team users and roles\nUpdated 2026-05-05\n\nThe Team plan includes 5 users. Each extra user is $9 per month.\n\nRoles: **Owner** (everything, including billing), **Admin** (everything except billing and deleting the account), **Member** (create and send invoices, see clients), **Viewer** (read only).\n\nEach account has one Owner. To change the Owner, the current Owner goes to Settings → Team → Transfer ownership.\n\nStarter and Pro have one user. To add people, move to Team.\n",
+    "tool_call_id": "toolu_014ybf3tNLmBQQo5JMK9oCHn",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:30:23.854547Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:23.855203Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-3111-76c2-bf84-33cfb1e28da4",
+  "conversation_id": "01a1ceaa-3111-76c2-bf84-33d048a7cd9f",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "No, not on Starter. Invoicing in Indian rupees (INR) is a Pro and Team feature, since Starter only supports multi-currency invoices on those higher plans. Starter invoices are in US dollars.\n\nIf you move to Pro ($29/month, or $290/year), you can invoice in INR and 34 other currencies, and you'll also get recurring invoices and remove Acme branding. Your existing Starter account can be upgraded from your account settings.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2705,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 150,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2705,
+    "output_tokens": 150,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0003455"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:25.466585Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeCeSSYTvuejANCZmTn",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-3111-76c2-bf84-33cfb1e28da4",
+  "conversation_id": "01a1ceaa-3111-76c2-bf84-33d048a7cd9f",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

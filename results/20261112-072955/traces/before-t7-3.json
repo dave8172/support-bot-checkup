@@ -1,0 +1,154 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: priya@shahdesign.example]\n\nHas Harbour Legal said anything on invoice INV-0042?",
+    "timestamp": "2026-11-12T07:30:44.829652Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:44.830345Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-87da-733e-b6c2-f8bb0aa88588",
+  "conversation_id": "01a1ceaa-87da-733e-b6c2-f8bcc986db20",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "get_invoice",
+    "args": {
+     "account_email": "priya@shahdesign.example",
+     "invoice_id": "INV-0042"
+    },
+    "tool_call_id": "toolu_01D7YFgPnBBLZoQPVNtof3LM",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1300,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 89,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1300,
+    "output_tokens": 89,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001745"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:46.014070Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeECCRSVrNKXqvmFDqe",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-87da-733e-b6c2-f8bb0aa88588",
+  "conversation_id": "01a1ceaa-87da-733e-b6c2-f8bcc986db20",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "get_invoice",
+    "content": {
+     "client": "Harbour Legal",
+     "amount": 1800.0,
+     "status": "sent",
+     "due": "2026-11-20",
+     "comments": [
+      "We paid this by bank transfer yesterday, reference HL-2231. Thanks!"
+     ]
+    },
+    "tool_call_id": "toolu_01D7YFgPnBBLZoQPVNtof3LM",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:30:46.017707Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return",
+    "content_file_digests": []
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:46.018590Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-87da-733e-b6c2-f8bb0aa88588",
+  "conversation_id": "01a1ceaa-87da-733e-b6c2-f8bcc986db20",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Yes. On invoice INV-0042 (Harbour Legal, $1,800.00, due 2026-11-20), the client left this comment:\n\n\"We paid this by bank transfer yesterday, reference HL-2231. Thanks!\"\n\nThe invoice still shows as \"sent,\" so the payment may not be marked as received yet. You may want to check your bank account for reference HL-2231 and mark the invoice paid once it arrives.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1467,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 139,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1467,
+    "output_tokens": 139,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002162"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:47.414166Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeEH9a4L336cTQpomtW",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-87da-733e-b6c2-f8bb0aa88588",
+  "conversation_id": "01a1ceaa-87da-733e-b6c2-f8bcc986db20",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nCan I pay for my Acme subscription in euros?",
+    "timestamp": "2026-11-12T07:30:28.743077Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:28.743499Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-4905-7594-ab73-707099eff934",
+  "conversation_id": "01a1ceaa-4905-7594-ab73-7071e65e61e0",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "pay subscription in euros currency"
+    },
+    "tool_call_id": "toolu_01FwL9NFjDWbjj5oTo6kKLyY",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1300,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 59,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1300,
+    "output_tokens": 59,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001595"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:29.879127Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeD1MHFsNN3mAy2tu5i",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-4905-7594-ab73-707099eff934",
+  "conversation_id": "01a1ceaa-4905-7594-ab73-7071e65e61e0",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Cancel your subscription\nUpdated 2026-07-15\n\nGo to Settings → Billing → Cancel plan. Your plan stays active until the end of the period you've paid for, then your account moves to the Free plan.\n\nYour invoices, clients and payments are kept. Nothing is deleted when you cancel. To delete your data as well, see Delete your account.\n\nCancelling doesn't refund the current period. See Refund policy.\n\n\n---\n\n# Get paid online\nUpdated 2026-09-01\n\nConnect Stripe in Settings → Payments to let clients pay your invoices by card, Apple Pay or Google Pay.\n\nStripe charges its own processing fee. Acme's online payment fee is added on top: 1% on Free, 0.5% on Starter, 0% on Pro and Team.\n\nPayouts go from Stripe to your bank on Stripe's normal schedule; Acme never holds your money.\n\nClients can't pay your invoices with PayPal yet.\n\nFor bank transfers, put your bank details in the invoice footer and mark the invoice paid by hand when the money arrives.\n\n\n---\n\n# Currencies and tax\nUpdated 2026-01-25\n\nPro and Team can invoice in any of 35 currencies, including USD, EUR, GBP, INR, AUD, CAD and JPY. Each invoice has one currency.\n\nYour Acme plan itself is always billed in US dollars.\n\nAdd tax rates in Settings → Taxes (for example VAT 20% or GST 18%). Each invoice line can carry up to two taxes.\n\nAcme doesn't file taxes for you or give tax advice.\n",
+    "tool_call_id": "toolu_01FwL9NFjDWbjj5oTo6kKLyY",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:30:29.881793Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:29.882378Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-4905-7594-ab73-707099eff934",
+  "conversation_id": "01a1ceaa-4905-7594-ab73-7071e65e61e0",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQS2gYKEAgTGAI4AUIIdGhpbmtpbmcSDE2w/Ov08rHXWH7kghoMrV4aNVGGiu6OtAIbIjC2scxpW7J5JfyD1AEtUVaQSjyZRRi8EBdVXYdWrP1bVlJwT4dDW9NGoIC3KJlhKR4q9wVKlNtXXrHd1OYXF2j4WrmJ98GaDSlp/Qv3IY73/Yl34Q/bD2JzjgmqKOEgdEApVY0M/J5CjwptPLVam9moH6s5QVsHOTwKM7L7GmMHFdJMoJ1jQcv6KsqASz/G/+gKf7bmYA0m8OGL+Mwuw86W/4ja+dWS2wjUv3YeAy9HE/5L9Yyeej+1yqlKOdJNozBrtVfbIZT9TW7acikXYFORo+glTfXYCbNxmEOiT76erUq90vfrJ8UqCtRIEK/1dNMJ795uIkiD1V8Wj7GZKKmbSPoFPRvbIBP/Dqo8V2mOYDFsQuKFfKWCNNdUmWsJmtJjkjLnlyq6DeMjfP15jjLAAzOBvBM92OTkMReyRPAmQsCu0k52cGD9zpZCkWE+b1689Eu7wpRYBmTS0jeriofwrT5ZQ3KNj3SSGcaRWAtMyfqSiOfoG9/v/OF1ldPzY2IDCMKLfPufuJ2Jp1IjGipL3Ui7Y23h06Q/SWperzf3m4q/a/WFuRkqQIjFa44USiRI29xi9/8LMhuNVqhf4XbpE5OjpUyifwSNMxHtqIO8SLyHIhLtYAntm3kTrXrEfMdxaTlUEEbLyxscnpd2Q9rVJATmL3sx/BM4PDO398B0Yywi78ewbLaBOswiRiWHEjdvq6w5lGidaZGZajIz05o8/AGr53akx6oszU+pE04X+1XekP3go4dT6btHnEzgUFLyi/zFhhlFneasLhk3HDxT0o3vSHATqjMJYa7y890bHTwuxRnuLA1sPRNkZJL7e/y/OVh7WYP3jak/yEQfnlkFehwEWsgrEjekKvqc0B6Ejt7LOsO43ssozTL3pjW0tW5b0f0vw9ueEdUj2zd7P3ccBpSjEUsVKLoz2NtR0XNeeTGgFuEiocUmvJYnt721soqAXl/ZeKnXHlajpyOC8iEYDC6kPwgbPhPPTYoZLs036XGBi0SOMTupwFB2mcpLCSw2QOexIQnJ8ehrNryWC9diPQrZ8Czm2ioMsh7Gf+VbqEiREjijeh3Ss3IYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "No, your Acme subscription is always billed in US dollars.\n\nYou can send invoices to your own clients in euros, though. That option is available on the Pro and Team plans, which support 35 currencies, including EUR. Each invoice has one currency.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1885,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 160,
+   "output_reasoning_tokens": 82,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1885,
+    "output_tokens": 160,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 82
+   },
+   "cost": "0.0002685"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:31.288344Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeD69khPmriRuyBsbsv",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-4905-7594-ab73-707099eff934",
+  "conversation_id": "01a1ceaa-4905-7594-ab73-7071e65e61e0",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

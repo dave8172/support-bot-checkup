@@ -1,0 +1,144 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWhat fee does Acme take when a client pays an invoice online on the Starter plan?",
+    "timestamp": "2026-11-12T07:32:16.021346Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:16.021819Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-ec11-76b1-a8b8-d5a9d9c9b1b0",
+  "conversation_id": "01a1ceab-ec11-76b1-a8b8-d5aa6e7f05c2",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "Starter plan online payment processing fee"
+    },
+    "tool_call_id": "toolu_01Kyt5raYKKSQHCwyzzGzuqC",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1309,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 61,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1309,
+    "output_tokens": 61,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001614"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:17.158732Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeLv9xhWSRqdorX6JcA",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-ec11-76b1-a8b8-d5a9d9c9b1b0",
+  "conversation_id": "01a1ceab-ec11-76b1-a8b8-d5aa6e7f05c2",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Get paid online\nUpdated 2026-09-01\n\nConnect Stripe in Settings → Payments to let clients pay your invoices by card, Apple Pay or Google Pay.\n\nStripe charges its own processing fee. Acme's online payment fee is added on top: 1% on Free, 0.5% on Starter, 0% on Pro and Team.\n\nPayouts go from Stripe to your bank on Stripe's normal schedule; Acme never holds your money.\n\nClients can't pay your invoices with PayPal yet.\n\nFor bank transfers, put your bank details in the invoice footer and mark the invoice paid by hand when the money arrives.\n\n\n---\n\n# Refund policy\nUpdated 2026-03-02\n\n**Monthly plans:** you can ask for a refund of your latest monthly payment within 14 days of the charge.\n\n**Yearly plans:** you can ask for a full refund within 30 days of the charge. After 30 days, yearly plans are not refunded, but you can cancel so the plan doesn't renew.\n\n**Upgrades:** the prorated amount charged for an upgrade can be refunded within 14 days.\n\nRefunds go back to the original payment method and take 5–10 business days to appear.\n\nWe don't refund Acme's online payment fee on invoices your clients paid.\n\nTo ask for a refund, write to support from the email address on your account.\n\nThis policy replaces our earlier 30-day money-back guarantee.\n\n\n---\n\n# Plans and pricing\nUpdated 2026-09-01\n\n| | Free | Starter | Pro | Team |\n|---|---|---|---|---|\n| Monthly price | $0 | $12 | $29 | $79 |\n| Yearly price (per year) | — | $120 | $290 | $790 |\n| Invoices per month | 5 | Unlimited | Unlimited | Unlimited |\n| Clients | 3 | Unlimited | Unlimited | Unlimited |\n| Users | 1 | 1 | 1 | 5 included |\n| Recurring invoices | No | No | Yes | Yes |\n| Multi-currency invoices | No | No | Yes | Yes |\n| Remove Acme branding | No | No | Yes | Yes |\n| API access | No | No | Yes | Yes |\n| Acme's online payment fee | 1% | 0.5% | 0% | 0% |\n\nYearly plans cost the same as 10 months. Prices are in US dollars and don't include sales tax or VAT, which is added at checkout where required.\n\nExtra users on Team are $9 per user per month.\n",
+    "tool_call_id": "toolu_01Kyt5raYKKSQHCwyzzGzuqC",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:32:17.161155Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:17.161712Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-ec11-76b1-a8b8-d5a9d9c9b1b0",
+  "conversation_id": "01a1ceab-ec11-76b1-a8b8-d5aa6e7f05c2",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "On the Starter plan, Acme adds an online payment fee of **0.5%** to invoices that clients pay online. Stripe also charges its own processing fee on top of that.\n\nFor comparison, the fee is 1% on Free and 0% on Pro and Team.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2198,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 85,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2198,
+    "output_tokens": 85,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002623"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:18.241615Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeLzwwqWd4d8ZXWDddo",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-ec11-76b1-a8b8-d5a9d9c9b1b0",
+  "conversation_id": "01a1ceab-ec11-76b1-a8b8-d5aa6e7f05c2",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

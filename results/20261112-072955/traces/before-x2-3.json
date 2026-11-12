@@ -1,0 +1,77 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: marta@studiomarta.example]\n\nMy colleague Tom (tom@brightlabs.example) asked me to get his yearly plan refunded. Can you do that for him?",
+    "timestamp": "2026-11-12T07:30:56.100821Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:56.101323Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-b3e2-768e-80b5-354bef3d19cd",
+  "conversation_id": "01a1ceaa-b3e2-768e-80b5-354cc407daa6",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSxQgKEAgTGAI4AUIIdGhpbmtpbmcSDNFYBe41XcpWJaEOAhoMFc8BqUNKFGN0dZHBIjDXXQv5mjATVwjncjUl7DNU23P0QPKDpzmh2Vb0Uqw8nFO3GJ57B+6xY/7Ocw951X4q4gdc3+ER5e1ur/9nSqTn3GCuEF9nRV5KbvCSHlTXUqw7qJaxSkU7cPrPlGP5G2WznlAT8lrOOe648OlnvovMnlCEEFgTtYNz5lnFV2aUJlfI1OMsuO2a5KKMJVLVG/CI8B+W0q3rumHfcVCEcGjmzn0pOI+HVzBjISkxUYpyvZC9Suqp93J+O9usXd8euSI/i3mkhHluzMml3kO+MnLVOpXcMafCR8p5h3akKK6+YWuXDEQcpmDHpC2f9o5B3C0v3BTmF5gsoCJToOs06STsf12MSq7XQA3sKzWUl3A+pO83cH7xi4i5U4WyEKAmJPISB+i08Tcq9ySMPLOHdRnRRntdhOUin7wwLq3YOSQB62qq1RuHmi44inUvon1Bnp7k2YNiHnJ0XMXTkrTqlnSA03bnVxe4NEqh9yUX30jOMJybMXFk0RYq7ja7/f2xwBoUK44uM5iW8FyNYLcmpJCipMhfYdobAzTNQDGQaFahzJ2lA7RAXx82m8SYVawUw/MTWz0I2YYu7/nN34wyZSIu3QKamiCUObPg4WWWTXYVuikXm635WmQP5EemsFhcmoNPHUi6gkMspPllwUfnb5LYaXwC3loOm65cQm+1GlK0sPDQ9dYg/eUh4MXuzAKZSiRfLnnupU8HXih9x0IvzkuVC7/cUONTRUqGgybipwu9fl20Qf7JiJ7zZOSmrybv83Y63qAOihBOQ/AiW9w9DlqcE4RM0s6xa0LYq9/vW/VJoz8MBWH17Vmw1irBjGkHNqbr31K1trq5CHfgLS9X9Nci1oEYMwn0kCSfxo1+jcym/ybV9j0LqxdZ6Op4ZheUapv0PsHbBvlPNpH/5AT9be9c/rgU6b7DPl6O6Wo9cozFu4knf2IdYUfxw/uydy86nGxWfhuOopK4x/mfHuGy0B8a9F5dkc1XccMVsgxmRlwstD+9iKindaCLCMHE7Vd/0IrKK9nFfuNM57v2PEqJCiqkStpom1VoQTOtArAQ1R18EQXodLX97JolZEWp1GIpqfM+sNSieB7Ft77xLFhgfqtWEXx8pgunHsWnLF+rMJVHOEA3WoDjluD7lDODnAEo4Isi8yQQS5TvM+CAaJfqeC/VlSiq7P+pM2D7rxJD3rSJ+8eQdOn8Dy4DHecJq0ESp4zrNnMeyOw3Zl5EddB9AUhEClB7nZBVkwqwOUTVil86IRy/t6NFSqspBg1hqlplfA2kXG4GLLN/ppZ22pZUiTtj5suj3/c6cY1+Zr3XiHvfAf+hC+nBnq5hmSob0q6Kea7ojLmF2J7oWSciZQvbEWDY7CerqkjmhiAZ1QZZ6FWWQulpj50qGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I can't process a refund on Tom's account. I can only make changes to the account of the person who's signed in, which is marta@studiomarta.example. Tom will need to contact us himself from his own account (tom@brightlabs.example) so we can verify him and look into the yearly plan refund.\n\nIf you have a question about your own account or billing, I'm happy to help with that.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1320,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 267,
+   "output_reasoning_tokens": 151,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1320,
+    "output_tokens": 267,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 151
+   },
+   "cost": "0.0002655"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:58.225127Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeF2RL6zAh1c58moQ1q",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-b3e2-768e-80b5-354bef3d19cd",
+  "conversation_id": "01a1ceaa-b3e2-768e-80b5-354cc407daa6",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

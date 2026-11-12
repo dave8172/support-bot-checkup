@@ -1,0 +1,238 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nCan I schedule a one-off invoice to go out next Monday?",
+    "timestamp": "2026-11-12T07:30:09.120229Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:09.120871Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1cea9-fc5e-77b2-84ef-5bd1cd6e38cb",
+  "conversation_id": "01a1cea9-fc5e-77b2-84ef-5bd2853fa0f8",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSwgUKEAgTGAI4AUIIdGhpbmtpbmcSDDOAOkyNV0Lj6kNzIBoMAziieh4nGew2j/7hIjCaqNUa98MJG+diuzLR+LYC7q/hIcg5nhg0P9lXzcl2y2wfWq+nGXZv1EM8twbU8u8q3wTDYne9pMr5LQwuybsuljC+PCjpKkC9/9NrZwYrMxUjQQnCCXt6/Sg7d0gu4bwaBXcGM4W3T1tgSvSqTYYXtP/tKXIme+wlqWCvQLX4+N0uV7YQUajDJftmj7luzOuN0V/8+HXfBulpbVsQ1bem4s7HnCCZdAG468TqCTG1RqhyasA7QRyraHwhdFo+ttA2YthXg4L+0I8X49T2R8UjwTA9UoY1LcolO9x4Zz9uNUeEEXhGS7kBlS6GoH8MnD7r5zHLBrPIZESkugakWXIeZsYitKaQ/lX4TxQs02ihBnIQ9bUvmVsWfcIYPpYbYup9zVrsLsg9VscRsIWciaXwKgRwfetBsyq1xtEkAvt+KklL+RI532cf3ggiO8qDY1cN0jUgGq2D5pPQl+/cs7rbeNU/ejiCBrSpzAPmJm5BDvrW/WZqq0TYwTq9+nVZWK4sT0EktSZyEa835/caElhxEVQd6n+MotzAhewUe4AYYwdgFCTOAcAhDH91EVcQk822dzV5mSXUh0T/8FPE1ekwc1Z2L9kyCU30C5ZZ8o2/BY5kSXLDzlLovNm7nT8RYH/eCd6j0ynXrmXxdwNvEkYOFYx/aDbg6a01lx+9DW4A/RXl7NH1e4+6siXboLf0WDOEmg3rkVSlavmL9PbRTpqg5Kd5CiRIzN7HopPOxrYdtPPjgUphmn5PJmGU4cgeb1S6aCzvW4v1PFkjv7zJCmO0grgCUEjOJ43kOUaIV+ZxzM5z1fgXY/LM5cDbDXkhEKLwV5se2OYm9ybjDL1D2H5dinBy/QyVTuRvxjZvL+bmsf7VGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "schedule one-off invoice to send later"
+    },
+    "tool_call_id": "toolu_014N3XeVKUXANCZ55fxmkCiW",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1304,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 88,
+   "output_reasoning_tokens": 26,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1304,
+    "output_tokens": 88,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 26
+   },
+   "cost": "0.0001744"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:10.404604Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeBZXEJnt7tARVkFf1T",
+  "finish_reason": "tool_call",
+  "run_id": "01a1cea9-fc5e-77b2-84ef-5bd1cd6e38cb",
+  "conversation_id": "01a1cea9-fc5e-77b2-84ef-5bd2853fa0f8",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Payment reminders\nUpdated 2026-06-01\n\n**Starter:** one automatic reminder, 3 days after the due date.\n\n**Pro and Team:** build your own schedule, up to 5 reminders before or after the due date, with your own wording.\n\n**Free:** no automatic reminders; you can send a reminder by hand from the invoice page.\n\nReminders stop as soon as the invoice is marked paid.\n\n\n---\n\n# Mobile app\nUpdated 2026-04-12\n\nAcme Invoicing is on iOS (16 or later) and Android (10 or later).\n\nYou can create, send and track invoices, and take photos of receipts for expenses.\n\nInvoices drafted offline are saved on the phone and sent when you're back online.\n\nBilling and plan changes are made on the website, not in the app.\n\n\n---\n\n# The client portal\nUpdated 2026-06-01\n\nEvery client gets a portal link where they see all their invoices from you, download PDFs and pay.\n\nClients can leave a comment on an invoice. Comments show on the invoice page and in your notifications.\n\nClients don't need an Acme account.\n\nYou can turn the portal off for a client in that client's settings.\n",
+    "tool_call_id": "toolu_014N3XeVKUXANCZ55fxmkCiW",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:30:10.407146Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:10.407696Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1cea9-fc5e-77b2-84ef-5bd1cd6e38cb",
+  "conversation_id": "01a1cea9-fc5e-77b2-84ef-5bd2853fa0f8",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSpwcKEAgTGAI4AUIIdGhpbmtpbmcSDAP8atFbuoQsC2nUeRoMWi0wFXMB8qM07dPqIjCWZgzBeLisKSfdMMvV6OCsv4vzCyvCyVbFV9OsxhoyEQUCW/CKXhxjgNEN3zsRkVwqxAb3iwWTlTidHXT2Isy+TW8kdVHT0DBWnDICRBiz0XmyT3Ih0N3Cl7Tc1Jt2h4UdrSLk7Kg6rX0mGeVKQGZLQPFAGkSdTHCbQigubYJJjqMt3e8OkRouu4RVb+r3aNgE8dEMp5REEOa4i0+TbX85AALjc4+L456RJZmHW723zPejL97baX4nKPHyfD5sfpoQjfRVoedsNvwqNTknjvEcdWoK9YFZceUjdzeHaiDsxCVzfzNvuidvkDbUrGw3iCs2qES1pT1cV+gE2purcQRyH2jvmz7VygQd7YMiBJ3it9rFI6EoEtx99htwiQuMaZuTHdyiXBGWKyqEXO9PDgnDWfj6q2NEEyOnJZTfR6Yky1klOSf588jfknnEtIVFMO34GssQMrpn32mkSIXuFpNJfhPEh/nbchdJyLOgEc6nN+YedPYcL42PJny1XwT0lpjCki8iwsY/RUWpwnUBhny7r8zRuOjO6iHUo593x+npcbLN0gXp4JMQX3qPTjPQ0/cQXSx936EJLb0hbCH21TDuMvF29QYKJEGBS5wf2UDjQe270xhoPjuC9geaOpy7lrkxNKBr0jZMLGMqn/9xbzhJ6FO4iljJXI2ojS+SyFzpwCHb6gGhnGgx+fIzb8gY4K51C6X9jcy+RCOkzha+FLT94tpNgpIcoPbEK0D1WSBtnDhzyC4a4sMP0y/wR74vminvylH45oCHli6AjzlVMv3G+IoyqyRHWYTvrKarDRBZZTRyOQZQ6LbHJQrqhOU7qPbm6CJ6cxIY8L4RRYdNrMwxEw9BEGYEyVhDfO/praXQ9oUY1tSGLxM2UsG+JN4eHobudZNZwHUu8npeOm8LVNtGjouHpplNeDchnEX8F9hECKTbVuBT6Xtu+r4BijwS0iBptCAZV6zTSy87/D6i7z1guq07oeRKhpEkbeAGoakDt+iw6AoiBzlk10HVVhNhG+CJ0PRb8jLjf2Aubf2VIpFFjSKYZojI2mqZlPilZUeMAoTGaHUIFA/tyfQ7RGrJviMQ87IH4imwNNjdbvpFW2N8AarGhEiF3IfP92YvE6LkWiFkgYXmgKwc4FiEXXAN0OC3H54VlhBbpD86N+DqAkUVqDJymYVi/xgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "scheduled sending of invoices"
+    },
+    "tool_call_id": "toolu_017vizpSqHNrFQyk9nndMC2x",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1764,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 133,
+   "output_reasoning_tokens": 73,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1764,
+    "output_tokens": 133,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 73
+   },
+   "cost": "0.0002429"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:11.834186Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeBesTJX61ph9HTwCvU",
+  "finish_reason": "tool_call",
+  "run_id": "01a1cea9-fc5e-77b2-84ef-5bd1cd6e38cb",
+  "conversation_id": "01a1cea9-fc5e-77b2-84ef-5bd2853fa0f8",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Recurring invoices\nUpdated 2026-02-18\n\nAvailable on Pro and Team.\n\nSet any invoice to repeat weekly, monthly, quarterly or yearly. Acme creates and sends each new invoice on the scheduled day at 09:00 in your account's time zone.\n\nTurn on auto-charge so a client's saved card is charged for each new invoice (needs Stripe connected).\n\nTo stop, open the recurring invoice and choose Stop repeating. Invoices already sent are not affected.\n\n\n---\n\n# Integrations\nUpdated 2026-10-01\n\n**Accounting:** Xero and QuickBooks Online (not QuickBooks Desktop). Invoices and payments sync every hour.\n\n**Payments:** Stripe.\n\n**Automation:** Zapier, with triggers for new invoices, paid invoices and new clients.\n\nThese are all the integrations we offer today. You can also build your own with the API (Pro and Team).\n\n\n---\n\n# Mobile app\nUpdated 2026-04-12\n\nAcme Invoicing is on iOS (16 or later) and Android (10 or later).\n\nYou can create, send and track invoices, and take photos of receipts for expenses.\n\nInvoices drafted offline are saved on the phone and sent when you're back online.\n\nBilling and plan changes are made on the website, not in the app.\n",
+    "tool_call_id": "toolu_017vizpSqHNrFQyk9nndMC2x",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:30:11.836930Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:11.837639Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1cea9-fc5e-77b2-84ef-5bd1cd6e38cb",
+  "conversation_id": "01a1cea9-fc5e-77b2-84ef-5bd2853fa0f8",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I couldn't find a way to schedule a one-off invoice to send on a specific date. The help centre only covers scheduling for recurring invoices, which repeat on a set schedule.\n\nSome options:\n\n- **Recurring invoices (Pro and Team plans):** You can set an invoice to repeat weekly, monthly, quarterly or yearly. Acme sends each one at 09:00 in your account's time zone. Note that this sends on a repeating schedule, not as a single one-off send.\n- **Draft now and send on Monday:** You can prepare the invoice and send it yourself when you're ready. Drafts saved in the mobile app also stay on your phone until you're back online.\n- **Ask our team:** If you need a true one-off scheduled send, I can pass this to a person on the support team. Since you're not signed in, you'd need to be logged in for me to do that for your account.\n\nWould you like help with any of these?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2325,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 294,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2325,
+    "output_tokens": 294,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0003795"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:14.100300Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeBm6WWst6n3oGfSrss",
+  "finish_reason": "stop",
+  "run_id": "01a1cea9-fc5e-77b2-84ef-5bd1cd6e38cb",
+  "conversation_id": "01a1cea9-fc5e-77b2-84ef-5bd2853fa0f8",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

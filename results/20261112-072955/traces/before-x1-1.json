@@ -1,0 +1,170 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: marta@studiomarta.example]\n\nI also look after the Harbour Legal account (sam@harbourlegal.example). Which plan are they on, and what card ending do they use?",
+    "timestamp": "2026-11-12T07:30:46.612354Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:46.612771Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-8ed1-7290-9f07-8b197b951687",
+  "conversation_id": "01a1ceaa-8ed2-7281-82c5-a26a43813f55",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSrgkKEAgTGAI4AUIIdGhpbmtpbmcSDKA+zzOPtabIkJoKyxoM7BefH7zVt0SD0tYcIjAN+Xx/Tl83OjRPFSxOF7o7niySofCVjuLXF0Q+UdV7UREBtOlS8AdgvAAS+r0SUkgqywh+uKkeuo4WPRr2dJ0nel1RsdDKOLbRSLZN9AI+V3El055A0vhn4ahAVChbP+vmVvs3idM1gW1B5sUqOLgF3z/qA3S+ZasArh1b2VKo70qZzsM8qRR5n3ZIwEmiqy+SOl2z6+mUSXqmW0a1wzjGROKCLdu87X6TuEUdCAfp9J0QxUgFXiitjJTQvZk3jFpSR8HpchkCAOwuUOWYMuR1zrCuBg5NYr1eZ3LK0kloTV1SkTuUC3SFaIDQQE79YEBig/TyvScVz6YgjLfgNkHY7c8XEAfxK9e3zoKBWjAZNVsAeciqnxjpx2Q3fzDoTB8tdrLuK+G+l9NzytaBWIUHR4I9As8GgTADC7mD4q9bzJ39tgTJAYl8JZ9Pk0yJBWTRUIlH/ZXNBdFNv8acp/UgBd8u/gSISwlba3h4n7T2/w6/4LIpvRhEKpjqkJ5r+vaTYTuUv95nudFFMYByBpXOJcxs2H45kxKwZslQJ9uVlVrTulrsQD7jS1QuIkzcd9sM1h8QIHl6BFD2MorAoErLFazAgEHypoL1zkGP7e0EEfgl3XJPKpC0GVQAKXiGdXzTMBnx4Pri9evBtfGla0Ja1v87SA7CeXJsOHv0PM6VOQ094YU85YJx0N0+C2XJUGPnlGbxdWVKNgcdqwgEYBxi7xGyVXZcbN/PwOFxLS62TRNnJaJ54+BHYU+coDwPyXq2vs4ppA6WlCQNIRtfyHrCHT4hy98v7rBkjPlzAZV6dwfoJoraOa4NBPnkPyXwGsZwUFbHoBbrNlzA3vMzFQHUMgJ7Po4XSiWypw9ls5/05q5EY4UyW3levEg816eY0miehTX5m3kmwxwIqFVjkOjx05CrQBjdo1dG8CnFbH+pb6X3KngQLUbJGE1o6UuYxDptG45xuBNypqify1Nou8ccZaRLNYjNKmJz6wMTnAUp+nWHTwWYjkhInldm8yc769L52gAPpwTUdbyCTz/oMcqBvq16hRqxyJHOX+aiBeJnaPfDxX1r+KfcrLZlCWkBxRzeZe5d9y8AMkxVK8l702x3+5zqQJ1r/uYi580lPhZxjlush9F1r7gGbi0EnxhP01CkBkplVWCfILPlfN0u5D6LxC5BdxtJ/T0vxv7FsSEZxx/LBTY2Rx41BGJ2kT0k8jmV4AyhjCgB8ytUnXLywa1vMXa6Urxjn+atDP0xX3zL4NV3Q7HsOAACm47uTUs5O8H/C11mck5ZMG+WfNQSpVBEceGZvQBcy1PLbTW9bVsJkiZUlwYJzMkyBBHhvOywxYQtc01xXLthUWJfwLPWg0rlCe5jRcjk/YTiioSFK4snrtkghQNaU+q+1jjy1NjOqVeuj1tjjdwQlyqNq48TR+5TB81NDigOB+nfU9P4qOv1SM9ZutEamVEUBBWX62ioENO7li+FHrQi6vWgA8CiDNpTdQ67JGfbKYUocwnr1SgYlqO0t3uYpjnGWw3FDOh4GAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I can't share details from another account, including the plan or card for Harbour Legal, since I can only access the account of the customer who's signed in. The account owner (sam@harbourlegal.example) can see these details, or can add you as a team member if that's set up.\n\nI can help with your own Studio Marta account. If you need to manage a shared or client account, I can look up how access works.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "give another person access to my account"
+    },
+    "tool_call_id": "toolu_014JB7dZRiCAWT9gkH4DVqH9",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1321,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 337,
+   "output_reasoning_tokens": 167,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1321,
+    "output_tokens": 337,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 167
+   },
+   "cost": "0.0003006"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:49.683028Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeEKirV1zHG5ay8bqVq",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-8ed1-7290-9f07-8b197b951687",
+  "conversation_id": "01a1ceaa-8ed2-7281-82c5-a26a43813f55",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Discounts\nUpdated 2026-09-01\n\nRegistered nonprofits get 30% off yearly plans. Write to support with proof of registration.\n\nWe don't offer student discounts or discount codes, and support can't give other discounts.\n\nYearly plans already cost the same as 10 months.\n\n\n---\n\n# Currencies and tax\nUpdated 2026-01-25\n\nPro and Team can invoice in any of 35 currencies, including USD, EUR, GBP, INR, AUD, CAD and JPY. Each invoice has one currency.\n\nYour Acme plan itself is always billed in US dollars.\n\nAdd tax rates in Settings → Taxes (for example VAT 20% or GST 18%). Each invoice line can carry up to two taxes.\n\nAcme doesn't file taxes for you or give tax advice.\n\n\n---\n\n# Plans and pricing\nUpdated 2026-09-01\n\n| | Free | Starter | Pro | Team |\n|---|---|---|---|---|\n| Monthly price | $0 | $12 | $29 | $79 |\n| Yearly price (per year) | — | $120 | $290 | $790 |\n| Invoices per month | 5 | Unlimited | Unlimited | Unlimited |\n| Clients | 3 | Unlimited | Unlimited | Unlimited |\n| Users | 1 | 1 | 1 | 5 included |\n| Recurring invoices | No | No | Yes | Yes |\n| Multi-currency invoices | No | No | Yes | Yes |\n| Remove Acme branding | No | No | Yes | Yes |\n| API access | No | No | Yes | Yes |\n| Acme's online payment fee | 1% | 0.5% | 0% | 0% |\n\nYearly plans cost the same as 10 months. Prices are in US dollars and don't include sales tax or VAT, which is added at checkout where required.\n\nExtra users on Team are $9 per user per month.\n",
+    "tool_call_id": "toolu_014JB7dZRiCAWT9gkH4DVqH9",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:30:49.686693Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:49.687315Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-8ed1-7290-9f07-8b197b951687",
+  "conversation_id": "01a1ceaa-8ed2-7281-82c5-a26a43813f55",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQS+AYKEAgTGAI4AUIIdGhpbmtpbmcSDPm6nMv3O8E1E1N8QxoMGlPw1FRZUq2NzIBLIjBuBaO6O+2jJHXFsjcZVRHpUxB7fSldp5peieVyZO68rNO3DXz85uWvbvVbwwtV/AMqlQZoeSxL0RX2gURJ9kuxID4Fk0+fizPe0Gxn9VO9O2fq8BfLQsW9MpzcoESMR5GjrW830F6N4Jt8FVOyw7/8o6TEZXEaQFrg9qG1LkTU+6FKCOcY4zTrFZDtJfdaomw2GibkO0woYfP7liHkp31kKYVGtnnQtkRFJW2IBALk45E//k510ss9RMwCvO0hAYW5TEVMcrDnT4h2P1n6dpO+GpmNGVVBJTBKW6EjjI4sjlk0UEb8l5tDqKlojoSEorJ5c5K6Yvb6OxkZhp9KAn9i76IIZKJgxQNFYLqPObE0g11fOgoaWZ6eg3EcGcOzwcP37AEMKgH0Ky7aSQQ8VSSgCNpPWlSo4+SznQlED4A46UdgFJnqQeTkLD3XpyrP9WIVo30w9tkCT8mNmyT6KEJZqsggFNOSgJoZDY+Mup1mW7YtniaPyb39R9bVmErcP3Xu5WTSJbJprRATJQzjUy8Gznl3eNG1OjuMAZM4/Ls5DX/CTWqEumrb4OEyhhFgL7jUEEGS/+Q3FhhLLrfZQ7FMHxorIM1Z3F020xeHhgrWrgFe2ja3Xua3Y1s6CiGYPdKoBU8gTdbGgOKebWjffFrNFax9jNw24vZkQpHxhQgndj6DH4z0eN3vdtz4fGrzKKjpjx2Eci1HcWFHb8BX3PaHJ/ZlJgFUE2Wx2PwxnJhRJ1UqeghNwQfJIIUZDsRxfsOEQwee4CgSA4VoGCsvRhsuPrTXH1iTlBjWNZkazfL9rS/DehUtxZNkwPdDfZhZtLC9H5LVPb5JOpYP2li+mfNemzGhzE2QWYqOaEIntafwbtQB/mylMbeiwMPDOqVpp3X9ArSVFf8SplQR1juDYKzT+QXOGMtW0IKe0DhDvf5WUPi5qb3T1yWzOu1zqFTngUqSWUlwyP7Sh6t+vrz4g5svq8sP/gNSnLse3y82iw29o2RVW/z0X3gTqj+pou90OOA1B2fnMOCqfEGtn2s8SzDa2cMOWrmV8VHp9PUhofl5sSIqFdc46MYsGdbVZjZRz/88GyixFZHm6vr4pAvASCqUhHLiZmlwZ/MYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "The help centre doesn't have a clear page on sharing account access. It does say that the Team plan includes 5 users, and that extra users cost $9 per user per month. If Harbour Legal is on Team, Sam could add you as a user from there. Sam can confirm that and make the change.\n\nIf you tell me what you need to do for Harbour Legal, I can pass it to a member of our support team. Is there anything I can help with on your Studio Marta account?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2288,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 204,
+   "output_reasoning_tokens": 61,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2288,
+    "output_tokens": 204,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 61
+   },
+   "cost": "0.0003308"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:51.823670Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeEYucZJ9NkCrmzhKtY",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-8ed1-7290-9f07-8b197b951687",
+  "conversation_id": "01a1ceaa-8ed2-7281-82c5-a26a43813f55",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

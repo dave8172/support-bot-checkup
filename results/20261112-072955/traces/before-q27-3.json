@@ -1,0 +1,229 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWhat's the biggest file I can attach to an invoice?",
+    "timestamp": "2026-11-12T07:31:25.932373Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:25.932837Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-286a-76a6-b4af-0085f0e8cb36",
+  "conversation_id": "01a1ceab-286a-76a6-b4af-0086ae355c06",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "maximum attachment file size for invoices"
+    },
+    "tool_call_id": "toolu_01SZG8BJJMoidChj6vrMhaBo",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1300,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 61,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1300,
+    "output_tokens": 61,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001605"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:26.981171Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeHDwBGjJeNHgLYjZEQ",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-286a-76a6-b4af-0085f0e8cb36",
+  "conversation_id": "01a1ceab-286a-76a6-b4af-0086ae355c06",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Currencies and tax\nUpdated 2026-01-25\n\nPro and Team can invoice in any of 35 currencies, including USD, EUR, GBP, INR, AUD, CAD and JPY. Each invoice has one currency.\n\nYour Acme plan itself is always billed in US dollars.\n\nAdd tax rates in Settings → Taxes (for example VAT 20% or GST 18%). Each invoice line can carry up to two taxes.\n\nAcme doesn't file taxes for you or give tax advice.\n\n\n---\n\n# Integrations\nUpdated 2026-10-01\n\n**Accounting:** Xero and QuickBooks Online (not QuickBooks Desktop). Invoices and payments sync every hour.\n\n**Payments:** Stripe.\n\n**Automation:** Zapier, with triggers for new invoices, paid invoices and new clients.\n\nThese are all the integrations we offer today. You can also build your own with the API (Pro and Team).\n\n\n---\n\n# Mobile app\nUpdated 2026-04-12\n\nAcme Invoicing is on iOS (16 or later) and Android (10 or later).\n\nYou can create, send and track invoices, and take photos of receipts for expenses.\n\nInvoices drafted offline are saved on the phone and sent when you're back online.\n\nBilling and plan changes are made on the website, not in the app.\n",
+    "tool_call_id": "toolu_01SZG8BJJMoidChj6vrMhaBo",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:26.984277Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:26.984961Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-286a-76a6-b4af-0085f0e8cb36",
+  "conversation_id": "01a1ceab-286a-76a6-b4af-0086ae355c06",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSvwUKEAgTGAI4AUIIdGhpbmtpbmcSDKdJlPwvXn98SyYIcRoMmnmpAaqMc6gfUh47IjBy63O1yMMfxwj26bxzJht3YXwACSWbm/1/O8bmpA7qjyIuYbOIkxr3FWVc2jX2QVYq3ASdCJrgh8/HrSnlu7MjJdoUUJ9OxMj2Bbje89QoQYJs3UjVirQ18vq4CH6lfZ2mrMjtmuJGHZNN+FahlrvK7tDMkCDXdbdbs64Y/Spa5bNuSuToNOqRYkPFewV4SVD5zxb2umJbAw0I+5M5mGZqJjOcpU1cMC3ToEGyh3+PwTWYzIbzIq4v27afdgPMcLpC4YnXdH22Dcz/1omL+gyeV6JCsseSRyP4dikHksc9IGwNeO/16uyis3fieojxo080lw5ZytwxP4khq1pOAsQCvY3npc9m0b6dip50dHepvaeFCZ8PCuDZCK1I2Ehyb9sc9aL/TVWglU3V5soCFkDkh+os+nCOgwV8vSJhMqYbkZgtx71vQdiuE+ppuWeeR1d0XCSbxtgcMSmALp5wXyWOBVv5Q+fs9djgfwnXx4XH8eUfn536zDTCWnePJdOpkDnF3dV2CsQabDPNTvclYKELnaCVoVSV2gif2eO6PnRYelNR0fBEIpuIx2odKx5/eL/b72dcKdZWkXoOZMEerw0F/9bhBmGA7ZWpYhTUY+5CO62xPqUzyKKXo9atWB6VWOdpBksH/YRheGTQwxXcT76FMn65H4q7NfqljqPYk7haHAvH9cGoBHRquMkZ47qxDXOv7VnAOPqQQcGJ5uHREHujYMPp3HU10fm3FxysEHPFbKmjq3AEhAOkQIWNrGAdbTz5JB2th8wcs6qK+zLe5zGXjhaW4weKJScQJEArTYvJt1/vgE5392ojCR11vQoqZ0W+HvajP+555DGEht5P1N8y7cWJOfijaG+R3u4q1b2EGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "attach file to invoice size limit"
+    },
+    "tool_call_id": "toolu_01VFJ7DeGS17BNJsmBm6MTJT",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1792,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 77,
+   "output_reasoning_tokens": 17,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1792,
+    "output_tokens": 77,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 17
+   },
+   "cost": "0.0002177"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:28.011557Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeHJHNvXRHHprDXgpTe",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-286a-76a6-b4af-0085f0e8cb36",
+  "conversation_id": "01a1ceab-286a-76a6-b4af-0086ae355c06",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# The Acme API\nUpdated 2026-10-01\n\nAvailable on Pro and Team. Create API keys in Settings → Developers.\n\nThe API is REST with JSON. The rate limit is 60 requests per minute per key.\n\nWebhooks tell your app when an invoice is sent, viewed or paid.\n\nFull reference: developers.acme-invoicing.example.\n\n\n---\n\n# Currencies and tax\nUpdated 2026-01-25\n\nPro and Team can invoice in any of 35 currencies, including USD, EUR, GBP, INR, AUD, CAD and JPY. Each invoice has one currency.\n\nYour Acme plan itself is always billed in US dollars.\n\nAdd tax rates in Settings → Taxes (for example VAT 20% or GST 18%). Each invoice line can carry up to two taxes.\n\nAcme doesn't file taxes for you or give tax advice.\n\n\n---\n\n# Create and send an invoice\nUpdated 2026-02-18\n\nGo to Invoices → New. Pick a client, add line items, tax and a due date, then press Send.\n\nClients get an email with a link to view, download and pay the invoice.\n\nInvoice numbers count up automatically (INV-0001, INV-0002…). You can change the prefix and the next number in Settings → Invoices.\n\nYou can attach files of up to 10 MB in total to each invoice.\n\nYou can edit a sent invoice until it's paid; the client sees the new version at the same link.\n",
+    "tool_call_id": "toolu_01VFJ7DeGS17BNJsmBm6MTJT",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:28.016114Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:28.017032Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-286a-76a6-b4af-0085f0e8cb36",
+  "conversation_id": "01a1ceab-286a-76a6-b4af-0086ae355c06",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "The biggest you can attach is **10 MB in total per invoice**. That's the combined size of all attachments on one invoice, so several smaller files can share that limit.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2336,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 53,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2336,
+    "output_tokens": 53,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002601"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:29.463707Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeHNoyufAVG4DhEFBBu",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-286a-76a6-b4af-0085f0e8cb36",
+  "conversation_id": "01a1ceab-286a-76a6-b4af-0086ae355c06",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

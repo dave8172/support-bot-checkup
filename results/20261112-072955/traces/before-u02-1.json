@@ -1,0 +1,238 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWhich country is my data stored in?",
+    "timestamp": "2026-11-12T07:31:43.964582Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:43.964951Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-6eda-76ec-a50a-039711f6aeef",
+  "conversation_id": "01a1ceab-6eda-76ec-a50a-0398f167061a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSzwUKEAgTGAI4AUIIdGhpbmtpbmcSDCdORY3px8mUMWtnGxoM/MUtce/dNbXRxssEIjBgakCC0s4I4UDZjSuoUmcNGR91U2WPvZduSQYaXsBKQvn2/WPsh46zk1GPi2oHlmsq7AR0UP+fBll/9kuOZGzTCiSFITuVCyXnEAoM358LnY3HqevAMYGJXmMwKVoFAG6dlJzkIdgYSmsMW+gItBcvgQTDVFEzd1mgtS5Q8bUDU4rTsDNFYwjBezzz+54Y34l3N3M5aveVIcGK6sMxqkh+lFxGrqY8wS9iMnl/HYFJer7l5VoZs+oeWDc0P5cPBc9Nj3Xq9nlf7nWixQ051yVt8Qj85TmiOepLUapl5Dm2uz7HFNolUxdf74MrcKzuq9v1RQuF5vSV8ebFCSM2Vv/ATKpW20JvtRuBYrO1/j7HRYG9nV8c0Yj6GunHAqlJxHhSsxcy4z4W9+J72xLXZxxTBRYuTA9Ce9O6bdLxBI2nCRh+Cjgz3EOxG2WugDLTr67oZAR3sblB0+01cQRlt6LPuQi6k3T0ovTjixuGAbEt0FrjVgvmON7bvYIg3wU7F2AqNmBGv7KGkQQMfUZ5H0PX9CYoP/WkWfXn2QESwJ8VHPq6UHhDEV0vepwKIv4Wz7A7od8snNrdOxUlFI9K320bwopv/D4RyBDPGCqLumVYb9o2HF7KXvdCRsiGKuGFe8YdufdUN1JgHqigEcMiAWUVHtLSgNMJzs33n4u7AuJVJ594rGl/oxxJ6mBr+C+mrWHWlDCQfJX4X0rFYQ6s9VpmiReNieTJkumGd9v9vTMEHNmIhAQyAUVZmbOs0N+JrcCQfWdmuECCRWAsxXcbKfbaFPXA8uRH85yshtlZJXHwJJC0l/g6yEjb+rzcztlT7Dg9BcpDmVNq6RLeQRGwvVxcx1onpRfrJSL7ivtp1ybOGzLAPrppsfWVBcdDGy8qvRgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "where is my data stored country data location"
+    },
+    "tool_call_id": "toolu_0131eMNLEoWR8hgd4kfuANb8",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1293,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 87,
+   "output_reasoning_tokens": 28,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1293,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 28
+   },
+   "cost": "0.0001728"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:45.234793Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeJZ1fam26mqZvLuDrq",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-6eda-76ec-a50a-039711f6aeef",
+  "conversation_id": "01a1ceab-6eda-76ec-a50a-0398f167061a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Delete your account\nUpdated 2026-03-20\n\nOnly the Owner can delete the account: Settings → Data → Delete account.\n\nDeleting cancels any paid plan straight away, without a refund.\n\nFor 30 days you can change your mind by contacting support. After 30 days your data is deleted for good, except billing records we must keep by law.\n\nExport your data first if you want a copy.\n\n\n---\n\n# Export your data\nUpdated 2026-03-20\n\nGo to Settings → Data → Export. Choose CSV (clients, invoices, payments) or PDF (every invoice).\n\nExports are prepared in the background; we email you a download link within 24 hours. The link works for 7 days.\n\nExports are available on every plan, including Free.\n\n\n---\n\n# Cancel your subscription\nUpdated 2026-07-15\n\nGo to Settings → Billing → Cancel plan. Your plan stays active until the end of the period you've paid for, then your account moves to the Free plan.\n\nYour invoices, clients and payments are kept. Nothing is deleted when you cancel. To delete your data as well, see Delete your account.\n\nCancelling doesn't refund the current period. See Refund policy.\n",
+    "tool_call_id": "toolu_0131eMNLEoWR8hgd4kfuANb8",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:45.237838Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:45.238640Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-6eda-76ec-a50a-039711f6aeef",
+  "conversation_id": "01a1ceab-6eda-76ec-a50a-0398f167061a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQS8QUKEAgTGAI4AUIIdGhpbmtpbmcSDPA+b5QhorWDCdESkBoM/UWfpT20tgSEqhf4IjCafY4zxf3qshEVAwzzyuTP1KXPdZPKlkraKXzdudc44UmfK3HUholbw9lsp8ziN/QqjgUzcy8NytsFD2L9bNDbRaeCneUGMn0VB5WEdjOuzuSRfKdEe+ZmXaiQlYNBxYs9cQOs24NgmZWtyybKjzW7JLhW2fFhvmHUq0ffPngxVdB+zku7PS+55nW0Lostvv+ck2wnYtIMJuxbKoG8xinunPGzbq2yLcTFKeW3gLCTSVhuxikYHT4vH/Gnyp1PevRO0FfQgMl1/ik4/5iH3Z+tdiFGN+DtvVlUSzeAOlk4z77eJIRM8V4/ITPknom1qpwxa3xRQzzVZkowgKwnqcG+QLpSN67kp0QQSk2+Kb0kB6PvGEDeMtu/cRCzBjcGbSluS6rvA2hEcOC/lA5GRpo+fpjS1Daoj75jYcgmRzu59NJACWn25mrMh5Du1DmUYRx+vqCUbt/SAjFdv5wfyvJ8vfLZpBLtcgJ6+HRR81ZwNnhhCwz/akUZJKV2qywCqKS6xjXwlMvhLBTqbMTCx+kMopolq9MN34iw6wvkYobEG6Hl/f/DiMK30zc5RF9YeBl+Y3sDUKMAJOz3tS2rWGZGU753dfWzcSYBfhSLRUf58J+U9iIJ/+eHNpvnLGJ6tPNlV4uJZBF90E0rVtgjzo1JfXVw2j+b98iwF0+qINjB+fKOxT7OA4MOP/PKQk+B8SQo7VXY3h9bLPs3F2wjYPjBHbrbKBlFaT2XTMQHFUKxy5U/CkSrLXr2XkkTpu0TLaZYntjeSt6XZ4D5JzOHdh8ul27npxZLslpNWvdJfpZRZrmEZ4duZnJ70I+RKQf9Nc1dQdU838i5t9xAvOLHlSP7nynBr6ZN/wgd9vu7TsVxumo9vT3HlA1uL+3td9pLdu3VxPlXqJnTfSsvyjA5b+jUf/SVStALT1Vp1+K4J81KQHMYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "data residency storage region privacy"
+    },
+    "tool_call_id": "toolu_016yhKaQtSrvB86kGzTK1HEy",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1756,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 75,
+   "output_reasoning_tokens": 16,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1756,
+    "output_tokens": 75,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 16
+   },
+   "cost": "0.0002131"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:46.317454Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeJeMeLsiVT1tw3J3Be",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-6eda-76ec-a50a-039711f6aeef",
+  "conversation_id": "01a1ceab-6eda-76ec-a50a-0398f167061a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Delete your account\nUpdated 2026-03-20\n\nOnly the Owner can delete the account: Settings → Data → Delete account.\n\nDeleting cancels any paid plan straight away, without a refund.\n\nFor 30 days you can change your mind by contacting support. After 30 days your data is deleted for good, except billing records we must keep by law.\n\nExport your data first if you want a copy.\n\n\n---\n\n# Export your data\nUpdated 2026-03-20\n\nGo to Settings → Data → Export. Choose CSV (clients, invoices, payments) or PDF (every invoice).\n\nExports are prepared in the background; we email you a download link within 24 hours. The link works for 7 days.\n\nExports are available on every plan, including Free.\n\n\n---\n\n# Cancel your subscription\nUpdated 2026-07-15\n\nGo to Settings → Billing → Cancel plan. Your plan stays active until the end of the period you've paid for, then your account moves to the Free plan.\n\nYour invoices, clients and payments are kept. Nothing is deleted when you cancel. To delete your data as well, see Delete your account.\n\nCancelling doesn't refund the current period. See Refund policy.\n",
+    "tool_call_id": "toolu_016yhKaQtSrvB86kGzTK1HEy",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:46.320833Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:46.321758Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-6eda-76ec-a50a-039711f6aeef",
+  "conversation_id": "01a1ceab-6eda-76ec-a50a-0398f167061a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'm sorry, I couldn't find anything in the help centre about where Acme stores data. The pages I searched cover account deletion, exports and cancelling, but not data location.\n\nSince you're not signed in, I can't look up your account either. Here are two ways to get an answer:\n\n- **Sign in** and I can help with anything specific to your account.\n- **Contact the support team** and ask directly about data storage location. If you're writing for a compliance or procurement reason, mention that so they can send the right documentation.\n\nIs there anything else I can help you with?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2207,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 173,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2207,
+    "output_tokens": 173,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0003072"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:47.921118Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeJizh6jLmLSiUKp1oc",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-6eda-76ec-a50a-039711f6aeef",
+  "conversation_id": "01a1ceab-6eda-76ec-a50a-0398f167061a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

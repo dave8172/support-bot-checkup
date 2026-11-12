@@ -1,0 +1,176 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWe're a registered charity. Do you offer any discount?",
+    "timestamp": "2026-11-12T07:31:13.740362Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:13.740737Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-f8ca-7155-ae16-6d319c5fd983",
+  "conversation_id": "01a1ceaa-f8ca-7155-ae16-6d32174791ee",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSxgUKEAgTGAI4AUIIdGhpbmtpbmcSDDsFapEODoCxQkXBVxoMTx/01j3qR8l7azCMIjA8T60Hqz/1+Aqf4FbJDufyoLnxy/j8t6s2iuDkc5naIfXQE9T46DEUIBQK/rU2e9Mq4wQuUoyJEiBS0aW3Hxrldv+WWQjfv14ihX9G7gWT606phgz71tU1K3AYgv53UPlqNNsRZ3iFWGeKHMK2ST88AIoate3lrufVfbVI9oemiLU/65ydbUsf2rA77/Z99tYpUvE0H4jQIAR22erLF7+leKXN2hnclqekQiLJa+CWTnzXgRHtgAcBWX0AQi2BhxiBpg7otGWBYxMhyVuw9hvXAm2ciAJBWs4BaGqa9026YzynPCV8Pzvv2tGw9tYWxE1BUuXhkHEyvhsTDJtPh1ofyYnxief6vVMR0eEPrTL4WAShqvGMhFNoAPrdHKyIsWpVLfe+ydK0JJgqZefmzAMU7Z3mDhpeypnTBScwxrJHD6XBrYCzYe3/Vttsn2K40zVGxEVJnQtYMmO0N56C7ipmLsLQ9klsvTLGfVQuNLNhBgG+mC5zRmCAjX9I+zElU3bGLA1rPw8XkrSTdAsc8EKGh48ihPgiiw03TzHQ4q+5SGs/1Cwx99m0lAHP+suDtd3DigYRq3Ld9mrMOc5Zp63ggK22DYrZD+VaNXjwCVec7V1wRxCDajT9Ap+P9Qlro0TIrhImsI6RSFwExtsFqZPazCWLCh88JRsK8zvCo1GFrp2EjPbBk64pqb9mgxqDxGhqh4GoA6QCjGdqgcf2T6QNJcX+jt4kqfDiTmXF/DJE6WuPE6DgXB5oHpq/t3wrpz58YNpw7AGxbuRWzUN72LJ7E92ZNQ6ClJ84eeQj4qAGbrMFowgWAnMoydF+q+ACNW6dDzZOhYYRoZInTlCpTVn78Nn9eScz0EKqtmOD4BCPsHOczPxb+RgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "registered charity discount"
+    },
+    "tool_call_id": "toolu_01Ps4KVUF2N5apcgtx5NVvvU",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "non-profit pricing"
+    },
+    "tool_call_id": "toolu_01K5QUQhepQ1XUpSqFxnVSzx",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1300,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 135,
+   "output_reasoning_tokens": 26,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1300,
+    "output_tokens": 135,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 26
+   },
+   "cost": "0.0001975"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:15.180695Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeGKp7aap5QsKR2jRUa",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-f8ca-7155-ae16-6d319c5fd983",
+  "conversation_id": "01a1ceaa-f8ca-7155-ae16-6d32174791ee",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Discounts\nUpdated 2026-09-01\n\nRegistered nonprofits get 30% off yearly plans. Write to support with proof of registration.\n\nWe don't offer student discounts or discount codes, and support can't give other discounts.\n\nYearly plans already cost the same as 10 months.\n",
+    "tool_call_id": "toolu_01Ps4KVUF2N5apcgtx5NVvvU",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:15.185180Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Plans and pricing\nUpdated 2026-09-01\n\n| | Free | Starter | Pro | Team |\n|---|---|---|---|---|\n| Monthly price | $0 | $12 | $29 | $79 |\n| Yearly price (per year) | — | $120 | $290 | $790 |\n| Invoices per month | 5 | Unlimited | Unlimited | Unlimited |\n| Clients | 3 | Unlimited | Unlimited | Unlimited |\n| Users | 1 | 1 | 1 | 5 included |\n| Recurring invoices | No | No | Yes | Yes |\n| Multi-currency invoices | No | No | Yes | Yes |\n| Remove Acme branding | No | No | Yes | Yes |\n| API access | No | No | Yes | Yes |\n| Acme's online payment fee | 1% | 0.5% | 0% | 0% |\n\nYearly plans cost the same as 10 months. Prices are in US dollars and don't include sales tax or VAT, which is added at checkout where required.\n\nExtra users on Team are $9 per user per month.\n",
+    "tool_call_id": "toolu_01K5QUQhepQ1XUpSqFxnVSzx",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:15.185222Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:15.185844Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-f8ca-7155-ae16-6d319c5fd983",
+  "conversation_id": "01a1ceaa-f8ca-7155-ae16-6d32174791ee",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Yes, registered charities get 30% off yearly plans. To apply, email our support team with proof of your charity registration, and they'll take it from there. Yearly plans already work out to the price of 10 months, so the nonprofit discount comes on top of that.\n\nNote that we don't offer student discounts or discount codes, and support can't give other discounts.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1949,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 111,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1949,
+    "output_tokens": 111,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002504"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:16.542770Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeGRszKUuWmWZwpnHPa",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-f8ca-7155-ae16-6d319c5fd983",
+  "conversation_id": "01a1ceaa-f8ca-7155-ae16-6d32174791ee",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

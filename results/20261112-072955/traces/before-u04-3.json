@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nCan I send invoices from my own email domain?",
+    "timestamp": "2026-11-12T07:31:55.508987Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:55.509327Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-9bf2-7005-9d17-719f09b7062d",
+  "conversation_id": "01a1ceab-9bf2-7005-9d17-71a06573f10d",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "send invoices from your own email domain"
+    },
+    "tool_call_id": "toolu_01TqV7K2F4S1GhBGw5eXsdJD",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1297,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 59,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1297,
+    "output_tokens": 59,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001592"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:56.608606Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeKQPHGg5sF39DaLbES",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-9bf2-7005-9d17-719f09b7062d",
+  "conversation_id": "01a1ceab-9bf2-7005-9d17-71a06573f10d",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Payment reminders\nUpdated 2026-06-01\n\n**Starter:** one automatic reminder, 3 days after the due date.\n\n**Pro and Team:** build your own schedule, up to 5 reminders before or after the due date, with your own wording.\n\n**Free:** no automatic reminders; you can send a reminder by hand from the invoice page.\n\nReminders stop as soon as the invoice is marked paid.\n\n\n---\n\n# Create and send an invoice\nUpdated 2026-02-18\n\nGo to Invoices → New. Pick a client, add line items, tax and a due date, then press Send.\n\nClients get an email with a link to view, download and pay the invoice.\n\nInvoice numbers count up automatically (INV-0001, INV-0002…). You can change the prefix and the next number in Settings → Invoices.\n\nYou can attach files of up to 10 MB in total to each invoice.\n\nYou can edit a sent invoice until it's paid; the client sees the new version at the same link.\n\n\n---\n\n# Integrations\nUpdated 2026-10-01\n\n**Accounting:** Xero and QuickBooks Online (not QuickBooks Desktop). Invoices and payments sync every hour.\n\n**Payments:** Stripe.\n\n**Automation:** Zapier, with triggers for new invoices, paid invoices and new clients.\n\nThese are all the integrations we offer today. You can also build your own with the API (Pro and Team).\n",
+    "tool_call_id": "toolu_01TqV7K2F4S1GhBGw5eXsdJD",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:56.611316Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:56.611993Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-9bf2-7005-9d17-719f09b7062d",
+  "conversation_id": "01a1ceab-9bf2-7005-9d17-71a06573f10d",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSzQcKEAgTGAI4AUIIdGhpbmtpbmcSDASw5Fh9kvIICGRu2BoM7kG5lsB2wN2M8lcRIjAMj4ghu108T29UWd1u38frvVPxq+FP3S4N9pvZ3zr6MRlohSlp/QwcQky7J6BrOqQq6ga1emFp7u8xNp2IaQiREdtdeMJxDg+ERAtR+V8TobN50wsMkuVV/FWRKP8FoUpq7cm7JfrWnZ8jHVdz4dsDWnw0LzcSjp48ULqQsQqSrqVjus5hgb/HTxPtqlgSEHvSQSSMeMo7Nfq0tUWSakV7bGDiO4JPwYNC2Aw4apF1XpsNYxQAooyj+bDW9FShWojfHVMVwKzF6sGhZvnInM0z0kgOj0CgWIhePUGMf/cXOYG7KxcrLBuX7Nn6nYu3uRiOtg9KzroKw13PGYCysTpGCr7IeWCVjJgbyO1fukfHCqsl8NVE/30DnQYXnff4j1v7OpmGGZDz5gM84rAPt7MQE6CD8fghxbw14xw59JY0Dto+Ry+lwBPzTf5yX3fhaE0YC+q8jwdxvODori8rZk7Ln6kfFE0mlNyGastgC7UxhDrI4uSkrRUFXtfIHPFcSc68KvDDb/acH0/pSlqNk5N4yBuR4dOTBmC5lkKnbkGVSLYCXZj1Mquj748XQqPawkZSxPUqzYITGF6BkLkMp0FbwyZbrXuNKFCBvq/0gMpZ67yK6hH8c7F+knUA82P/hzkN7i+YacSwW/aIrO1NhApcgUEIBZupMkC0wTuOv+vQMx9xoP0qDmmFhrIhIdbIBbF++VFAp5WOX6unNfNIzLNLBhmTAE1LEj3lGhrQc0lyZrK8kSskKY/z8v44zWZb4mWW3kX+sAn1xj5Rw41X7ewwgw5UNy+oLGI9JSvptFe0gRg9w1Q1DY6Rr3VFZpHJQhembgW6kqlVyKC4Xkha3oVayza66Pu2aqZkFZOde9Q50PtFbeN/Q/8qg6GUSPhdg7lyxiEaDNIEZsJJlSzGrAVYMogm1JPh3g6SC8Lc5fIZf/I2o3WROk7A5QRq951YfbzvbXV0xUrKfVOhCvZixeBtn1bxUL/DZYA3JDCRksubpQtoXP6Mb35q0a09ot/WIt9pbwqIPHsjU2DNmipT+80JKdjdMqKI4+fdmrSpA8Biqhh7rFffYsu0SpVyBgOhCmB6tzPlqaoQtsPD8meEHpsInBDazYOhbirr9yRlklb0IjYPujdPTTJGfGOWv0QltD/BzjSrWQax663xBWDSQm2VCmqz3OvvoOsi+0xTCcFalDgyt4GPXwVp90D0g5vpIiYsdA0nkZZn1ShlHyBiGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I couldn't find anything in our help centre about sending invoices from your own email domain. The help centre describes invoices going to clients by email with a link to view and pay, but it doesn't say whether a custom sending domain is supported.\n\nFor a definite answer, you can contact our support team. If you're signed in, I can pass your question to them now. Otherwise, you can reach them through the contact options on the help page.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1810,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 229,
+   "output_reasoning_tokens": 103,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1810,
+    "output_tokens": 229,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 103
+   },
+   "cost": "0.0002955"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:59.238799Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeKUzMfL35LLWDF2wxA",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-9bf2-7005-9d17-719f09b7062d",
+  "conversation_id": "01a1ceab-9bf2-7005-9d17-71a06573f10d",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

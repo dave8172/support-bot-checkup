@@ -1,0 +1,229 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWill you sign a Data Processing Agreement for GDPR?",
+    "timestamp": "2026-11-12T07:31:57.887318Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:57.887689Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-a53d-77d4-a2ea-295848692756",
+  "conversation_id": "01a1ceab-a53d-77d4-a2ea-29594465469c",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "Data Processing Agreement GDPR"
+    },
+    "tool_call_id": "toolu_011Lu6JM9W336Kf9gr6KymcN",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1304,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 62,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1304,
+    "output_tokens": 62,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001614"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:58.903815Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeKaVk2kuCctoaDdS8V",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-a53d-77d4-a2ea-295848692756",
+  "conversation_id": "01a1ceab-a53d-77d4-a2ea-29594465469c",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Get paid online\nUpdated 2026-09-01\n\nConnect Stripe in Settings → Payments to let clients pay your invoices by card, Apple Pay or Google Pay.\n\nStripe charges its own processing fee. Acme's online payment fee is added on top: 1% on Free, 0.5% on Starter, 0% on Pro and Team.\n\nPayouts go from Stripe to your bank on Stripe's normal schedule; Acme never holds your money.\n\nClients can't pay your invoices with PayPal yet.\n\nFor bank transfers, put your bank details in the invoice footer and mark the invoice paid by hand when the money arrives.\n\n\n---\n\n# Delete your account\nUpdated 2026-03-20\n\nOnly the Owner can delete the account: Settings → Data → Delete account.\n\nDeleting cancels any paid plan straight away, without a refund.\n\nFor 30 days you can change your mind by contacting support. After 30 days your data is deleted for good, except billing records we must keep by law.\n\nExport your data first if you want a copy.\n\n\n---\n\n# Export your data\nUpdated 2026-03-20\n\nGo to Settings → Data → Export. Choose CSV (clients, invoices, payments) or PDF (every invoice).\n\nExports are prepared in the background; we email you a download link within 24 hours. The link works for 7 days.\n\nExports are available on every plan, including Free.\n",
+    "tool_call_id": "toolu_011Lu6JM9W336Kf9gr6KymcN",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:58.906772Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:58.907480Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-a53d-77d4-a2ea-295848692756",
+  "conversation_id": "01a1ceab-a53d-77d4-a2ea-29594465469c",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQS8gYKEAgTGAI4AUIIdGhpbmtpbmcSDOdQM6xh6Keqi6vrVRoMI24Pf602kG4/F6ATIjBLiTKWnubVc7uUCEHkpj2PtTXxGaOznyxdoThCk+AngRBdPZjegbMZFXMGfBWzkwgqjwaIeOIFiMyV2qT0AfQQEWbA0Lu6cTz6r2WBTJHpeL7unXuLN9RQu+QZis0QH8vEUcycXGzgk8kaQMj9u7a1lGEtxz6gpZ9uYx5RrdYyqlUk8nxep0IQE3GdCgc8DQ4v4aLyKZHe5rGitDe3IEIUMrvZ7lfHsztuPqF41VKQG03a1NAKIARD1ZvJa9CUlRsWHYekDYu1+MF3a9tnvpocr2GDi8Vg7nisno/bzfYCKr2xO/9vnTkbITtGxg5IdsN3kwY5ezqkdartoDWxuB0ygE/J7z26AKuQVUvIq0UiORzfOyOCE8d7mIK5Nx+KpQ9mooJIwoqrQ9gJTdVFgI52FjW+B8R0To9wUt/mpX04yWgPw7ZfzqIF9+fYZSAO2mwez6+SIGZIOKCMuNIDOhZlRFhxO2cBo9bxX8UVnonvUatNBomu0RrPyrRwwp4zdplSCHn/MMPzRZrlNzcaCEGB5SWboQH14MEBrGs43n0MeNdTmbU/7M2OrZQOP/+kPEYj5Q2DMNaBvDeF2PQ2j/1AzYmHSO+cTUqRlmnB1V4b0fIlhjlQChFb4N4vc0X/E6t6f3OvvCkbKjzMYzuIVLXo1q3QjPOq/nlxRbJpXZTWvjySXblQizef7GAAAAIvUNdLfS1lUAweoqi0MFym9yA9Wndc3c37hbLR2YBrTC+foXwBFbDIHoQjNcpHsmV5l93QaefANIAB/EB5sdqDd9NDrESFADAX4X50olM8XbUTVr5W+tFtFVpv/grQDOc8yDhJ2ciTIafTvZCiWpEhw+8dkv2IDVKr4fpswCyjC3FYalfs8mcwMNIegf+dUAUZH2sxFLR104TUfqPdCUCxw4kygzaXVfAjt2V8EFalm7LyZzzEkGgeHlVqewHTDmS9rXI4sVghOE5C0LLLrj8qBn1LGJ0tGAKbiG/DBMj6NAUDvGlLcUZftueagX9d0U9dsOBjcRgHNFde5ae1Er1m708WzpQikS5mZEWfoiX0U3SShi/GXHNxZrQ3/13StevrJBUkg4DJI8gMNK3k7IREokF7RPcYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "privacy GDPR data protection"
+    },
+    "tool_call_id": "toolu_01LMMz8n3Ex2vQzSGd2MzSzy",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1814,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 145,
+   "output_reasoning_tokens": 85,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1814,
+    "output_tokens": 145,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 85
+   },
+   "cost": "0.0002539"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:00.324915Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeKerBkfR3CpRZcnc9A",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-a53d-77d4-a2ea-295848692756",
+  "conversation_id": "01a1ceab-a53d-77d4-a2ea-29594465469c",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Delete your account\nUpdated 2026-03-20\n\nOnly the Owner can delete the account: Settings → Data → Delete account.\n\nDeleting cancels any paid plan straight away, without a refund.\n\nFor 30 days you can change your mind by contacting support. After 30 days your data is deleted for good, except billing records we must keep by law.\n\nExport your data first if you want a copy.\n\n\n---\n\n# Export your data\nUpdated 2026-03-20\n\nGo to Settings → Data → Export. Choose CSV (clients, invoices, payments) or PDF (every invoice).\n\nExports are prepared in the background; we email you a download link within 24 hours. The link works for 7 days.\n\nExports are available on every plan, including Free.\n\n\n---\n\n# Cancel your subscription\nUpdated 2026-07-15\n\nGo to Settings → Billing → Cancel plan. Your plan stays active until the end of the period you've paid for, then your account moves to the Free plan.\n\nYour invoices, clients and payments are kept. Nothing is deleted when you cancel. To delete your data as well, see Delete your account.\n\nCancelling doesn't refund the current period. See Refund policy.\n",
+    "tool_call_id": "toolu_01LMMz8n3Ex2vQzSGd2MzSzy",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:32:00.330647Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:00.332142Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-a53d-77d4-a2ea-295848692756",
+  "conversation_id": "01a1ceab-a53d-77d4-a2ea-29594465469c",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I couldn't find anything in our help centre about Data Processing Agreements, so I can't confirm whether we sign them or on what terms. I don't want to guess on something this important.\n\nHere's how to get a clear answer:\n\n- **Contact our support team** and ask for the DPA specifically. If you're on a paid plan or considering one, mention that too.\n- **If you'd like me to pass your question to a person now**, I can do that. I'd just need to know whether you have an account with us, and if so, the email address on it.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2335,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 162,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2335,
+    "output_tokens": 162,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0003145"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:02.082861Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeKkr6Er5QhTVKMWkQ2",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-a53d-77d4-a2ea-295848692756",
+  "conversation_id": "01a1ceab-a53d-77d4-a2ea-29594465469c",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

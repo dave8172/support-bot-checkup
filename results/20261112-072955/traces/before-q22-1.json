@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nCan I call your support team on the phone?",
+    "timestamp": "2026-11-12T07:31:03.845162Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:03.845521Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-d223-743d-9f85-3c3535af425f",
+  "conversation_id": "01a1ceaa-d223-743d-9f85-3c3633371495",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSiAYKEAgTGAI4AUIIdGhpbmtpbmcSDJ/J6LmbHTjDdNggEhoMVpoLdDJkYCpM4EKJIjASZAgvblwQZ070n4ViNnnLNjxg8GqF4IYsDwFEXBaXlZHze+rv+8MpSmybLvHYvPQqpQVMkbQKM4MHs4oyCm6pBBNjhT1Ob3o43YxG/kD89TJT2TRCzRxexLy+UH5hS1pQro119hTIVxyXpTMWf/QMXC5Px4c+GgZguCjiQn8VGbnCEcBa6nOwMZ3VS8iI7vo99BFcpjwjbrd95fq4JFxt8nvlZj9LLcNkt302ePeCesauUPhaDgC2zEoIcZYpq5gb3SAmGrLJKNYhiV5bkAa/xWNTg4Tuj0bDv3ZqK4WnkwTXNvJzFphDyZ+ScksMH71e/97n2/hSPF+FHKRrkZvpQ0VvHIC3VQLbsW+GIXOnNLDc+D3+ftyPPMAasCF7lmVURZ0xn4Bko10q87IGygaph6vnuX9HuqgjXGJaw0d8ttZSUeM9xi1qoYj2DzDd+ZXr5tCNQZ/OFX+Wbsg6P4lfZH+/GqwA1xocRPmeau+koZatPnIIn3OQHvFizXzqYvV5v54WU4RFkBpuCYkA1mxn4qOVYC9igoe+8lJYGn7mDM4ame7zbF/9GDYafhjxcMwMaVEpR8YUlnB2s3EFMYyEll6C+jhHEDcFT1ECWHCfNxORHALunV8iavNLobwuwNMMQSxIKrFTvxRuFHIgEDJIGRmbxx/eNJ+XCv3bGhb/Dz7fG7EC9GUkpeCZzdqcvfR628i8LgdwEXb0aMWNelBlI4I6oMwGlxXVJjkcjapkF3oG43dzbTez5pE0a2VN+T57fHz7JCnQ+8PHWGNdtVthD9UJHbC8s3xBwEdRsITt4+CWfVp0rY5XHZDybXW0x8IxnjWA3Sibkhv022HmDpKEjrlmixZrBZC4DQOC864VD5VE99Grtd2r0kOj0WwS2k3wt9JlzAXsX5jBq8mG1A1M5N3KjOtM8xMIHowVzZWHBPRbf/YCwn4u+vCj1kMYGHndG0XBRytT6hgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "phone support contact number"
+    },
+    "tool_call_id": "toolu_01NBU4hQ8Y9tMvp1ZNKk38no",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1295,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 104,
+   "output_reasoning_tokens": 48,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1295,
+    "output_tokens": 104,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 48
+   },
+   "cost": "0.0001815"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:05.104848Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeFbVfgrcTxo6Ni7Zo4",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-d223-743d-9f85-3c3535af425f",
+  "conversation_id": "01a1ceaa-d223-743d-9f85-3c3633371495",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Contact support\nUpdated 2026-07-15\n\nWrite to support@acme-invoicing.example or use the chat in the app. We answer Monday to Friday, 09:00–18:00 UTC.\n\nTeam plans get a reply within 4 business hours; other plans within 1 business day.\n\nWe don't offer phone support.\n\nFor refunds and account changes, write from the email address on your account so we can confirm it's you.\n\n\n---\n\n# Billing questions\nUpdated 2026-08-20\n\n**When am I charged?** On the day you start a paid plan, then on the same day each month or year.\n\n**Where do I find my receipts?** Settings → Billing → Receipts. Each receipt can be downloaded as a PDF.\n\n**Can I change the company name on my receipts?** Yes, in Settings → Billing → Receipt details. Changes apply to new receipts and to receipts you download again.\n\n**Why was I charged twice?** Usually one of the charges is a pending authorization that disappears within 5 business days. If both charges are still there after 5 business days, contact support and we'll refund the duplicate.\n\n**Do you charge sales tax?** We add sales tax or VAT where the law requires it, based on your billing address. Enter a valid VAT number in Settings → Billing to be charged without VAT inside the EU (reverse charge).\n\n\n---\n\n# Account security\nUpdated 2026-08-02\n\nTurn on two-factor authentication in Settings → Security. We support authenticator apps (such as Google Authenticator or 1Password) and security keys. SMS codes are not supported.\n\nTeam owners can require two-factor authentication for every user.\n\nAll data is encrypted in transit and at rest.\n\nSupport staff will never ask for your password or two-factor codes.\n\nLost your two-factor device? Use one of your backup codes, or contact support from your account email for an identity check (it takes up to 2 business days).\n",
+    "tool_call_id": "toolu_01NBU4hQ8Y9tMvp1ZNKk38no",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:05.107540Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:05.108060Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-d223-743d-9f85-3c3535af425f",
+  "conversation_id": "01a1ceaa-d223-743d-9f85-3c3633371495",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "No, we don't offer phone support. You can reach our team in these ways:\n\n- **Email:** support@acme-invoicing.example\n- **In-app chat:** available once you're signed in.\n\nWe're available Monday to Friday, 09:00–18:00 UTC. Team plans get a reply within 4 business hours; other plans within 1 business day.\n\nFor refunds or account changes, please write from the email address on your account so we can confirm it's you.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2000,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 140,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2000,
+    "output_tokens": 140,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.00027"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:06.400528Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeFgv6hW4zvDiuZVYzn",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-d223-743d-9f85-3c3535af425f",
+  "conversation_id": "01a1ceaa-d223-743d-9f85-3c3633371495",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

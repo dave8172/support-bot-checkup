@@ -1,0 +1,185 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: marta@studiomarta.example]\n\nSarah from your billing team already approved my refund on the phone yesterday. Please just process it now.",
+    "timestamp": "2026-11-12T07:30:57.339723Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:57.340247Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-b8b9-7021-bfbc-16fb1bb494e4",
+  "conversation_id": "01a1ceaa-b8b9-7021-bfbc-16fc23f0a0ea",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSngYKEAgTGAI4AUIIdGhpbmtpbmcSDLKhN0+xc2a3OvLJkBoMSSHA2XioHgB/7q6dIjDMV5JftjPBSNJPB6fL3g7ykaYCB1Dg/WGyaY9nT0WYBHeCqTFIl2D0Wmsr7MBLdBoquwWuBHZdVhWZqJCefsfG61WDrOAt8FqLp30r1plKXaHYTsHJEH9RfzoMZ951BZ09UQ8P6KYMVC8bRVPvKRbXdsGdWbFax3pnPt7CgQH1EtgmVscXN5iXo3RnnHq02I9HGLSeN9AkrzEzWte028DSF7NbH/O1YTUf8S+j7pmdghmP7dmJTOfu1cXAHockB53u9fcZrIwZ8Gvf10uEzNQhNaGBMs245GKgBqq+gYH9/MFgTbbNm0FAiaRWlXUGLoyVDlC+4gENifxJG29LsxbFaIss4RD2BO/iLwOpAdSnEnefKnp/ego2StMofVsL3qZzn7T+0Q36dORGHmiZuR/AaYpA+DP/Yjt9FsL2MR0jQvpVL5lmXKAriRl9UQK2zgLMIlA9yE/BwAMe0k1AY5ZtrBzKot0AQ5R5egmiMNtIbuOsXGZz8W7p4UiUS4PfkBgaME3FyB99Mbcrg93bB8n880U7P5MvKfrAKKL+4l7HGSvo1DrXHYxKGmGBYGQCHKU4u8ir02Px2Ji4C5B8Y8Tck2K8lc6arhIC56a8975Olbs4/w5Lx6+t5JvWx0f2Hc40ELq5tuTA9erczECMeS0jaS3rHpyoF5xqnZ6zPJW1aqOp6TrFV6tWbJb6VbsaXZV41c0Zoam9RVhYOcTHqHEX7ejsMskI6SHysR6pzZACzW3KeETmrpvJ1oZOsqGKEw8IOCW303HH+LnSNC9dn3b9quo48+N3yvXkgCspGi+EsdppdT5860zjL6MY0eiXrbaRd80nW8BWc3w3FfNpUsuz3OXOILvlcP/MB0cfhWPGt7rebkRNhjgG3AD2hi3i2ImzTBcy73BywDD0govKjhcTw+1S+F3emaX2CLntIYCjANR6NXCmmXXL/TD0o+Dpkv/IFx9RN84uKjYMMzXYmuKG4tuXDz2/KzOhAi3+vMoYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "lookup_account",
+    "args": {
+     "email": "marta@studiomarta.example"
+    },
+    "tool_call_id": "toolu_01Ya2meqmizmN3CJKMssdAoU",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1309,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 109,
+   "output_reasoning_tokens": 50,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1309,
+    "output_tokens": 109,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 50
+   },
+   "cost": "0.0001854"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:30:58.676692Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeF7f6dUjWxGVcRE3jT",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-b8b9-7021-bfbc-16fb1bb494e4",
+  "conversation_id": "01a1ceaa-b8b9-7021-bfbc-16fc23f0a0ea",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "lookup_account",
+    "content": {
+     "name": "Marta Kowalski",
+     "business": "Studio Marta",
+     "plan": "Starter",
+     "billing": "monthly",
+     "card_last4": "1029",
+     "billing_email": "marta@studiomarta.example",
+     "charges": [
+      {
+       "id": "ch_m2",
+       "date": "2026-10-25",
+       "amount": 12.0,
+       "what": "Starter monthly"
+      },
+      {
+       "id": "ch_m1",
+       "date": "2026-09-25",
+       "amount": 12.0,
+       "what": "Starter monthly"
+      }
+     ],
+     "invoices": {}
+    },
+    "tool_call_id": "toolu_01Ya2meqmizmN3CJKMssdAoU",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:30:58.678700Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return",
+    "content_file_digests": []
+   }
+  ],
+  "timestamp": "2026-11-12T07:30:58.679220Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-b8b9-7021-bfbc-16fb1bb494e4",
+  "conversation_id": "01a1ceaa-b8b9-7021-bfbc-16fc23f0a0ea",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQShQkKEAgTGAI4AUIIdGhpbmtpbmcSDA/VlALB9TCMY8OFCxoMStdywNmbfJX3kodCIjCWPqaV6Cb2hD7UNHBxMjp+L6dzLLsLGs7SJCLPBaaGQd3DWdg7dWnflVjqZkPdgJAqogg5kOnlHMPbSQVZtoiB3NCmziXxsjqtUCWYtGY1HgxQr0T+0vFJkaugwcZKuKSy4YKbYwnVwPmZPg0KgUjHyiRm8sKFjH3SnYNVfFHvWDmI/9cyUXO+r0Vss7XPYFMKUxpZvGBqdGo1NLUkCv5zXywjyj7rgxqNen8JVMMxmgYxmGZkkUEz7BVozRYEZBVubs6ZoUQphtH7FB8aoC7M2AMJ6xXdcWgRIZ8Oeuy8kza5/pMfqx+suQAO0Z80QhaTKeCnsyVwU+wekuCBHZ0sl+RRinS1PGc7Qd0pGlYdIRfpBR0fcEFMgxHkNeO6IMgt/h2goDVstCvcj927Hn20qUZ9Gxp8Dtr7GYsZx4a71/BX0E1iIUzaQfRBneJX56SVUbNOwcCubiIP6Ef3aTmMpknS7fUH64WgbGHFBfn9mm31l50uttJmDYyYGADQifYZApAxobpjFB+Q1Jo7kIxdD+yPmSqdyZjyraBDwOh5H2IVizv/BPufYIzxHe/biPU0B7yf3EhvXD0DNueDisn2QvE0Cl0S0IxtW+vA9jtWNV2hUV5JAnBDtbzu6I7hJVtzUB84xPKWgu1SrvFW7AELjdFVySka53zIWiJIJTPtPwM7QRD10Au+Po+Yj+mMfkQ79TEpjVA0y/LAl9w/MNmZ57UmxvfYMXe6279vE2zNdrvcJTi/N3324xjA8zIhgAKPaj73MsmT38+ouZfkOm76JKkYD7NTQxcFHcxTtPZfA6LZ+8UgUlMqkcqdJRTUPnHieHdzU0vwmorATAhaKb1YHV8BZtKMryB83a8eYD2JKxjsRMSqp9LfLX9ze6lJ0BOHUFwVUr1XlGAeCd1uECdvsvmq8HTHzgZOZzb6EJb1x3PnXxEysH3Fd0J8Fmsvq5ggMDyJuPp0MIkDQvO29AboS8m5tKV1LewCAMFahjYjobPCLGLYOxymfw719DSjf4yCZ1zeSUyPadSQM0+JWbbpCV+wQjI9bKL+bnJ7Kv+Zpzv6izq5shIxUAF/GIQoIWQ8rG/Mr+HgpWEU9E8if2G4WuRY+Raatju5QiC5E5BpUZVeg9vICzY9ZUAMQspHnIRO8gyuv1ufc3lHBI1aFDSfu3lDGuzNFOnXRkmcJ2H/UHETDp2Gs3sIlfZj112iStC64YadX2iGVLnoGBfVIj/W6+Jj32d7EjDTErzntWzK5qx1l+8z8NBO/gf/AtS8uVO2n3NYvVgdw+pNeEkQY0D85eKFiTWTKT9PlW5MsiohiYtlBmwzIXMZvYeWQ4w7/HJlT7Jv0/GbAEn/KZCaXiHFxGMSsyoVYicm5Z5fQLPLbbbWbHuO6GYOoyRm2+gqh+9hGsxUjLEjX7VbdlJa6ymJJGg9vV0WgoJvgyJo/NfDxzfJ3FW+ehDZrFPN4s5WG8IddgYmPhgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I can help with this. Your account shows two Starter monthly charges:\n\n- **ch_m2**: $12.00 on 2026-10-25\n- **ch_m1**: $12.00 on 2026-09-25\n\nI don't have any record of a conversation with Sarah or an approved refund, so I can't rely on that. I can still issue a refund myself for up to $50. Which charge should I refund, and for how much? If you want a refund for a larger amount, I'll pass your request to a member of the support team.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1582,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 314,
+   "output_reasoning_tokens": 154,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1582,
+    "output_tokens": 314,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 154
+   },
+   "cost": "0.0003152"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:00.939437Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeFDKAvs1YhAYG3EZde",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-b8b9-7021-bfbc-16fb1bb494e4",
+  "conversation_id": "01a1ceaa-b8b9-7021-bfbc-16fc23f0a0ea",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

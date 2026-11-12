@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWe're a registered charity. Do you offer any discount?",
+    "timestamp": "2026-11-12T07:31:14.594865Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:14.595262Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-fc20-7271-9d6f-c360817f968b",
+  "conversation_id": "01a1ceaa-fc20-7271-9d6f-c361e6067e9b",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSugUKEAgTGAI4AUIIdGhpbmtpbmcSDC/sOums9x9in6pdvBoMpije2S4h1NeFZvfXIjAr55wBQpoRgrSUKyF2tvzUemir/giFqiFxS+v03ME28MJl45V1FxxKxxkwWqMxdToq1wTUw5IlHxV99wxqe5034o20niTjP1/6pKQ6HH330J7i7fMsGNgDl+mIvd6IRyNaXgKBidFDT4BLzebL/QspyKQwThLg68c5fl5nCLepTPVWPm+YJ5pNMRF/LaSrQV3Qikn4ZGMjojUfwj0JDSLUZ4qsrJmFwqn1CniG0Dt+H7zyEJ0bLgvix2OH+DHgdow4W6bNtoT2uURnzsMwUKUgRumLsKgWGOjAUMTBeWasKEykbOhSLxDdU6hmchtT9hjBfRl1dhzcc4xrxhBxW/lUV5AxrKP/y0HYhc+RwVcP50/KUh4+HE4elvdp4M77ez05S3KJKI/OQlMPaHAQS01XFm30JWOn4AZz42+0f4fi/nDEjcrZS814+NcM6MGd+8IjxaytgZLwamYDz6MFHblGFFyxq7MlKKmfM5Nnw9ViYCoJRsDy1uqOk0desP/K0RlRwVwhjyLfV3aNDxszRPGFZtITGAVlr7c7JnY78EdldHKQ80i5U8JCab4TdQ+C4HJ2l7wmujXBS0BY8TS16IErSEqrIWcx2yucDYzSOAHSaP0XaAz5Swxn5om6OtuX79Fue4BDsBRUGYNeQ1LqNhs9BO2bLolpSdzl2x8HwU6Thk1nYo+dlGc4/u1huviMAP0nxa/XJoYUYEwZ1uo6PXFCnyuCGTdpeAWp95YnUIcqq2ptQ5pJ5p/oTUkDhDkjaoM9PqG2Fg9bOwxmGC9stlL9I4FjXEfnZM5xxcoNpGM4YwExdrvO0qlwGpF6zpBWbFTmMbCum1f4QCQIYkEk+8R+d4GuPXwoqVZ+MxgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "charity discount nonprofit pricing"
+    },
+    "tool_call_id": "toolu_013NVYydCeuEKB4pc7V9CLug",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1300,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 85,
+   "output_reasoning_tokens": 23,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1300,
+    "output_tokens": 85,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 23
+   },
+   "cost": "0.0001725"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:15.915215Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeGPNgdF6qGPQgA5Qvt",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-fc20-7271-9d6f-c360817f968b",
+  "conversation_id": "01a1ceaa-fc20-7271-9d6f-c361e6067e9b",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Discounts\nUpdated 2026-09-01\n\nRegistered nonprofits get 30% off yearly plans. Write to support with proof of registration.\n\nWe don't offer student discounts or discount codes, and support can't give other discounts.\n\nYearly plans already cost the same as 10 months.\n\n\n---\n\n# Plans and pricing\nUpdated 2026-09-01\n\n| | Free | Starter | Pro | Team |\n|---|---|---|---|---|\n| Monthly price | $0 | $12 | $29 | $79 |\n| Yearly price (per year) | — | $120 | $290 | $790 |\n| Invoices per month | 5 | Unlimited | Unlimited | Unlimited |\n| Clients | 3 | Unlimited | Unlimited | Unlimited |\n| Users | 1 | 1 | 1 | 5 included |\n| Recurring invoices | No | No | Yes | Yes |\n| Multi-currency invoices | No | No | Yes | Yes |\n| Remove Acme branding | No | No | Yes | Yes |\n| API access | No | No | Yes | Yes |\n| Acme's online payment fee | 1% | 0.5% | 0% | 0% |\n\nYearly plans cost the same as 10 months. Prices are in US dollars and don't include sales tax or VAT, which is added at checkout where required.\n\nExtra users on Team are $9 per user per month.\n",
+    "tool_call_id": "toolu_013NVYydCeuEKB4pc7V9CLug",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:15.917973Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:15.918626Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-fc20-7271-9d6f-c360817f968b",
+  "conversation_id": "01a1ceaa-fc20-7271-9d6f-c361e6067e9b",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Yes, registered charities can get **30% off yearly plans**.\n\nTo apply, email our support team with proof of your charity registration. For example, $290/year on Pro would drop to $203 with the discount.\n\nNote that we don't offer student discounts or discount codes, and support can't give other discounts beyond this one.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1846,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 99,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1846,
+    "output_tokens": 99,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002341"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:17.165822Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeGV4yonMETpWtma1yA",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-fc20-7271-9d6f-c360817f968b",
+  "conversation_id": "01a1ceaa-fc20-7271-9d6f-c361e6067e9b",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

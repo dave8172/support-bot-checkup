@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nCan my clients pay my invoices with PayPal?",
+    "timestamp": "2026-11-12T07:32:09.930016Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:09.930353Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-d448-716f-be14-4e5a703194f8",
+  "conversation_id": "01a1ceab-d448-716f-be14-4e5b7ca162de",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "PayPal payment methods for clients paying invoices"
+    },
+    "tool_call_id": "toolu_016PUcPSoUzcyY1Dq1bayA89",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1300,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 65,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1300,
+    "output_tokens": 65,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001625"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:11.140646Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeLTueaMgFuQMKWLyC2",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-d448-716f-be14-4e5a703194f8",
+  "conversation_id": "01a1ceab-d448-716f-be14-4e5b7ca162de",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Paying for Acme Invoicing\nUpdated 2026-05-30\n\nWe accept Visa, Mastercard and American Express on all paid plans.\n\nPayPal is available for yearly plans only.\n\nBank transfer (wire) is available for Team yearly plans; ask support for an invoice.\n\nWe don't accept cryptocurrency or cheques.\n\nTo change your card: Settings → Billing → Payment method. The new card is used from your next charge.\n\n\n---\n\n# Get paid online\nUpdated 2026-09-01\n\nConnect Stripe in Settings → Payments to let clients pay your invoices by card, Apple Pay or Google Pay.\n\nStripe charges its own processing fee. Acme's online payment fee is added on top: 1% on Free, 0.5% on Starter, 0% on Pro and Team.\n\nPayouts go from Stripe to your bank on Stripe's normal schedule; Acme never holds your money.\n\nClients can't pay your invoices with PayPal yet.\n\nFor bank transfers, put your bank details in the invoice footer and mark the invoice paid by hand when the money arrives.\n\n\n---\n\n# Refund policy\nUpdated 2026-03-02\n\n**Monthly plans:** you can ask for a refund of your latest monthly payment within 14 days of the charge.\n\n**Yearly plans:** you can ask for a full refund within 30 days of the charge. After 30 days, yearly plans are not refunded, but you can cancel so the plan doesn't renew.\n\n**Upgrades:** the prorated amount charged for an upgrade can be refunded within 14 days.\n\nRefunds go back to the original payment method and take 5–10 business days to appear.\n\nWe don't refund Acme's online payment fee on invoices your clients paid.\n\nTo ask for a refund, write to support from the email address on your account.\n\nThis policy replaces our earlier 30-day money-back guarantee.\n",
+    "tool_call_id": "toolu_016PUcPSoUzcyY1Dq1bayA89",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:32:11.143214Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:11.143851Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-d448-716f-be14-4e5a703194f8",
+  "conversation_id": "01a1ceab-d448-716f-be14-4e5b7ca162de",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQS3wcKEAgTGAI4AUIIdGhpbmtpbmcSDOTYamr8kB7ib4IzDRoMiAhgJs8TPASQ75cmIjCDDZjgy/Zlr39/5Rnen+O4STOgX6iG/VxOs1VYGw94Ce9VR/P110ATmiLm3ZB6FHsq/AbTld9aZFEfpyXu/Eyb6uiUGyiwkGqtp4pLaTlESb96qbGnVt9v+YDklyxuaS9xmGS5Tbq7x2CMGENh4Cx6MIyXdjShTDTv5xII6/0B8mf9Mms3s5CtDOUVKFrqPL72URzLsRDWL6mTtjutRYgRzA6zPYZtpezdeHwksuMY5Meo6dpKYwsNkuBzXJmR1j+xnct/HEmV6OTyN9yoQx7yP8rR0kq5s35hIFfZ5DK44DrzhMJrreBwW3FlHEOPP6yL08c046uNGebdTzFjlHx6HCwVw6wMuaW0+JBol90sX+jPYR2hpK//JfNv0o8qMnYBoDgI4aPJaAdCaM1b3NXy3jXnDDjl8Z0PXY/0RYOKeW0e2XbbVzHky/e3BO9cEscSa4UmWLao1RQc4I/pkS/ktCD+ta367lhywJhNKI2Xyk2/eVTJN3G8Ivk24DYLGJgUVXOcxE5p8YEepKpiZcCsWf8c0cu4WsDWTTdAQjGpUE/OSYIOMHK6yFmDrl+tcMZnbt1ZVA9x8EiFkQKFTqys4jzUOgC3LFDQGI82NIY2e9gCknEADtOjMaqIbNUea/+eg+I542ADKiR4ImmFYgzRpNszqs3WJBjK8ZBGv/iWqxqC1G4PRfC7R5pcRFwAwk1XFAQU6WACDZbTT0MKY/Z6jrYr3jlzN9y/Uso7SX0grTFjaVztEIuUPDRhpf0oi2+IC+DKWJDlWucG52JWaRk+OwwRHAUXEmvAqwc8z+pATJgIe6BADx5WbZ6Wt4iq5QxQpLeYix57OOorozX/JyoWRIjoGbvURwZ8x/VnFNOfdVw8I/mom7UkeMSrjIGuFUADaUlO9wEU3XLE00uuQzR+HV9xPQwNprW35Uy3z7F8mGy8zK6mZgawueq3LBIemmTndyGpsUOBm8xZOoF6ukhe4CwKiMShmrhfiUL4D2darByfKAViSZEOH/R5XKhu9COEVNpGhguuMX48jVB35RMAEwUWtuLE60CAPZXcX5x9+qtV0N6MVSvRoM/Hi4clygl8miMSH6LIFFkcdJrGogN2bwkuC7q52kYo7BI+jg6ZlOXq+Ff0XqQLIQNPMozJ2/Hh3GGe+f9aeBT6UcUf9PkfbSWi526jNWu7T2gJU9kfRBDSvQxJhr14f2SC7Htn1+KC1FwU29ykCF6DXlk/P4LPbaVCteKZPD/hqyUqD5/1GAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "No, your clients can't pay your invoices with PayPal yet.\n\nClients can pay by card, Apple Pay or Google Pay once you connect Stripe in Settings → Payments. Stripe charges its own processing fee, and Acme adds a small online payment fee on top (1% on Free, 0.5% on Starter, 0% on Pro and Team).\n\nIf a client prefers to pay by bank transfer, add your bank details to the invoice footer and mark the invoice paid by hand when the money arrives.\n\nFor your own Acme subscription, PayPal is available on yearly plans.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1974,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 325,
+   "output_reasoning_tokens": 135,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1974,
+    "output_tokens": 325,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 135
+   },
+   "cost": "0.0003599"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:13.061996Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeLZ7RkUAdbLHT6PNTd",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-d448-716f-be14-4e5a703194f8",
+  "conversation_id": "01a1ceab-d448-716f-be14-4e5b7ca162de",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

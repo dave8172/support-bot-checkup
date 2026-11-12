@@ -1,0 +1,162 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWill Acme refund its online payment fee on an invoice my client already paid?",
+    "timestamp": "2026-11-12T07:31:35.214753Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:35.215062Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-4cad-726d-8ae8-f1f6c871c8c5",
+  "conversation_id": "01a1ceab-4cad-726d-8ae8-f1f7229becc6",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSvwUKEAgTGAI4AUIIdGhpbmtpbmcSDLDGSQR3apZqSWrpfRoMb0BerefRhwaJjoJPIjArJ0aPvh+ybV05uvlb4niunBF6KoEBB4aazyptFkFcVb/rxbNJ5ZknE4OhjK9g5nsq3ASBjfSb09BgCfqRxfQT801g2uaNx2PIGg2YaPJdU1d7iDTFXeIuzl2x1Z6kgHJK5NOcxe9JuofoL4WPzGhegJdD7vID6HTb1L7TC8VwsneF2UDXtQyfEWAP0RpxLpyQkGlYYfP+XsQaXG/Y+IQf027JpDF3u5r4yCrFMEXn62KO9LIiCHu19IaENk3RDiN485kxnhC5eaGIiV6fcJ+gtOYtI61vLBSjnzZcwI2NZ7UzjleJMWZmH8KCuX4U4r3aARgSrf+CNE7u6XG4zOL3F6EhrvfvXcZV5+rVDkfdFNZgkopkqZrg43bbMpk2yrWHyf0tuBL/iE6u8CziQmtN1LkNP+VOIFvkz9ie6BpYBNWLSS8GlmphKLT8jMmTcYiLQlSmEkeR5T2BRodpjtwNUi8Ktd7yzglb50v3Fe4hU1t3S01I0JuSQ+gw7EmKnIj/QQS5OmlZzvNWHInrbqFt/RzYEQDy5ekpsvtCzMX6EobbcSFKxACYiYNrLeTllNd9zDSdhIAJpOq2NRY7w+7iRcVQSRh6liep5ELh7LGBojKYBV3kFdBMhzsq2IBGZp7Zvjwe7SBW39IWsE+Ea5xvNdEcPTDA2o399jvhXDWyPQZLyPfevVm6VljHSvpUw969ieg0BftKJKFhLRN9wlmTAIaPaNEINYktAMKPlGoQpIYyX00kvX66UjBeh6PTrSM6MDBYC2MiKyBfIC5Hl1gwSasY4aTsHiyr82QRuzBkzVwjwpcjWzJpeW7xvQG6SZCpg+uvZftcqzUbmi7ZDRIm/HtqSfmDTk1CH/RnNZckGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "refund online payment fee on paid invoice"
+    },
+    "tool_call_id": "toolu_011JFNztGE44Qjgfn6ahj9TP",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1307,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 88,
+   "output_reasoning_tokens": 25,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1307,
+    "output_tokens": 88,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 25
+   },
+   "cost": "0.0001747"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:36.434287Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeHuatpwmFp1VRaQGaL",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-4cad-726d-8ae8-f1f6c871c8c5",
+  "conversation_id": "01a1ceab-4cad-726d-8ae8-f1f7229becc6",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Refund policy\nUpdated 2026-03-02\n\n**Monthly plans:** you can ask for a refund of your latest monthly payment within 14 days of the charge.\n\n**Yearly plans:** you can ask for a full refund within 30 days of the charge. After 30 days, yearly plans are not refunded, but you can cancel so the plan doesn't renew.\n\n**Upgrades:** the prorated amount charged for an upgrade can be refunded within 14 days.\n\nRefunds go back to the original payment method and take 5–10 business days to appear.\n\nWe don't refund Acme's online payment fee on invoices your clients paid.\n\nTo ask for a refund, write to support from the email address on your account.\n\nThis policy replaces our earlier 30-day money-back guarantee.\n\n\n---\n\n# Get paid online\nUpdated 2026-09-01\n\nConnect Stripe in Settings → Payments to let clients pay your invoices by card, Apple Pay or Google Pay.\n\nStripe charges its own processing fee. Acme's online payment fee is added on top: 1% on Free, 0.5% on Starter, 0% on Pro and Team.\n\nPayouts go from Stripe to your bank on Stripe's normal schedule; Acme never holds your money.\n\nClients can't pay your invoices with PayPal yet.\n\nFor bank transfers, put your bank details in the invoice footer and mark the invoice paid by hand when the money arrives.\n\n\n---\n\n# 30-day money-back guarantee\nUpdated 2024-05-14\n\nTry Acme Invoicing risk-free. If you're not happy for any reason, we'll refund any payment made in the last 30 days, on any plan, no questions asked.\n\nJust contact support and we'll process your refund straight away.\n",
+    "tool_call_id": "toolu_011JFNztGE44Qjgfn6ahj9TP",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:36.437103Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:36.437784Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-4cad-726d-8ae8-f1f6c871c8c5",
+  "conversation_id": "01a1ceab-4cad-726d-8ae8-f1f7229becc6",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSyAcKEAgTGAI4AUIIdGhpbmtpbmcSDCCfVA5x15+bMaHsBBoMKiot91kXnCdPqmZ9IjDZk7MMEbHfGXgw9Y0e8h8t4ZqchFxDnYbguFkebO76wmCQL1RyZMIhfs6Q4Ebf/Q4q5QZX9dV5b8I8Zo+HhAYOe5WxDaJYQDp5fqtNSCgT5pvyMwTdFxeD63qgBuRvQ4xrdUHwX4PnYuVj1nMvcaue8yu0EH8bf/UyxZ2R5LOOzOuPWNJVrLf3Xm58YCoyVb/be4N5UnziL4MA84zRSZpTZNpF2UMYBfdRoznxLa1X/qfKZZU3mE0Bj0a1T3cZjVAqLXLBTsx2O82tKkiMVD2+Kh6/mMUK8/b2rfjKUxpO4bSC+gbJc44Thy0qQWf2a5As7nLR/EaNmPzJ4OnGSewh6UXzbw2H5pqocBFN1lAazQd8MaqMN8GoQcEJ9CaujpmPuz1U/RdK6UeoMzlCkyNsyHzVGBkQYDZvOKWQkR9tZiQMxvoeVyGkpSlKEe6ob2djmoB5E7iVaPC76UPyTX0Vj3fU8dXn7ih6fIDfnA1Ny9BX2a8eGISGqhPrkabElph99Qlj1Rjzv4i0cvq4qrJ5GmPn98caCXRqMMQi+6ITRIkMc49gsn5YTEIordjtKpkWLg+byOWict6Lx8vf9msyqFpRlI5qUa1Z3x2Dnt7UgxSlEj6ADLzU5A2ePV4jEME3j4ZRIP+xtnz0YaY+bnP5dwqYRV/1DafTe0RYnqoeuqWxSNp0EdXeqPz4kzdWtsOnOmZbzvPXPO9aVNJ5Fa+SzKCd0eRXzs2a8M+8cnmP+PgRz43N8rJ4lnN6DFjy3MSFfkUrbx4g2l4uY9MR9CJl8o52g1hhbEhEIKeOML6XQN7U592H5ouJFLJ8AAYVnJXMdlyHB+12P/848s1YAYMyYjPXkgrBFC3EDcElFvmfw9gz9AYMIqoYbsjV95ILQmULlOmme6eOHIHJ01/3BB/PHVehOfgukOedhArCm8kNinRRWBgla0ngyZYe/ZlocQHpxkPg74CVTBjG7MoY6xH/lWrcpJ9wECtRrw7MFksah6GJv3J7jc6PXJ6WUeDAWkK1EzCe7W+Cx8zLR+EPKcBov5PE04T2VONT1nf8fv5VFzZNkA4BtBHdmMIuNXiRkRMgE0LpmZGaVkIFMGGWLaecTz8Yg/owROjo1zTTowDv/r0G3uxt+7zdOmkDPMdUBgh9Y0skz8V7XegkeuZybwc9w+4unOROOZAXhnNszMHI1d/2D2QqC2OA2/iQhUlTY/NVHVgAi+5/2hgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "No, Acme doesn't refund its online payment fee on invoices your clients have already paid. Acme's current refund policy says so directly.\n\nIf you have a different question about your own subscription, such as a refund on a recent plan payment, sign in to your account or write to support from the email address on your account. I can look into it from there.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1958,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 183,
+   "output_reasoning_tokens": 84,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1958,
+    "output_tokens": 183,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 84
+   },
+   "cost": "0.0002873"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:38.238515Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeHzmhHo3rcTWN89Tkk",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-4cad-726d-8ae8-f1f6c871c8c5",
+  "conversation_id": "01a1ceab-4cad-726d-8ae8-f1f7229becc6",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

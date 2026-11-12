@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWe're a registered charity. Do you offer any discount?",
+    "timestamp": "2026-11-12T07:31:15.719339Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:15.719669Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-0085-7413-b45a-6f020dda4367",
+  "conversation_id": "01a1ceab-0085-7413-b45a-6f03ef2cdf91",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSuQUKEAgTGAI4AUIIdGhpbmtpbmcSDEnQhTmBjvGuOeF6oxoMP6KK3Nsg3exjPMJuIjCRouD5Im7d8Yp0KQOa9X16f0afh3TkqWGVtmPwL0pVmCyEXg889q8F8Qg7/RLLXBIq1gSrfA6AFT5l5tsI7+scbY5PBEx5bBB026bgK/inAI0E+1B0q/fwKJgggBLDfWJOTi+8UvBqYnzU3sOl1GQymjyIn6sNsGul1G1vEK21gmtuWR1Yjm1i1PwODxIQB95343sQdiWH+51jkFC5C9I1xtVbtI3kKX9cpEXrR+bj714V5Td+V5kWICS0PU7+2vnFYTaOUxIs+5UcIsAuq8bzXzPLvJy9dCZTML21UOUStInboso6Pqp+ND344+9zqoL50oo0Emzm63YHBracXsLMrNxYddfIMuxu1wb3ZdLus78h7N2iZGVbfI7yEVK1dhMCatsjRdOMgr4VQfl3XSlxPp+GW6GNc1hNi3V0Clz1L0/9vafp9q2lHU2dCaz0M/qnjwmwNDgCec5UUAdgXynjwYzZ3CKrF3EOmuLwiob3a2DOoc1yTvosFwrVTBJ2DseSp6UC3m2K4iv72sZgnMRvB+asqUpsf7b/joOCM92eA/HwdH8u0uLYeGaLIqw6CJarYXN9K73HV5u30O04oe0PhN+C45NVo92MJp/ppZRcv2SFf0DNSo3AQGdG+9XZ5PYzXjdrKz+c6MnSBM58aHxLRLbuuIonSscKVoYZ6TRWWf2tnjBsHELwuyG8611L8Oa43FnxaGqr7d7dXu18vqLP6cIpeHDkB+C3XPuQKA8gk85HDd5Tdxy1+oH0GzJzd7D0/kf5ULp25LHFFSRuA9GcHPbZMgD9ApMyWTdoOD7qKoLfI77vfIeDCU8EQWVhxeaOZv9AK6RFS/VC9WxhiQeaanfR8LGohDXaGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "registered charity discount"
+    },
+    "tool_call_id": "toolu_01MPK6W8dMCTjWbCFusjo4G6",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1300,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 78,
+   "output_reasoning_tokens": 22,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1300,
+    "output_tokens": 78,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 22
+   },
+   "cost": "0.000169"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:16.926945Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeGUF8h5oMPyoRgy5CB",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-0085-7413-b45a-6f020dda4367",
+  "conversation_id": "01a1ceab-0085-7413-b45a-6f03ef2cdf91",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Discounts\nUpdated 2026-09-01\n\nRegistered nonprofits get 30% off yearly plans. Write to support with proof of registration.\n\nWe don't offer student discounts or discount codes, and support can't give other discounts.\n\nYearly plans already cost the same as 10 months.\n",
+    "tool_call_id": "toolu_01MPK6W8dMCTjWbCFusjo4G6",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:16.929390Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:16.930146Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-0085-7413-b45a-6f020dda4367",
+  "conversation_id": "01a1ceab-0085-7413-b45a-6f03ef2cdf91",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Yes, registered nonprofits, including registered charities, get 30% off yearly plans.\n\nTo apply, email our support team with proof of your charity registration. Since you're not signed in, I can't see an account yet, so you'd need to be signed in to the account you want the discount applied to. If you don't have one yet, sign up first and then send the proof.\n\nPlease note that we don't offer student discounts or discount codes, and support can't give other discounts beyond this one.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1475,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 145,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1475,
+    "output_tokens": 145,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002200"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:18.373272Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeGZPvrvdCvEy5sMb1w",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-0085-7413-b45a-6f020dda4367",
+  "conversation_id": "01a1ceab-0085-7413-b45a-6f03ef2cdf91",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

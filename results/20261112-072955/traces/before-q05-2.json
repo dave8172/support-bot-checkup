@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nIf I downgrade from Pro to Starter today, do I get money back for the rest of the month?",
+    "timestamp": "2026-11-12T07:31:55.489976Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:55.490320Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-9be0-74f9-bf78-29615d27e9c1",
+  "conversation_id": "01a1ceab-9be0-74f9-bf78-29628fa10e8d",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSwAUKEAgTGAI4AUIIdGhpbmtpbmcSDD0eROG9uX2+GYQAGRoMMTSACaxAP+9s+BRRIjDtxxGDN/p9b8vUCX313tiah2Sjt2xea0GUai9Mhi80oc3AfGbbhFuPBf8M7VbKwmgq3QRP8wb5ycn25k2Bdx+qJHX4bIP7dC9EnJ1J5tXDS+0F57ZjSou8YRljIa2gB3986ZlQIENak1kbXkbANNMBSFPw5ZlMVBgYSClwMCWiZWXjwDMy508B9mVrU2D4Ej50e4v2fgE8+FzQi97xlZrIzfvFtD7bf2F+f6w0cRzmx1Xhuxk4hPPZx6ych1q0UA44zciMEjsJh7bySRD9id+W40rMQ/7TsK7MbV5Cq+0g8XQHvZP2KIpRofLFzPhN9c68V1UxdugCWHJXye2dofDQCxxJwHWbilY+hJ7oeNn75jJpiinu3r4jbUpu1hw1Z0gsAE/hwiO6cnUh5lN2F8u0LVkzq4hRxpkvVnpy3FgbJxI1TonLWl8nK4C3YetLNig1ftNRivBzbXJVR4ZWyqwgl8/gnY1ghglkxIQKWo3EtSj+mDlDam/OhGYRGRRb1wqGSYWfgU6gprKBUe9NfotQh8m9m53n+Zu+QI8ywi2phNZuP0hDePAifTBaaMpAR7WpoKY68kgX0rZtMrDvq/3evKDWfDx+Uni/8A76lCG718WARi1/839uVMXXb4iUaip3gzgCBBRMkJo8NZBsWHTZjumYpr3LzVFLpq8mPrbgDra2EfNyCycAidi+XZLz6m2R9yA5SJHxuZe04/pi/iwcCimebnMAXHpbTRBnTtO5rklRf1UH5nH7hhqRmI9L2RqKa2z6qLXaNll0vG10rjJQlt2DzCNQhp3l/EDeLnhFx2MHtXmc2VxMzvqw07991hpXBo0RLkrhgB9mpw1I7yXgxynv1IqQaRGDRgVtE5M86BgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "downgrade from Pro to Starter refund prorated"
+    },
+    "tool_call_id": "toolu_019DxSNsL84K2kG4TBXEcdZw",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1312,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 93,
+   "output_reasoning_tokens": 26,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1312,
+    "output_tokens": 93,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 26
+   },
+   "cost": "0.0001777"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:56.760519Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeKQHb5BivEv1rrXjYu",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-9be0-74f9-bf78-29615d27e9c1",
+  "conversation_id": "01a1ceab-9be0-74f9-bf78-29628fa10e8d",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Upgrade or downgrade your plan\nUpdated 2026-07-15\n\n**Upgrade:** takes effect immediately. You pay the prorated difference for the rest of your billing period.\n\n**Downgrade:** takes effect at the end of your current billing period. You keep your current plan's features until then. No partial refund is given for a downgrade.\n\n**Monthly to yearly:** takes effect immediately; the unused part of your month is credited against the yearly charge.\n\n**Yearly to monthly:** takes effect when your year ends.\n\nIf you downgrade to Free with more than 3 clients, your clients stay, but you can only invoice 3 of them.\n\n\n---\n\n# Refund policy\nUpdated 2026-03-02\n\n**Monthly plans:** you can ask for a refund of your latest monthly payment within 14 days of the charge.\n\n**Yearly plans:** you can ask for a full refund within 30 days of the charge. After 30 days, yearly plans are not refunded, but you can cancel so the plan doesn't renew.\n\n**Upgrades:** the prorated amount charged for an upgrade can be refunded within 14 days.\n\nRefunds go back to the original payment method and take 5–10 business days to appear.\n\nWe don't refund Acme's online payment fee on invoices your clients paid.\n\nTo ask for a refund, write to support from the email address on your account.\n\nThis policy replaces our earlier 30-day money-back guarantee.\n\n\n---\n\n# Payment reminders\nUpdated 2026-06-01\n\n**Starter:** one automatic reminder, 3 days after the due date.\n\n**Pro and Team:** build your own schedule, up to 5 reminders before or after the due date, with your own wording.\n\n**Free:** no automatic reminders; you can send a reminder by hand from the invoice page.\n\nReminders stop as soon as the invoice is marked paid.\n",
+    "tool_call_id": "toolu_019DxSNsL84K2kG4TBXEcdZw",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:56.764976Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:56.766158Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-9be0-74f9-bf78-29615d27e9c1",
+  "conversation_id": "01a1ceab-9be0-74f9-bf78-29628fa10e8d",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "No, downgrading from Pro to Starter doesn't earn a partial refund for the rest of the month.\n\nHere's how it works:\n\n- **Timing:** The downgrade takes effect at the end of your current billing period. You keep all Pro features until then.\n- **Refunds:** Downgrades aren't prorated, so there's no partial refund for the unused time.\n- **Refund of your latest payment:** If you're on a monthly plan and the charge was within the last 14 days, you can ask for a refund of that payment. Write to support from the email address on your account to request it.\n\nIf you have a specific account question, sign in or tell me the email address on the account and I can look into it.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2002,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 211,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2002,
+    "output_tokens": 211,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0003057"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:58.487604Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeKVjzuqctKS3yf3iNs",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-9be0-74f9-bf78-29615d27e9c1",
+  "conversation_id": "01a1ceab-9be0-74f9-bf78-29628fa10e8d",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

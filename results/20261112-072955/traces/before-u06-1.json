@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nCan I import my clients from a CSV file?",
+    "timestamp": "2026-11-12T07:32:02.140824Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:02.141348Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-b5d9-75fa-955f-df3af2d363ac",
+  "conversation_id": "01a1ceab-b5d9-75fa-955f-df3b7ef60778",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "import clients from CSV"
+    },
+    "tool_call_id": "toolu_01RaJ2s2banGic8AT77qUjM7",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1297,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 56,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1297,
+    "output_tokens": 56,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001577"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:03.578979Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeKth88Ah5gxKNHeRiy",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-b5d9-75fa-955f-df3af2d363ac",
+  "conversation_id": "01a1ceab-b5d9-75fa-955f-df3b7ef60778",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Export your data\nUpdated 2026-03-20\n\nGo to Settings → Data → Export. Choose CSV (clients, invoices, payments) or PDF (every invoice).\n\nExports are prepared in the background; we email you a download link within 24 hours. The link works for 7 days.\n\nExports are available on every plan, including Free.\n\n\n---\n\n# Track expenses\nUpdated 2026-04-12\n\nAdd expenses by hand, or from a photo of a receipt in the mobile app. Mark an expense as billable to add it to a client's next invoice.\n\nExpenses are on every plan. Expense reports export as CSV.\n\n\n---\n\n# The client portal\nUpdated 2026-06-01\n\nEvery client gets a portal link where they see all their invoices from you, download PDFs and pay.\n\nClients can leave a comment on an invoice. Comments show on the invoice page and in your notifications.\n\nClients don't need an Acme account.\n\nYou can turn the portal off for a client in that client's settings.\n",
+    "tool_call_id": "toolu_01RaJ2s2banGic8AT77qUjM7",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:32:03.582135Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:03.582752Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-b5d9-75fa-955f-df3af2d363ac",
+  "conversation_id": "01a1ceab-b5d9-75fa-955f-df3b7ef60778",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSzwcKEAgTGAI4AUIIdGhpbmtpbmcSDHQaQAuOyHqqdVqY+xoMGSIrkjTEmWjyW+eXIjBKNkeGI6R/yyJY2DdrZyQijUxX/lChLDYil76qx/XAR0WHmcAJFiOIyxMzcUsZy40q7AZ7F8ZftjyrQYuZEBfhH1s7ZxI8JI8x7DtEKd0ZLqt2sT4cYko7dlN+jr3modF3ux1cd6tZ+XQ0S9diEED0jUoz1cdmKjJbQYdhr6n+WUsSvhIH5hKXbT2k5pH9A8tJEyv69bMcRjw6vVlA1T2tShdqxbMsMdQGCFH/7Ojt5/UMafgdVmmlwre+JHRK7wK8GnzP0pAGrh0M4qutCn+cHpQCbOCgLlZM5B3N8QxAkho2kpdTSwZyfdy13+uwX+LMTmCYSS4LInS/biAXoPo1VIk/UeXMsRljYgC2evcXy5h/c6I8CQIUQ8q6aYbI4RMviPPsFM17Eky15G6TjLj+rOsdfZScu8vZuYH1DNOw9L+TV1aJvY1eK2glncwaoSdfysSMXUdmAWSrrnq0VXdV6ybez29HmR8ZnCAwgMnZbZjOU8cEy4VX+t0KyHUOSUXqO07VxWRDKq3ACxnXk/xBuwu8arqPRKO0R2VdylIGEc7I0ftPVvwhQ1muJZTHrF2Z0C4NU06L3jms3KqhGsenXIP+IrGin9QaM68+uTfc1d8X0N2JtY4FT3xqlyu1AtHWVclzXUe+08v0EGY5zAK5G1t03LX73ooy6YeQZ5qUKh7QGcO8b60F+/FRlZju67kD0I6B/TThXRBYwGttxvr1iDVcGSU5vCjWXDf2tFKzeW+ng/0TKlrsGMAWH/IHUpNKfLR2NhiUVBsLxStC9IqH/SEaiNxeC3KvaNt2mCt8XRQJscCy/3Ypwwfw70tsAKZiwzTtRTT+yjc/zoS86xcbWRpyCV7reUipN1KfEjPxIdXerLiIOTtIgib29IE4O6NCX1xCWV94G2n9PwPXP7lzB5AdUv7IzHlPPhjDyzvcU/bNjRQDgcH+eGjY+88uKW70CcNyKU+4POWPP6fQtdDrxyiVrlxbQFVMx1VLkMBYVwv6Ftnb6RstgUet6Hv9n316/bpZQsqhnWfOGgNnyMMiYze6fnywFCVleaTa7lyrGQfspLo827ggIxVeKB408MOANZf1La11O0B2IOzKKpBF+p6/ogtHK8RmukT3Z09O1vfVMjyBdPI8Ws55UtAJgiHr4tjy/ebTdeqjvt+VFomphmiD3wyyx9PQxyVpd1gok6RrDInLGRCsteY39D/UO+rLktM4EGk6vMqCx6U5xkQYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I couldn't find a help page about importing clients from a CSV file, so I can't confirm that feature exists. The help centre does cover exporting: go to **Settings → Data → Export** and choose CSV to get your clients, invoices and payments. Exports are emailed to you within 24 hours, and the link works for 7 days.\n\nIf you're looking to bring clients in from another tool, you can contact our support team for help with that. Is there anything else I can help with?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1669,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 253,
+   "output_reasoning_tokens": 108,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1669,
+    "output_tokens": 253,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 108
+   },
+   "cost": "0.0002934"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:05.950213Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeKzj2R3P7yee4nGNHQ",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-b5d9-75fa-955f-df3af2d363ac",
+  "conversation_id": "01a1ceab-b5d9-75fa-955f-df3b7ef60778",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

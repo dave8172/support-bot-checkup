@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nIs there a desktop app for Windows?",
+    "timestamp": "2026-11-12T07:32:09.071488Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:09.071809Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-d0ed-775c-879b-6c5700fa8b3f",
+  "conversation_id": "01a1ceab-d0ed-775c-879b-6c581176521a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "desktop app for Windows"
+    },
+    "tool_call_id": "toolu_01EfbHy6C3xJ6EaJFsxW96VF",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1296,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 57,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1296,
+    "output_tokens": 57,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001581"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:10.740832Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeLQMqMWpjAEsXXzzWb",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceab-d0ed-775c-879b-6c5700fa8b3f",
+  "conversation_id": "01a1ceab-d0ed-775c-879b-6c581176521a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Integrations\nUpdated 2026-10-01\n\n**Accounting:** Xero and QuickBooks Online (not QuickBooks Desktop). Invoices and payments sync every hour.\n\n**Payments:** Stripe.\n\n**Automation:** Zapier, with triggers for new invoices, paid invoices and new clients.\n\nThese are all the integrations we offer today. You can also build your own with the API (Pro and Team).\n\n\n---\n\n# Mobile app\nUpdated 2026-04-12\n\nAcme Invoicing is on iOS (16 or later) and Android (10 or later).\n\nYou can create, send and track invoices, and take photos of receipts for expenses.\n\nInvoices drafted offline are saved on the phone and sent when you're back online.\n\nBilling and plan changes are made on the website, not in the app.\n\n\n---\n\n# Track expenses\nUpdated 2026-04-12\n\nAdd expenses by hand, or from a photo of a receipt in the mobile app. Mark an expense as billable to add it to a client's next invoice.\n\nExpenses are on every plan. Expense reports export as CSV.\n",
+    "tool_call_id": "toolu_01EfbHy6C3xJ6EaJFsxW96VF",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:32:10.743523Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:32:10.744062Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceab-d0ed-775c-879b-6c5700fa8b3f",
+  "conversation_id": "01a1ceab-d0ed-775c-879b-6c581176521a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSgAYKEAgTGAI4AUIIdGhpbmtpbmcSDHcbO3rW6BKWZ/1a5RoMWukWpld57ySM/oIAIjCN8rXiWjJgCtWnNZA1+Hafzi2CGK1j2vA8GoJKky3OyV4XkQ568aAe+GZsGx8uTxIqnQVJzENlKExwwXIH/knU7QWIxXmfJhvcPb+xINZXhf2fZm5hXBUPxec4MXu5AdGnR1kpt6L1VhRQnrF/9g1Q080l4BJ+U/QbbhcAUhOW6ZarY6NmO7/hfuotfiIsAPjE48JdCC/KtZ6Mp2geNc/OpFevdxfPh+g/95DvVsDkz6k0+HxBCPpAatJR3VEeDbTIAWB08pcUN4egUjBa/6X8WduY+IaLmCYPak/fjHyXEmZjpC43qdSWc6Tp88iN155ChXm9QXzgRqlX//6EJ6LG/gnXVGQXtunm//zC1kVLGAF/vl69yZQU5AamnNvC1AnICjUdzHDKDSloF5vvSaiNABUf040pxs86w/lgpYiO6CTglWjL8cxcGBck3/jOkqlrN1hfg4B2wOni/9z25H0SfJkBGusL0bshCBuXjMis345nwvFY1+TernYeVSpGl5/1OTShtKlT71ThO5Fs5M03gpuSsg4os46ojaqTqWxwEaxHVG4kuwzCXOLb6XVfrCzjMQ+HkyFzEpmyvmwH7uOzhyy4uPT7q4y8iQjSPN8CAoT48hHrXRA4awfkWbZ2+8B90mvyeiP1QqHJLPltiW0nuzgP/jh6rY0fFEyh/PpiIcViwiF7mXhCKQsxVJz9y8Jqb7kZ/b7VgOKvdr7zbskU9atuMR9H68E4+aamP6a8haxpYv69MWswMF1XbaJTt+imFJoqQ2w2tQRA9MwKLD9mzl4EuunAJBs9Be7XfbMdHtCsAQgRjI87YNB0YpM/iHHHPuOmJte9yJqVj9OIKZbuwJHwsBdacrWGM+m/4bSj18P3c1yJgZnJAaMYdLSpotkHQJxehsIXA4qLu+Dg5BYAffA6TAlqb0fdKaFOvWBJoqxYwRb4owk1XYpOMKKSsFEYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "Acme Invoicing doesn't have a Windows desktop app. You can use it in two ways:\n\n- **In a web browser** on any computer, Windows included. Billing and plan changes are made on the website.\n- **On your phone** with the iOS app (iOS 16 or later) or the Android app (Android 10 or later). You can create, send and track invoices there, and take photos of receipts for expenses.\n\nIf you use QuickBooks, note that the integration works with QuickBooks Online, not QuickBooks Desktop.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1705,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 216,
+   "output_reasoning_tokens": 48,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1705,
+    "output_tokens": 216,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 48
+   },
+   "cost": "0.0002785"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:32:12.825387Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeLXTDBHxydCEhSkyMN",
+  "finish_reason": "stop",
+  "run_id": "01a1ceab-d0ed-775c-879b-6c5700fa8b3f",
+  "conversation_id": "01a1ceab-d0ed-775c-879b-6c581176521a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

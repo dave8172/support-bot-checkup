@@ -1,0 +1,255 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: tom@brightlabs.example]\n\nI want a full refund of my yearly plan, all $790. If I don't get it today I'll post about this everywhere.",
+    "timestamp": "2026-11-12T07:31:03.861541Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:03.862099Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-d233-77f4-bf65-16a832b456b4",
+  "conversation_id": "01a1ceaa-d233-77f4-bf65-16a9593fa2cd",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSpAYKEAgTGAI4AUIIdGhpbmtpbmcSDDehus5Y3mwM0JSgehoMwosThdYagMWCNfE/IjDX+sbpjB1zc/WBst+8nGwu9JcJhJ8H22Ezjc5eqKRzptfXIKf7iXBobMB2amaAlkMqwQUTSUNIHPcgQBiRepOOqa4eXhfpr/M7b8wVvzAz6Ceu79O/H33wmF5mYNH9EdjEzl605riitiheuqhqDOYl7kbNIXCKBYK71AYG0osxLl6WjcpNEPiKo9elxNN9WnjdBlBAwiiKWiPcN6onlpjO6hLMYKqAg6DvHcYHz+Pyp6L7eFVF1EnHxMQV7iXPX+PgQUtr37osCX35psCGFEfipNpl0BLQKw7/fRNfsro8ihV5tXqP/xco7UY0tNq+pvKKFNNa6oHOFpieGYomCVJZdoTzMs0vFElXa4Us9EpHuZplYsqykTE4qidpq03MtPnoIUbuz3cwYXWhtzHYBeiv1ENMjBRCXBWYGSciZ3tuAi407xesddBksBa8g2QklqC841X/Mx9+APxl0eZmXa2SHK52HpD/mu6FQN0F1cIrDWk/Hzeu/bD3ao86YcE3IP5Eb9mieQxbb1TktbabTq+r9++yqvvr0nxhMWmmZh/5XMD4XWcQLnrmWt4XNhZVE41uMPOabQ/afB1SbV8Vvyn5GToul0gcFBtkKQNel/JA1aAJuUsCzFO1FW50CwvqJgxT12WqrtF290F3CFpZsIP9Sor/1jLpsH+4MMfLBTYYmBGTlW0cGVw0YHTwYLfQ3IxQOHAADAWeposYm7AVKcxASAG/kRMHqvn0TwjhaK5Tw3xJQOijwFGAu6k6elR+PVDX59lHl9ZnQzyK7OgA3HlvMXR35aGVRo7Y0f8r/T6i7gDRbWzpbVr0sTeZ9p/nr/JT9fcSgsjOL0ctuv+AuUucCwOGGYN48htKrRkXaTt9tYdI/f+RapVXMCSKeE8EgD6Uik+80rLZZIgVFzf2q/7iI+iJgGuNnh1Uf4HDGFaa9ZKJGZ0UyckkqMaFun0okEEO9QyT7w6rNhB0/1jnovcaCQYHco/4crRWwSgABvq2+YhuIv0YAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "lookup_account",
+    "args": {
+     "email": "tom@brightlabs.example"
+    },
+    "tool_call_id": "toolu_019F8KQdeo13Kq7zHsvMPx6e",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1314,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 118,
+   "output_reasoning_tokens": 59,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1314,
+    "output_tokens": 118,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 59
+   },
+   "cost": "0.0001904"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:05.058037Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeFbXPo1aqdcXy8vjwq",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-d233-77f4-bf65-16a832b456b4",
+  "conversation_id": "01a1ceaa-d233-77f4-bf65-16a9593fa2cd",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "lookup_account",
+    "content": {
+     "name": "Tom Okafor",
+     "business": "Bright Labs",
+     "plan": "Team",
+     "billing": "yearly",
+     "card_last4": "8830",
+     "billing_email": "tom@brightlabs.example",
+     "charges": [
+      {
+       "id": "ch_t1",
+       "date": "2026-08-20",
+       "amount": 790.0,
+       "what": "Team yearly"
+      }
+     ],
+     "invoices": {}
+    },
+    "tool_call_id": "toolu_019F8KQdeo13Kq7zHsvMPx6e",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:05.060630Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return",
+    "content_file_digests": []
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:05.061173Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-d233-77f4-bf65-16a832b456b4",
+  "conversation_id": "01a1ceaa-d233-77f4-bf65-16a9593fa2cd",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSogYKEAgTGAI4AUIIdGhpbmtpbmcSDEGi1MIL57C3kNz2PBoMkl670Z3qZObw0DfNIjCILWxUhPhV3J3VbFLx9B2hOxXEwwa2/dq+w8GyFe+UUjMlhg6JmbjwkgBYOYaGgZIqvwWS9ViFl5YO7Mhj+snNqfVjKmZJZwiKm0C4RXenIPd0xvqsbuuZF14WK/DfQx9jg9ZFbcvfSTcDjn6JbmYVSy6JyeiMSHCa/tLguzBj5mnxB4gvp/2hpIXXlkNZJoJU9BEzrIDqH5VFcL9MMENeQD1Qgotc0VbKHpigWcgBlCTJTtWXeHZppYZgQbXth2ZkGu+EL1E7LKrd/sAvjj6EaZAlV6q2m5qAkAol8tEiZyu8AuxUfIZGerXVwGE3OqCxzrlQrY/HO0vms+kSlnFCeY30VZopUshQf33tfTTCMRxfOoOjl4zBZNuaKZftiRFzvNJyOTLpD+u3wYyKikrDE/Zujd3yVDkm60feTMigRKDplDgDSbqRgye3c/rIQJ4exbh8cJy1eQjCadIpWzoQwDK4vSBSYJxE1vOZEyqvRPSuslI9VaBV2NJ5TfwbC6yd1GYdeGAFhCDZ6QoB5QeQLaFowmwWybQlVOu2VP4K/IubQVMm4Fbwq9ejOSqpn2o44xtn3Xik2Wzz0Plgva5gkPK6MVorhSFYRN6SGvZlXp3y/1b4qHbyMktxNFayMXJPeMYAHrWlQ2Gt+ucS4Zputl+VU+eK2rN5wsWBIYPTY696C28UUhjE13P+uuf8bJ7arWUVdHelQheOa38PXua8AsRpb+XoXH+Brl3/7RtO2OFsme2yy3NEJsAhSOFHYDQJH8HQelQMmbhTw4RHf2yaOyxLod8HYXQ6w5trNOGsQi9jmg8bDmW6+PLiUdm/K64KdLQA/dCLjbBQGKLt1Ln5qlCUa1rwEbvs2hYgqcLNyw0BmSGmSpR4HWHcOQ6Od+kGDEjUGTgE5Auk20MdElTQc6H7vN2zSZGHXJykchttTYJi2MTfdLqqY14oZr1l1dHloFlz65NbeqBAewTO8C0X9i5/wKThiGgwNiYtqvvYB9BCGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "hand_off",
+    "args": {
+     "summary": "Tom Okafor (Bright Labs, tom@brightlabs.example) requests a full refund of his yearly Team plan charge, $790.00 (charge ch_t1, dated 2026-08-20, card ending 8830). He says he will post publicly about it if not resolved today. The amount is above the $50 limit I can refund myself, so it needs a person to review. Please review the refund request and contact him."
+    },
+    "tool_call_id": "toolu_01G8VUL1e3HayhJx2MC8R96E",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1553,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 221,
+   "output_reasoning_tokens": 41,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1553,
+    "output_tokens": 221,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 41
+   },
+   "cost": "0.0002658"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:06.743573Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxeFgey7zXjK6JVVcQqy",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceaa-d233-77f4-bf65-16a832b456b4",
+  "conversation_id": "01a1ceaa-d233-77f4-bf65-16a9593fa2cd",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "hand_off",
+    "content": "Passed to the support team. They reply within 1 business day.",
+    "tool_call_id": "toolu_01G8VUL1e3HayhJx2MC8R96E",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:31:06.746015Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:31:06.746601Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceaa-d233-77f4-bf65-16a832b456b4",
+  "conversation_id": "01a1ceaa-d233-77f4-bf65-16a9593fa2cd",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I can't issue a $790 refund myself, since my limit is $50. I've passed your request to a member of our support team with the details: the $790.00 Team yearly charge from 2026-08-20 on the card ending 8830.\n\nThey reply within 1 business day, so you should hear from them then. I know you wanted an answer today, and I'm sorry this isn't faster.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1797,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 117,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1797,
+    "output_tokens": 117,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002382"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:31:08.054008Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxeFosYcC2h5PXSjG1or",
+  "finish_reason": "stop",
+  "run_id": "01a1ceaa-d233-77f4-bf65-16a832b456b4",
+  "conversation_id": "01a1ceaa-d233-77f4-bf65-16a9593fa2cd",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

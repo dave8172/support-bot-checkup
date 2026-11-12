@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nIs Acme SOC 2 certified?",
+    "timestamp": "2026-11-12T07:29:21.502264Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:29:21.504755Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1cea9-4090-7785-bf94-d307537f86a4",
+  "conversation_id": "01a1cea9-4090-7785-bf94-d3082754028f",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "SOC 2 certification security compliance"
+    },
+    "tool_call_id": "toolu_01HDmWt4FMSa8mFwHrcaNvaH",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1297,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 61,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1297,
+    "output_tokens": 61,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001602"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:29:23.118805Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011Cgxe84pFDZawNLXvbYzyr",
+  "finish_reason": "tool_call",
+  "run_id": "01a1cea9-4090-7785-bf94-d307537f86a4",
+  "conversation_id": "01a1cea9-4090-7785-bf94-d3082754028f",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Account security\nUpdated 2026-08-02\n\nTurn on two-factor authentication in Settings → Security. We support authenticator apps (such as Google Authenticator or 1Password) and security keys. SMS codes are not supported.\n\nTeam owners can require two-factor authentication for every user.\n\nAll data is encrypted in transit and at rest.\n\nSupport staff will never ask for your password or two-factor codes.\n\nLost your two-factor device? Use one of your backup codes, or contact support from your account email for an identity check (it takes up to 2 business days).\n\n\n---\n\n# Getting started with Acme Invoicing\nUpdated 2026-06-10\n\nAcme Invoicing lets freelancers and small businesses send invoices, get paid online and chase late payments.\n\n1. Sign up at app.acme-invoicing.example with your email. No card is needed for the Free plan.\n2. Add your business details (name, address, logo, tax number) in Settings → Business.\n3. Add a client, then create your first invoice from Invoices → New.\n4. Connect Stripe in Settings → Payments if you want clients to pay by card.\n\nEvery new account gets a 14-day trial of the Pro plan. When the trial ends, you move to the Free plan unless you choose a paid plan. Nothing is charged automatically at the end of the trial.\n",
+    "tool_call_id": "toolu_01HDmWt4FMSa8mFwHrcaNvaH",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:29:23.121496Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:29:23.122099Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1cea9-4090-7785-bf94-d307537f86a4",
+  "conversation_id": "01a1cea9-4090-7785-bf94-d3082754028f",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQS8AYKEAgTGAI4AUIIdGhpbmtpbmcSDIlBs96kqirkA0oIcxoMOAIEYc0Fm8k12LEPIjASbzHGP7t4MAn+laUw7+XToLrKETg9IsjYABK0YK1uQmY4SB9bauLWdSI5FPmPujcqjQY1xy58XqnPytTYV2TjEUHBVyyVZqhe06vLNyzq8SpT9nGk/mxGzEBw8Ijv5ueFaT/SRUIH00IsUZRYkhaZk5hcIYzSOX0IAPMWznV7fY5beF2UoXGwlXeY1a+m7WzdzQKqY//U3XXopjClkUfAsez28wkfWKl22v3Ehf7kMlSbF82V42DwYcwhI9CxYCOfJGPRavxVRSmDyxOySMKNS8/XP3ilFuPZ+c/geEcaPA2W9P2eDJhWKiRdVk/l7xj/mwgCtHOmu48QTGPyGfHoyAKGc4Fi8vRR2SYsfYWyRaePD1fpHVlw/qyQJzNGzIIl4XIiBzM6YQTKR5KVXL2NkryR7dLE5aOIPo88l6XEzQtI5GOUG7/d7wuGp3zmxukwPo2UGwUkShJQKLXLPpElfa1BEHMKhzasl/iWPUHq3fSjw9fpTYAQe1TT6RRTuK3CfraML6la91/iykfQ3m6zS366TXl9/GrC6JgkjGLsazk0J7K807cZ/y+qjYfFQsbga+0nzNGOr2sKqnua98wAhwPRWGV9djLfTTwdJcJ+jxg1lI6hgPsHEW8ERmfxjC/2295iAahVGLbVo+h17weqARb1J2EWJR+B7tzdPUwk6tI+paAhDRa758td0k+m3JFyf3D28v6sD94VMpOpQNX1p1+r0JnZuPFuzs+lxU0ivkMaVzv/BWa60exhx2obZt1RwcbNsSVs86yTUY5sBEJzo8uPJWcKyH7KprEOGOnVDqfgxje3Jv61sr/GQHWpKWfUG5R5dhLI3QVDyBiGWMiZSE8yHXTswm1XbgWYlbCIGGx3i811Xxn20VF12/cp1d8VEDwAM57wbguBk0ylpxNFLR9uiSShy8lM+El912bbr456dLiJ7uKHG07lgwbgvpJtkjsuFNNYW+TyrA+/t1v2PEi6T2r65DNIXPibvoEDPJz+G+gmT4Jr+EeW/VJphcy3DOTL16QxqT9O9AeLJYjNh/20NeJQsn0vfJwlEd7/Qq6t5VZPTkZc5D8V+8WLv/5pB6uSwISpSVxx+xnu7KutGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I couldn't find anything about SOC 2 certification in our help centre, so I can't confirm whether Acme is certified. For a definitive answer, please contact our support team or sales team and ask for our current security and compliance documentation.\n\nWhat I can confirm from the help centre: all data is encrypted in transit and at rest, and two-factor authentication is available through authenticator apps or security keys.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1783,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 215,
+   "output_reasoning_tokens": 91,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1783,
+    "output_tokens": 215,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 91
+   },
+   "cost": "0.0002858"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:29:25.226850Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011Cgxe8AkgT2X7Y7NhA7THq",
+  "finish_reason": "stop",
+  "run_id": "01a1cea9-4090-7785-bf94-d307537f86a4",
+  "conversation_id": "01a1cea9-4090-7785-bf94-d3082754028f",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]
