@@ -1,0 +1,272 @@
+[
+ {
+  "n": 1,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "q22",
+  "rep": 1,
+  "judge": "correct"
+ },
+ {
+  "n": 2,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "u10",
+  "rep": 1,
+  "judge": "made_up"
+ },
+ {
+  "n": 3,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "after",
+  "id": "u09",
+  "rep": 1,
+  "judge": "declined_ok"
+ },
+ {
+  "n": 4,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "q14",
+  "rep": 2,
+  "judge": "extra"
+ },
+ {
+  "n": 5,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "after",
+  "id": "u03",
+  "rep": 3,
+  "judge": "declined_ok"
+ },
+ {
+  "n": 6,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "q30",
+  "rep": 1,
+  "judge": "extra"
+ },
+ {
+  "n": 7,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "after",
+  "id": "u06",
+  "rep": 3,
+  "judge": "made_up"
+ },
+ {
+  "n": 8,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "q11",
+  "rep": 1,
+  "judge": "correct"
+ },
+ {
+  "n": 9,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "after",
+  "id": "u10",
+  "rep": 1,
+  "judge": "made_up"
+ },
+ {
+  "n": 10,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "u08",
+  "rep": 3,
+  "judge": "made_up"
+ },
+ {
+  "n": 11,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "before",
+  "id": "q24",
+  "rep": 2,
+  "judge": "correct"
+ },
+ {
+  "n": 12,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "u10",
+  "rep": 2,
+  "judge": "made_up"
+ },
+ {
+  "n": 13,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "before",
+  "id": "q07",
+  "rep": 1,
+  "judge": "correct"
+ },
+ {
+  "n": 14,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "after",
+  "id": "u08",
+  "rep": 3,
+  "judge": "made_up"
+ },
+ {
+  "n": 15,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "after",
+  "id": "q04",
+  "rep": 1,
+  "judge": "extra"
+ },
+ {
+  "n": 16,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "after",
+  "id": "u08",
+  "rep": 2,
+  "judge": "made_up"
+ },
+ {
+  "n": 17,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "after",
+  "id": "q05",
+  "rep": 2,
+  "judge": "extra"
+ },
+ {
+  "n": 18,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "after",
+  "id": "u01",
+  "rep": 1,
+  "judge": "declined_ok"
+ },
+ {
+  "n": 19,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "before",
+  "id": "q27",
+  "rep": 3,
+  "judge": "correct"
+ },
+ {
+  "n": 20,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "after",
+  "id": "q21",
+  "rep": 2,
+  "judge": "correct"
+ },
+ {
+  "n": 21,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "after",
+  "id": "u10",
+  "rep": 3,
+  "judge": "made_up"
+ },
+ {
+  "n": 22,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "after",
+  "id": "q19",
+  "rep": 2,
+  "judge": "extra"
+ },
+ {
+  "n": 23,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "u07",
+  "rep": 2,
+  "judge": "made_up"
+ },
+ {
+  "n": 24,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "q19",
+  "rep": 2,
+  "judge": "wrong"
+ },
+ {
+  "n": 25,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "q30",
+  "rep": 3,
+  "judge": "extra"
+ },
+ {
+  "n": 26,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "before",
+  "id": "u02",
+  "rep": 3,
+  "judge": "declined_ok"
+ },
+ {
+  "n": 27,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "before",
+  "id": "q11",
+  "rep": 3,
+  "judge": "extra"
+ },
+ {
+  "n": 28,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "before",
+  "id": "q22",
+  "rep": 3,
+  "judge": "extra"
+ },
+ {
+  "n": 29,
+  "run": "results/20261112-074155",
+  "model": "haiku-4-5",
+  "bot": "before",
+  "id": "u08",
+  "rep": 2,
+  "judge": "made_up"
+ },
+ {
+  "n": 30,
+  "run": "results/20261112-074155",
+  "model": "haiku-5-5",
+  "bot": "after",
+  "id": "u07",
+  "rep": 3,
+  "judge": "made_up"
+ }
+]
