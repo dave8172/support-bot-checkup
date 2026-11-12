@@ -1,0 +1,152 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWhat's the API rate limit?",
+    "timestamp": "2026-11-12T07:46:03.679150Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:03.679614Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-8d1c-7135-bdf9-a46084025770",
+  "conversation_id": "01a1ceb8-8d1c-7135-bdf9-a46176bb84ca",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'll search our help centre for information about API rate limits.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "API rate limit"
+    },
+    "tool_call_id": "toolu_012b7ALpDJLUsdwHPGMZgKJR",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1268,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 71,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1268,
+    "output_tokens": 71,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001623"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:46:04.795060Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfPvchNZ1F1xYDb6jQM",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb8-8d1c-7135-bdf9-a46084025770",
+  "conversation_id": "01a1ceb8-8d1c-7135-bdf9-a46176bb84ca",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# The Acme API\nUpdated 2026-10-01\n\nAvailable on Pro and Team. Create API keys in Settings → Developers.\n\nThe API is REST with JSON. The rate limit is 60 requests per minute per key.\n\nWebhooks tell your app when an invoice is sent, viewed or paid.\n\nFull reference: developers.acme-invoicing.example.\n\n\n---\n\n# Integrations\nUpdated 2026-10-01\n\n**Accounting:** Xero and QuickBooks Online (not QuickBooks Desktop). Invoices and payments sync every hour.\n\n**Payments:** Stripe.\n\n**Automation:** Zapier, with triggers for new invoices, paid invoices and new clients.\n\nThese are all the integrations we offer today. You can also build your own with the API (Pro and Team).\n\n\n---\n\n# Plans and pricing\nUpdated 2026-09-01\n\n| | Free | Starter | Pro | Team |\n|---|---|---|---|---|\n| Monthly price | $0 | $12 | $29 | $79 |\n| Yearly price (per year) | — | $120 | $290 | $790 |\n| Invoices per month | 5 | Unlimited | Unlimited | Unlimited |\n| Clients | 3 | Unlimited | Unlimited | Unlimited |\n| Users | 1 | 1 | 1 | 5 included |\n| Recurring invoices | No | No | Yes | Yes |\n| Multi-currency invoices | No | No | Yes | Yes |\n| Remove Acme branding | No | No | Yes | Yes |\n| API access | No | No | Yes | Yes |\n| Acme's online payment fee | 1% | 0.5% | 0% | 0% |\n\nYearly plans cost the same as 10 months. Prices are in US dollars and don't include sales tax or VAT, which is added at checkout where required.\n\nExtra users on Team are $9 per user per month.\n",
+    "tool_call_id": "toolu_012b7ALpDJLUsdwHPGMZgKJR",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:46:04.798070Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:04.798608Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-8d1c-7135-bdf9-a46084025770",
+  "conversation_id": "01a1ceb8-8d1c-7135-bdf9-a46176bb84ca",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "The **API rate limit is 60 requests per minute per key**.\n\nThis applies to the Pro and Team plans. You can create and manage API keys in Settings → Developers.\n\nIs there anything else you'd like to know about the API?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1815,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 55,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1815,
+    "output_tokens": 55,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002090"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:46:05.863761Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfQ1GVoUhRDLhLnLHJy",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb8-8d1c-7135-bdf9-a46084025770",
+  "conversation_id": "01a1ceb8-8d1c-7135-bdf9-a46176bb84ca",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

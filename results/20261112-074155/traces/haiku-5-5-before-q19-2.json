@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nI deleted my account by mistake yesterday. Can I get it back?",
+    "timestamp": "2026-11-12T07:45:13.824752Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:13.825068Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-ca5e-7324-ab08-bc52330ad343",
+  "conversation_id": "01a1ceb7-ca5e-7324-ab08-bc5341602305",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSkgYKEAgTGAI4AUIIdGhpbmtpbmcSDEY9TFtFgEz1Cvwm6xoMCcx0tmM5fvr288qeIjARC5slpFEZNr/N90ecEmIHG4u0s9NoMzC2Jgq38w5CoQJvS6meLFioaT3+TTYe5s4qrwWNkeGS3oQfXSedNkFJoR0Ner2op4qUZuzansvwcLXVkr/ElWKZTgGdJmeErvep09y7Uy379FjpoT+cUVNQIW7YhkYgmHtrFS16E/2Si2hOUQ8EryS3VezekPKkwjYZb3N2leOI0g/ILylUNG8oHo/pmRDr2rcMdKNAS+0LH+S1jFVPZ72CJIoG9trpT6SwyxqCKqSSkbV2fooJnR93WdGUZ29VhyrMzhtGvMyGN2A/1xfzL0ui1rrjy9huoTxvfJ94MuC6nZBfMlFamgHANoau/0LGEjsZoxvNIo9KAwypQZQktXMaTM87KULnrxCjI75IdTooL+pEw+aB0I2M/78wf+kyH0b/6Pxb6YVhcGwVeZKBa+4K9XSZ+direVj3dAg9iFkuGVkCA7u9KkOJOeCuaXzX6uWoxMfxYhRm1jLfkhJR1Gn9eP2Ror1Al+RgcZYhYxQeJKNgVLVGioIQGYXqBItm9tHeeynRXI82vF67zGCgl3l2stFUzMvSnnvjLIRrT070bur4JBX0okGppDtOoPSQDANPrxo1pm6bFE3cnYzzoSCH6RMoW0fgPmdQ9pfvycRuNOKImw15s672AJEHZJRh5xDnPZOkmu6//SNdXJ9+ir6Zmej0KslJW0dHenTOOzAAVMsZUxd1rZP2Y1BCVA2gjTQ2TfDn5/RBwCfXZKVVmpjWq9ZzUtY0uqanroR0JDYcN1zYqVqSyoQyMVf8sGUWPFGN92SNnPKDTTVI+KgrVK3zcqNb35by/PgSPVkObsNV0Pjj012gF6UxMoqZ2xQqzpKc8D+bGml/jw6MZaDJTiYKM95CSOcypWyPhHFW6ep+qlDHQvvIt+NXTlTiNypqdLQDEv0Ybw37q34/c06+wT+jsv5wFiS+23LigPI7BwpNKq5HP8fj4xitCPgYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "restore deleted account"
+    },
+    "tool_call_id": "toolu_01GbmTjjUnPeWq5Qg2vjAxmA",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1305,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 103,
+   "output_reasoning_tokens": 47,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1305,
+    "output_tokens": 103,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 47
+   },
+   "cost": "0.0001820"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:45:15.615518Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfLFW8he8RdBt3iXoPV",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-ca5e-7324-ab08-bc52330ad343",
+  "conversation_id": "01a1ceb7-ca5e-7324-ab08-bc5341602305",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Delete your account\nUpdated 2026-03-20\n\nOnly the Owner can delete the account: Settings → Data → Delete account.\n\nDeleting cancels any paid plan straight away, without a refund.\n\nFor 30 days you can change your mind by contacting support. After 30 days your data is deleted for good, except billing records we must keep by law.\n\nExport your data first if you want a copy.\n\n\n---\n\n# Cancel your subscription\nUpdated 2026-07-15\n\nGo to Settings → Billing → Cancel plan. Your plan stays active until the end of the period you've paid for, then your account moves to the Free plan.\n\nYour invoices, clients and payments are kept. Nothing is deleted when you cancel. To delete your data as well, see Delete your account.\n\nCancelling doesn't refund the current period. See Refund policy.\n\n\n---\n\n# If a payment fails\nUpdated 2026-04-12\n\nWe retry a failed charge 3 times over 7 days and email you each time.\n\nIf every retry fails, your account becomes read-only: you can see and download your invoices, but you can't send new ones. Your data is kept.\n\nUpdate your card in Settings → Billing → Payment method and we charge it right away; your account unlocks within a few minutes.\n\nAfter 60 days in read-only mode, a paid account moves to the Free plan.\n",
+    "tool_call_id": "toolu_01GbmTjjUnPeWq5Qg2vjAxmA",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:45:15.618582Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:15.619181Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-ca5e-7324-ab08-bc52330ad343",
+  "conversation_id": "01a1ceb7-ca5e-7324-ab08-bc5341602305",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'm sorry you deleted your account by mistake. Good news: you may still be able to get it back.\n\nAccording to our help centre, deleted accounts can be restored by contacting support within 30 days of deletion. Since you deleted it yesterday, you're well within that window. After 30 days, data is permanently removed (except billing records we're required to keep by law).\n\nPlease note:\n- Only the account Owner can delete an account, so the request needs to come from the Owner.\n- Deleting an account cancels any paid plan immediately, without a refund.\n\nBecause I can't access account details from this page, I can't restore it myself. I can hand your request to a member of our support team who can verify your identity and restore the account. If you'd like that, please reply with the email address the account was registered under, and I'll pass it along with your request.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1828,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 251,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1828,
+    "output_tokens": 251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0003083"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:45:17.770992Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfLP8mYUDdKaG5EkR4B",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb7-ca5e-7324-ab08-bc52330ad343",
+  "conversation_id": "01a1ceb7-ca5e-7324-ab08-bc5341602305",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

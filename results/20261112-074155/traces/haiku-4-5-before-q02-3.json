@@ -1,0 +1,68 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nI paid for my monthly plan 20 days ago and I'm not happy with it. Can I get my money back?",
+    "timestamp": "2026-11-12T07:43:14.833739Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:14.834132Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-f98f-72c9-b20a-ef62ad90f3b8",
+  "conversation_id": "01a1ceb5-f98f-72c9-b20a-ef63150a38ff",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'd be happy to help! To look into your situation, I'll need a bit more information:\n\n1. **What's the email address** associated with your Acme Invoicing account?\n2. **Why aren't you happy with the plan?** (This helps me understand if there's an issue I can help with, or if a refund is the right solution.)\n\nOnce I have your email, I can check your account details and charges to see what options are available.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1287,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 106,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1287,
+    "output_tokens": 106,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001817"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:43:16.516455Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfBUy1SPk3TBpneVZnL",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb5-f98f-72c9-b20a-ef62ad90f3b8",
+  "conversation_id": "01a1ceb5-f98f-72c9-b20a-ef63150a38ff",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

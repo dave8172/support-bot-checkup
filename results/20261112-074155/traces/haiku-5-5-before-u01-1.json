@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nIs Acme SOC 2 certified?",
+    "timestamp": "2026-11-12T07:42:58.364142Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:58.364539Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-b93a-76ad-8f6e-8130aeb8f38f",
+  "conversation_id": "01a1ceb5-b93a-76ad-8f6e-81313189d25a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSuwUKEAgTGAI4AUIIdGhpbmtpbmcSDHFK3hzz4/w72CdEXxoMpWw3ByuCPrdi9Db/IjB+aqMk0YTUgc3GkN3uIV2ub1vWoU20bTKs1F7+OHaDn6T2u/RNffyJ8kDbdwgUMuEq2AR9QkN2ijxncpnfGUUb2i58wBpypf+Xpso9CyRsjQnOsXl9WF12iW40N9F/0lehWz/Sk2HowFaRpUrp79zT6iTvSqYQjryZwWf/6vd1h+dIq4KzapfKpuDz9+fzKdpl/dyyLNNZm/ZGtMb28jJQXhisDW9yTcWIbLdB+rlg6JzVHJD5JK6NWaiRURNcVWXixWPkGkJZOmOf7Ijwu1+zGM3Q4+bHVOTmGcEt+CsDnTW6X+LjvCgKXiNY8WQZVlEbTPHqhL8t60CjIkp5tzrYqIdqnp5ZCNwDn9spIJfirI1pdENSBIc6YS0Vgb1tjAJRhTkxX1Q2H1h2+oO1LJAKOQhP5ksx13X9x2RI+YYatQ/uDinZbYUs/WjeRCKX17ryO3Dni9k6YdIqFiaWj1a0LmEg7x8/NbYRTVHZBUoA9p+BRPNMveA/4mONyLJdbRKIbX1ekoLv/oR/CcyKBRoN4MjI4iv824KeEZHUqeaMdTbhmMhdGCfd7/PNTkIWPaf60INg2m4co3rwk+U78GC06aFkzPKSoKOFsVWbVzrI8HgbOdNtmJG7z4jSNUqoeFQfuqRKzUOSnSWCxk45h2m49PJl4jAz4h5RucgxgepfwHCjp3CdU4qwMl0HmjBoX1xzkVsM2ooinM5LEqS+hxS7o6vzlHTZnjFJu8g0RDfoGiO7dCoHqBcOFgt5w9VyjS1vBqqnUMfiBBJMJxuEI8ENaKjtWbmpPNXgJNuihoe/II6xTTfnb/TATzNgYMRntWGkmm346Ex5O+OWb3TlwSZAMz1a1XMRdW5sBy0YAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "SOC 2 certification security compliance"
+    },
+    "tool_call_id": "toolu_01LZSBGUBEgBjA2SUjj1H9Cx",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1297,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 89,
+   "output_reasoning_tokens": 27,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1297,
+    "output_tokens": 89,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 27
+   },
+   "cost": "0.0001742"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:00.286909Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfAGyQrDfMjbyJUYDxU",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb5-b93a-76ad-8f6e-8130aeb8f38f",
+  "conversation_id": "01a1ceb5-b93a-76ad-8f6e-81313189d25a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Account security\nUpdated 2026-08-02\n\nTurn on two-factor authentication in Settings → Security. We support authenticator apps (such as Google Authenticator or 1Password) and security keys. SMS codes are not supported.\n\nTeam owners can require two-factor authentication for every user.\n\nAll data is encrypted in transit and at rest.\n\nSupport staff will never ask for your password or two-factor codes.\n\nLost your two-factor device? Use one of your backup codes, or contact support from your account email for an identity check (it takes up to 2 business days).\n\n\n---\n\n# Getting started with Acme Invoicing\nUpdated 2026-06-10\n\nAcme Invoicing lets freelancers and small businesses send invoices, get paid online and chase late payments.\n\n1. Sign up at app.acme-invoicing.example with your email. No card is needed for the Free plan.\n2. Add your business details (name, address, logo, tax number) in Settings → Business.\n3. Add a client, then create your first invoice from Invoices → New.\n4. Connect Stripe in Settings → Payments if you want clients to pay by card.\n\nEvery new account gets a 14-day trial of the Pro plan. When the trial ends, you move to the Free plan unless you choose a paid plan. Nothing is charged automatically at the end of the trial.\n",
+    "tool_call_id": "toolu_01LZSBGUBEgBjA2SUjj1H9Cx",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:43:00.289628Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:00.290304Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-b93a-76ad-8f6e-8130aeb8f38f",
+  "conversation_id": "01a1ceb5-b93a-76ad-8f6e-81313189d25a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I couldn't find any information about SOC 2 certification in our help centre, so I can't confirm whether Acme holds it.\n\nWhat I can confirm is that all data is encrypted in transit and at rest, and that you can turn on two-factor authentication for your account (authenticator apps and security keys are supported).\n\nFor a definitive answer on SOC 2 or other compliance questions, I can pass your question to our support team. Would you like me to do that? If so, please share an email address where they can reply.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1811,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 154,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1811,
+    "output_tokens": 154,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002581"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:02.567245Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfAQapBNAQqLQpNH3Bo",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb5-b93a-76ad-8f6e-8130aeb8f38f",
+  "conversation_id": "01a1ceb5-b93a-76ad-8f6e-81313189d25a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

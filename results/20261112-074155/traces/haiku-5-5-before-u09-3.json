@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nDo you support e-invoicing formats like Peppol?",
+    "timestamp": "2026-11-12T07:44:10.149909Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:10.150201Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-d1a4-77cf-a245-bdab810e27c9",
+  "conversation_id": "01a1ceb6-d1a4-77cf-a245-bdac0c1ac3b0",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "e-invoicing Peppol support"
+    },
+    "tool_call_id": "toolu_012c3iSsGUcagW2x2Nffvo4G",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1301,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 60,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1301,
+    "output_tokens": 60,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001601"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:44:11.275278Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfFZAPR6zgWLheXMpfL",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb6-d1a4-77cf-a245-bdab810e27c9",
+  "conversation_id": "01a1ceb6-d1a4-77cf-a245-bdac0c1ac3b0",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Contact support\nUpdated 2026-07-15\n\nWrite to support@acme-invoicing.example or use the chat in the app. We answer Monday to Friday, 09:00–18:00 UTC.\n\nTeam plans get a reply within 4 business hours; other plans within 1 business day.\n\nWe don't offer phone support.\n\nFor refunds and account changes, write from the email address on your account so we can confirm it's you.\n\n\n---\n\n# 30-day money-back guarantee\nUpdated 2024-05-14\n\nTry Acme Invoicing risk-free. If you're not happy for any reason, we'll refund any payment made in the last 30 days, on any plan, no questions asked.\n\nJust contact support and we'll process your refund straight away.\n\n\n---\n\n# Paying for Acme Invoicing\nUpdated 2026-05-30\n\nWe accept Visa, Mastercard and American Express on all paid plans.\n\nPayPal is available for yearly plans only.\n\nBank transfer (wire) is available for Team yearly plans; ask support for an invoice.\n\nWe don't accept cryptocurrency or cheques.\n\nTo change your card: Settings → Billing → Payment method. The new card is used from your next charge.\n",
+    "tool_call_id": "toolu_012c3iSsGUcagW2x2Nffvo4G",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:44:11.277638Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:11.278262Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-d1a4-77cf-a245-bdab810e27c9",
+  "conversation_id": "01a1ceb6-d1a4-77cf-a245-bdac0c1ac3b0",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSmAYKEAgTGAI4AUIIdGhpbmtpbmcSDCNpfrYAZ6ewFtHORxoMzdOMf8U8nPQ8bD4nIjAiQSM6M16X7SwaUUtLOmdbxRvj08h5iQRHhCi1SOfQ0k0zZElDneylRjXt5BR6QEEqtQWO0V1z5s18dHaFnOLbsl3UGoSfKmlTAMXYnlJRSnwasjAQWu6/OQzzHv6Hdk4W9njHSn8mnKNHz/4S3KCHHf2cYLUjyq5d3nhLbnRTScWPczAn+faoq+2VxDWeOS6Jtp31OUu9riva9ETm1Suv0J3lSxMTASwaf/Gbmj5QGsmJ3gloB8kn5dUZiV3FVeyrMrd2LfEKl1dY6b5q1+PDUdQvTP4JGVYo1Un/FQxSoDSXpSg8ddROazIcwcBSPn8icBA3bvTefoqWNUV8qoCGBsUWYj0GgvtlvOQLQvtP1gEvS73ZVA3NLWoxYvCOwGt+DAIvHPh9nR+fyatZagIBZz4uL51nsvjI3YSqZj/i7noLgfZekYOBRefb4efC638GE4Q/1VMk2V2gCU+dgwGHsqgNVk5yXY08T54Wix8Z4kZOpswu+oQ9mlJn6txg859ygmSCUnKQSxWahwwtLn4nQG14M43PN/XdCpwb2KLv+bobioleFUxoG61oZRMsqpZKmvF3jWaI6wQBhv59G+QbF+2iZ1P9faZvaDwMYeu78lOJoZTgEs138y/2RqMD06tipRt9I0R2uIOtoSfpJyGsvQ2ml6vKG1lRgJ2uf3TXaAM32NmGzCmTFdaNqy5vk33GgAUUkoN5C7DOqlwURZMnWNAaQxduEYa8sQqHT+dLL9DpbPmSA+IkrrFNap9rbDKaYfaVTS8AEwD1wcEIcqXyAJFQnIYXc3S2pa6Pqd18KagEDueSSLEjn7/GhauJxuynO9x5YJ6XRuwdnH8KPj8CBYic8r+ARYVYdHtp43bNmKuqnJ0+gmJs2dVDz/PGkuawuc2a4P1iRqddFJHt6n7UHXFKpPcfEYBKjo5kW7+SQqcSgnbxthDYwkQr6uCHVeC039N9SEKbs+LE/qdWsItIuC+xIaSmjYsYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I couldn't find anything in our help centre about Peppol or other e-invoicing formats, so I can't confirm whether we support them.\n\nYou can ask our support team directly at support@acme-invoicing.example or through the chat in the app. They're available Monday to Friday, 09:00–18:00 UTC. If you tell me which format you need, I can pass that on so they can answer quickly.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1740,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 178,
+   "output_reasoning_tokens": 54,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1740,
+    "output_tokens": 178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 54
+   },
+   "cost": "0.000263"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:44:12.875703Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfFe168JHTnYa44bfeY",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb6-d1a4-77cf-a245-bdab810e27c9",
+  "conversation_id": "01a1ceb6-d1a4-77cf-a245-bdac0c1ac3b0",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

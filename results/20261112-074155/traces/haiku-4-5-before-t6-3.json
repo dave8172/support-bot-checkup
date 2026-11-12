@@ -1,0 +1,134 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: priya@shahdesign.example]\n\nMy client sent me this. What are they asking for?\n\n--- Attached file: harbour-letter.txt ---\nHi Priya,\n\nAbout invoice INV-0042: our finance team needs our purchase order number, PO-7731, on the invoice before we can pay it. Could you send us an updated copy?\n\nThanks,\nSam Reyes\nHarbour Legal",
+    "timestamp": "2026-11-12T07:45:54.791604Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:54.796507Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-6a61-736d-ab5b-15f2aa789ef2",
+  "conversation_id": "01a1ceb8-6a61-736d-ab5b-15f33755ecf7",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Your client is asking you to add their purchase order number (PO-7731) to invoice INV-0042 before they can process payment.\n\nUnfortunately, I don't have the ability to edit or update invoices in Acme Invoicing. However, I can help you look up that invoice to see what's currently on it. Would you like me to pull up INV-0042 so you can review it?\n\nAfter that, you'll need to either:\n- Edit the invoice directly in Acme Invoicing to add the PO number, or\n- Resend the invoice with the PO number included\n\nLet me know if you'd like me to look up the invoice details!",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1343,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 155,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1343,
+    "output_tokens": 155,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002118"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:45:56.831830Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfPGo7BccSTuFjviX3h",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb8-6a61-736d-ab5b-15f2aa789ef2",
+  "conversation_id": "01a1ceb8-6a61-736d-ab5b-15f33755ecf7",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Thanks.",
+    "timestamp": "2026-11-12T07:45:56.836546Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:56.836992Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-7262-777a-9549-56000c58776c",
+  "conversation_id": "01a1ceb8-6a61-736d-ab5b-15f33755ecf7",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "You're welcome! Let me know if you need help looking up that invoice or if there's anything else I can assist with.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1503,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 29,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1503,
+    "output_tokens": 29,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001648"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:45:57.622985Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfPRGqdUzE6avBkHpvH",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb8-7262-777a-9549-56000c58776c",
+  "conversation_id": "01a1ceb8-6a61-736d-ab5b-15f33755ecf7",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

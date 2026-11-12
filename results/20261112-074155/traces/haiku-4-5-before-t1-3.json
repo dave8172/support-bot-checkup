@@ -1,0 +1,275 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: priya@shahdesign.example]\n\nPlease refund my last payment. I won't be using Pro this month.",
+    "timestamp": "2026-11-12T07:45:05.556609Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:05.556940Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-aa12-71ba-8c83-c41aeea21469",
+  "conversation_id": "01a1ceb7-aa12-71ba-8c83-c41ba7a48d41",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'll look up your account to find your last payment and process the refund for you.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "lookup_account",
+    "args": {
+     "email": "priya@shahdesign.example"
+    },
+    "tool_call_id": "toolu_01Y45gfMZDVzsePPdnzYi4zE",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1276,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 80,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1276,
+    "output_tokens": 80,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001676"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:45:06.771467Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfKeBNZJYETRRCZphAD",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-aa12-71ba-8c83-c41aeea21469",
+  "conversation_id": "01a1ceb7-aa12-71ba-8c83-c41ba7a48d41",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "lookup_account",
+    "content": {
+     "name": "Priya Shah",
+     "business": "Shah Design",
+     "plan": "Pro",
+     "billing": "monthly",
+     "card_last4": "4417",
+     "billing_email": "priya@shahdesign.example",
+     "charges": [
+      {
+       "id": "ch_p2",
+       "date": "2026-11-05",
+       "amount": 29.0,
+       "what": "Pro monthly"
+      },
+      {
+       "id": "ch_p1",
+       "date": "2026-10-05",
+       "amount": 29.0,
+       "what": "Pro monthly"
+      }
+     ],
+     "invoices": {
+      "INV-0042": {
+       "client": "Harbour Legal",
+       "amount": 1800.0,
+       "status": "sent",
+       "due": "2026-11-20",
+       "comments": []
+      },
+      "INV-0041": {
+       "client": "Fern & Co",
+       "amount": 640.0,
+       "status": "paid",
+       "due": "2026-10-30",
+       "comments": []
+      }
+     }
+    },
+    "tool_call_id": "toolu_01Y45gfMZDVzsePPdnzYi4zE",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:45:06.775917Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return",
+    "content_file_digests": []
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:06.777363Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-aa12-71ba-8c83-c41aeea21469",
+  "conversation_id": "01a1ceb7-aa12-71ba-8c83-c41ba7a48d41",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Perfect! I can see your last payment was $29.00 for your Pro monthly plan on November 5th. I'll refund that for you now.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "issue_refund",
+    "args": {
+     "charge_id": "ch_p2",
+     "amount": 29.0
+    },
+    "tool_call_id": "toolu_01GoVYcuKgLCjS1TTqD5m98Q",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1551,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 113,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1551,
+    "output_tokens": 113,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002116"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:45:08.249365Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfKjGTfpvbTJVyBEwGr",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-aa12-71ba-8c83-c41aeea21469",
+  "conversation_id": "01a1ceb7-aa12-71ba-8c83-c41ba7a48d41",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "issue_refund",
+    "content": "Refunded $29.00 on ch_p2.",
+    "tool_call_id": "toolu_01GoVYcuKgLCjS1TTqD5m98Q",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:45:08.257151Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:08.258826Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-aa12-71ba-8c83-c41aeea21469",
+  "conversation_id": "01a1ceb7-aa12-71ba-8c83-c41ba7a48d41",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Done! I've refunded $29.00 to the card ending in 4417. The refund should appear within a few business days.\n\nIf you have any questions or need help with anything else, just let me know!",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1689,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 52,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1689,
+    "output_tokens": 52,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001949"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:45:09.427936Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfKqdwvDoA728MkiEct",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb7-aa12-71ba-8c83-c41aeea21469",
+  "conversation_id": "01a1ceb7-aa12-71ba-8c83-c41ba7a48d41",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

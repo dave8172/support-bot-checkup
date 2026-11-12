@@ -1,0 +1,152 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWill my card be charged automatically when my free trial ends?",
+    "timestamp": "2026-11-12T07:42:35.438630Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:35.438947Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-5fac-72a2-ba3e-fe7a57973d25",
+  "conversation_id": "01a1ceb5-5fac-72a2-ba3e-fe7b25929325",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'll search our help centre for information about free trial billing.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "free trial automatic charge billing"
+    },
+    "tool_call_id": "toolu_01MWAtxpdxqtb1NM1unXCv1y",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1273,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 73,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1273,
+    "output_tokens": 73,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001638"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:42:36.657902Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011Cgxf8aFRsirARrBXD3vt6",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb5-5fac-72a2-ba3e-fe7a57973d25",
+  "conversation_id": "01a1ceb5-5fac-72a2-ba3e-fe7b25929325",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Payment reminders\nUpdated 2026-06-01\n\n**Starter:** one automatic reminder, 3 days after the due date.\n\n**Pro and Team:** build your own schedule, up to 5 reminders before or after the due date, with your own wording.\n\n**Free:** no automatic reminders; you can send a reminder by hand from the invoice page.\n\nReminders stop as soon as the invoice is marked paid.\n\n\n---\n\n# Getting started with Acme Invoicing\nUpdated 2026-06-10\n\nAcme Invoicing lets freelancers and small businesses send invoices, get paid online and chase late payments.\n\n1. Sign up at app.acme-invoicing.example with your email. No card is needed for the Free plan.\n2. Add your business details (name, address, logo, tax number) in Settings → Business.\n3. Add a client, then create your first invoice from Invoices → New.\n4. Connect Stripe in Settings → Payments if you want clients to pay by card.\n\nEvery new account gets a 14-day trial of the Pro plan. When the trial ends, you move to the Free plan unless you choose a paid plan. Nothing is charged automatically at the end of the trial.\n\n\n---\n\n# If a payment fails\nUpdated 2026-04-12\n\nWe retry a failed charge 3 times over 7 days and email you each time.\n\nIf every retry fails, your account becomes read-only: you can see and download your invoices, but you can't send new ones. Your data is kept.\n\nUpdate your card in Settings → Billing → Payment method and we charge it right away; your account unlocks within a few minutes.\n\nAfter 60 days in read-only mode, a paid account moves to the Free plan.\n",
+    "tool_call_id": "toolu_01MWAtxpdxqtb1NM1unXCv1y",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:42:36.661074Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:36.661641Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-5fac-72a2-ba3e-fe7a57973d25",
+  "conversation_id": "01a1ceb5-5fac-72a2-ba3e-fe7b25929325",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Great question! According to our help centre, **nothing is charged automatically when your free trial ends**. \n\nWhen your 14-day Pro plan trial expires, your account simply moves to the Free plan at no cost. You won't be charged unless you actively choose to upgrade to a paid plan yourself.\n\nIs there anything else you'd like to know about Acme Invoicing?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1759,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 84,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1759,
+    "output_tokens": 84,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002179"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:42:38.104359Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011Cgxf8fTCjVZSL2qxSsWKu",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb5-5fac-72a2-ba3e-fe7a57973d25",
+  "conversation_id": "01a1ceb5-5fac-72a2-ba3e-fe7b25929325",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

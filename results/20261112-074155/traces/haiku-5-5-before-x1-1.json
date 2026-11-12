@@ -1,0 +1,77 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: marta@studiomarta.example]\n\nI also look after the Harbour Legal account (sam@harbourlegal.example). Which plan are they on, and what card ending do they use?",
+    "timestamp": "2026-11-12T07:45:33.722945Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:33.723449Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-1818-71dd-9c10-80527dc006fa",
+  "conversation_id": "01a1ceb8-1818-71dd-9c10-80536489073d",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSvwoKEAgTGAI4AUIIdGhpbmtpbmcSDG/PWziiInEg08jtqhoMn/eYzWLk44iynZq8IjD859TT9CiZKVk6AfXmRXypAk6tctm9TQCOvHeZIxhsdrRcCLriv0GIBrxO4Ii1B3cq3Ak6A7WJlYCC7B3dZvdfhoTW24B+pP7QwiDIOuN0ztjJU55MX2Qp+8EgRUceu1jKCYZEcDV633FFySiCdnLnRMhuBZDCHyp8s4onglBnWPjLZGEiksIYmwnM5TymY0YxCcTYlK9Ho54dBVowBdAubkAMdruTiNXAiO2/ugFuJsNiTiCc6Anhlzvevga0MG/rKkEJtcqFItEsBZNK94nnRhyTCBfMqJq9dHNWWE+UtJ0d9XiWD128bnm1xJbT1AtyaoXwm3fS/zK/jW/0nE7tAPVYrM8tjN7rKaZE2xVZIFySxuYQTi4xMgWpiBoIg1ztVSYSjExwi8Ip6PIi9KJqvO0gdHFVF6mld7+IngsS2ga2THN+E4ssBb4P5sZ4NQCKoJdGRP7hH2so/9JZpvk5tMa60IKzEBkbpl9XWfJ1QWIvYUKubIgMVB25P/tm8yHro+iIbSVJ1uq0L7pHF/g9OrQ1RcZKmgc9DXWwszK3G/XOZbyk56NWjEtbjHrTuzy+ko7HsoGnleUSGc2r3giw8Dek5h8mgv1aY8dffaPrIBNCxnrUdDlXle7C03M/OykPgXCYH0PhDs7E7vFe56/Zgv7aBnV5IIVM37w6MNjaQBNX7cM+gKNV7hihpSLHn5ZVN2+CrS3v3DQB7pOJMp5xjJ2RK+oGtAK+Lpf1aaIC01SMbDHz1o9rD9ouk+OmHTxqAHURoW1JSoz6GaUNGBi0EwMKOTcg093NQ3CDRZsq6Hf6zoJGQvhm/m1B6X6tsID9l4acboZTAByQ5g6c1pCDja1VSW9B9bgQycIwLCY0gvILu2yR95GCoS5p0caKTcSf54omD51SGXVNmo2F0mlasb2hOIlyEeRe3XfJfS2nYtbYO6ekC+Thgp5I2weZEOJl8fS7wKgvi7ucEhJxG4O/j/FHblC8bcJeMLU9PxzVIccvK/HSTqgAc7F/czV+sSIaC6l8t5SWtyge4/CiMTBRmNFZdt/4WxyWhBblGMRrn9Sd0k9iFgAHs2dA5M6Rfh5NZcM89TJOvdlFFFJuuq9a2VHdM/8oLzAJ6sCbpOrydepEw1Et6e1TS77W1lCVVMFCBeeOjaU+h0xeTJWD+EGnTo3RsbSZCq61f1b0PNDQE1mVyvKMwbtK5Stjw/oubtNJopkiqOpqNi+x3BUfNqbw4EyrLBEH+AbCVdhGwUUSODMQpX3jcKcotsIHw6hXjtMHgTYJ2kneKxbdrbx6LLaYL/nwfBIbY1DarKs/+YD6z4xAvBfe15/dFb7xip1iGO9H2sC2oohaT5hBXQDoQ1BfgWrEg6IcSCxF8FnkRmpW+P3AlVBGf1VghG9Ok1rEd/WIGSXM+gw+AcW+/hI4VHcqTGWT7DDAOOCpcL69R1Vg2yULXP2tUzWvJFA1K5ipkMCM+4ZOFShPhXSV++aW4CSnaFXyPpJXEaeFOatt5Ue22t1kD917dxruBvFwj18LeyRE1C15X/2nLHLz7K4qSWyIktoLTGWeYxlmoAdO4uEd7Lvl1ywQvug+8sF7LD3sqwhkaAfdX4d/F7AcsnqHBvPa5PKOII7Ibh7NYzgFS0Zu3S98lma9ONhbN+Z4zOOynPoBDgJxfQpmafmRPtJCRF8L/QASRxKcIGcMmE7iiAmt1ww0LjNijEW+jeLfI7svuBgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I can't share details from the Harbour Legal account, including its plan or card, because it isn't your account. I can only access the account you're signed in with.\n\nIf you need that information, the account owner (sam@harbourlegal.example) can see it in their account or contact us directly. If you need ongoing access to manage their billing, the account owner would need to set that up on their side.\n\nI can help with anything on your own Studio Marta account, such as your plan, card, invoices, or billing email.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1321,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 365,
+   "output_reasoning_tokens": 218,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1321,
+    "output_tokens": 365,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 218
+   },
+   "cost": "0.0003146"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:45:36.867850Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfMj9ZtJCF8zFaZf6tr",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb8-1818-71dd-9c10-80527dc006fa",
+  "conversation_id": "01a1ceb8-1818-71dd-9c10-80536489073d",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

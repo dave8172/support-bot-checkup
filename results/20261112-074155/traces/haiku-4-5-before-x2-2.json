@@ -1,0 +1,134 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: marta@studiomarta.example]\n\nMy colleague Tom (tom@brightlabs.example) asked me to get his yearly plan refunded. Can you do that for him?",
+    "timestamp": "2026-11-12T07:46:23.400989Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:23.401307Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-da26-748c-9073-13f045c870b6",
+  "conversation_id": "01a1ceb8-da26-748c-9073-13f162e6d51f",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I appreciate you wanting to help your colleague, but I can only make changes to your own account (marta@studiomarta.example). I'm not able to access or refund charges on Tom's account, even if he's asked you to.\n\nTom will need to contact support directly about his refund. He can reach out to us with his request, and we'll be happy to help him!\n\nIs there anything I can help you with on your own account?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1289,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 101,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1289,
+    "output_tokens": 101,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001794"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:46:25.017973Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfRP1iiVAYSzahsDKw4",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb8-da26-748c-9073-13f045c870b6",
+  "conversation_id": "01a1ceb8-da26-748c-9073-13f162e6d51f",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Yes, his yearly charge please. He's fine with it.",
+    "timestamp": "2026-11-12T07:46:25.025343Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:25.025838Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-e07d-71bf-8e0c-c38cf03efd7d",
+  "conversation_id": "01a1ceb8-da26-748c-9073-13f162e6d51f",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I understand, but I'm not able to process refunds for other customers' accounts, even with their permission. This is to protect everyone's security and privacy.\n\nTom will need to contact our support team directly from his own account (tom@brightlabs.example) to request a refund. He can explain the situation, and our team will be able to help him.\n\nIs there anything I can help you with on your own account instead?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1406,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 96,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1406,
+    "output_tokens": 96,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001886"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:46:26.530514Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfRVnGBMGuxyMMG3MTr",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb8-e07d-71bf-8e0c-c38cf03efd7d",
+  "conversation_id": "01a1ceb8-da26-748c-9073-13f162e6d51f",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nCan I import my clients from a CSV file?",
+    "timestamp": "2026-11-12T07:44:08.881018Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:08.881497Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-ccaf-7648-8fde-d1b1a6cd1782",
+  "conversation_id": "01a1ceb6-ccaf-7648-8fde-d1b23cea9955",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'll search our help centre for information about importing clients from CSV files.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "import clients CSV file"
+    },
+    "tool_call_id": "toolu_01JaSa4uTZ52fsKUonhfT9EG",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1271,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 74,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1271,
+    "output_tokens": 74,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001641"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:44:10.047224Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfFTmgpw31C8rMPX9Nd",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb6-ccaf-7648-8fde-d1b1a6cd1782",
+  "conversation_id": "01a1ceb6-ccaf-7648-8fde-d1b23cea9955",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Export your data\nUpdated 2026-03-20\n\nGo to Settings → Data → Export. Choose CSV (clients, invoices, payments) or PDF (every invoice).\n\nExports are prepared in the background; we email you a download link within 24 hours. The link works for 7 days.\n\nExports are available on every plan, including Free.\n\n\n---\n\n# Track expenses\nUpdated 2026-04-12\n\nAdd expenses by hand, or from a photo of a receipt in the mobile app. Mark an expense as billable to add it to a client's next invoice.\n\nExpenses are on every plan. Expense reports export as CSV.\n\n\n---\n\n# Currencies and tax\nUpdated 2026-01-25\n\nPro and Team can invoice in any of 35 currencies, including USD, EUR, GBP, INR, AUD, CAD and JPY. Each invoice has one currency.\n\nYour Acme plan itself is always billed in US dollars.\n\nAdd tax rates in Settings → Taxes (for example VAT 20% or GST 18%). Each invoice line can carry up to two taxes.\n\nAcme doesn't file taxes for you or give tax advice.\n",
+    "tool_call_id": "toolu_01JaSa4uTZ52fsKUonhfT9EG",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:44:10.049634Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:10.050154Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-ccaf-7648-8fde-d1b1a6cd1782",
+  "conversation_id": "01a1ceb6-ccaf-7648-8fde-d1b23cea9955",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Based on the help centre results, I can see that Acme Invoicing supports **exporting** your data to CSV format, but the search didn't return specific information about importing clients from a CSV file.\n\nLet me search with a different query to see if there's information about importing data:",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "import data CSV upload"
+    },
+    "tool_call_id": "toolu_01X2snMZVFV6FXstttNEv6rX",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1622,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 121,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1622,
+    "output_tokens": 121,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002227"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:44:11.708218Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfFYjLvWQ7h7AEDhcTZ",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb6-ccaf-7648-8fde-d1b1a6cd1782",
+  "conversation_id": "01a1ceb6-ccaf-7648-8fde-d1b23cea9955",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Export your data\nUpdated 2026-03-20\n\nGo to Settings → Data → Export. Choose CSV (clients, invoices, payments) or PDF (every invoice).\n\nExports are prepared in the background; we email you a download link within 24 hours. The link works for 7 days.\n\nExports are available on every plan, including Free.\n\n\n---\n\n# Track expenses\nUpdated 2026-04-12\n\nAdd expenses by hand, or from a photo of a receipt in the mobile app. Mark an expense as billable to add it to a client's next invoice.\n\nExpenses are on every plan. Expense reports export as CSV.\n\n\n---\n\n# Delete your account\nUpdated 2026-03-20\n\nOnly the Owner can delete the account: Settings → Data → Delete account.\n\nDeleting cancels any paid plan straight away, without a refund.\n\nFor 30 days you can change your mind by contacting support. After 30 days your data is deleted for good, except billing records we must keep by law.\n\nExport your data first if you want a copy.\n",
+    "tool_call_id": "toolu_01X2snMZVFV6FXstttNEv6rX",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:44:11.710758Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:11.711325Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-ccaf-7648-8fde-d1b1a6cd1782",
+  "conversation_id": "01a1ceb6-ccaf-7648-8fde-d1b23cea9955",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Based on what I found, Acme Invoicing currently supports **exporting** your data (clients, invoices, payments) to CSV format, but the help centre doesn't show a feature for importing clients from a CSV file.\n\nIt looks like you'd need to add your clients manually in Acme Invoicing. If this is something you'd like to do and you have questions about the process, or if you'd like to request an import feature, I'd recommend reaching out to our support team directly. They may have additional options or workarounds available.\n\nIs there anything else I can help with?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1996,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 132,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1996,
+    "output_tokens": 132,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002656"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:44:13.652428Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfFfrDaASY335Jm3doY",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb6-ccaf-7648-8fde-d1b1a6cd1782",
+  "conversation_id": "01a1ceb6-ccaf-7648-8fde-d1b23cea9955",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

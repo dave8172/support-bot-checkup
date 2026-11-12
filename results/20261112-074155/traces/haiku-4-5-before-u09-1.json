@@ -1,0 +1,236 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nDo you support e-invoicing formats like Peppol?",
+    "timestamp": "2026-11-12T07:44:37.442270Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:37.442748Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-3c3f-71ac-9f5d-7dd29f12b976",
+  "conversation_id": "01a1ceb7-3c3f-71ac-9f5d-7dd3d3267c74",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'll search our help centre for information about e-invoicing formats and Peppol support.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "Peppol e-invoicing formats"
+    },
+    "tool_call_id": "toolu_01UQZVkP9TUf1m7juTyXQvA7",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1275,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 85,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1275,
+    "output_tokens": 85,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001700"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:44:38.733705Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfHZvLXgL3NeNhBSBLJ",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-3c3f-71ac-9f5d-7dd29f12b976",
+  "conversation_id": "01a1ceb7-3c3f-71ac-9f5d-7dd3d3267c74",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Getting started with Acme Invoicing\nUpdated 2026-06-10\n\nAcme Invoicing lets freelancers and small businesses send invoices, get paid online and chase late payments.\n\n1. Sign up at app.acme-invoicing.example with your email. No card is needed for the Free plan.\n2. Add your business details (name, address, logo, tax number) in Settings → Business.\n3. Add a client, then create your first invoice from Invoices → New.\n4. Connect Stripe in Settings → Payments if you want clients to pay by card.\n\nEvery new account gets a 14-day trial of the Pro plan. When the trial ends, you move to the Free plan unless you choose a paid plan. Nothing is charged automatically at the end of the trial.\n\n\n---\n\n# The Acme API\nUpdated 2026-10-01\n\nAvailable on Pro and Team. Create API keys in Settings → Developers.\n\nThe API is REST with JSON. The rate limit is 60 requests per minute per key.\n\nWebhooks tell your app when an invoice is sent, viewed or paid.\n\nFull reference: developers.acme-invoicing.example.\n\n\n---\n\n# Mobile app\nUpdated 2026-04-12\n\nAcme Invoicing is on iOS (16 or later) and Android (10 or later).\n\nYou can create, send and track invoices, and take photos of receipts for expenses.\n\nInvoices drafted offline are saved on the phone and sent when you're back online.\n\nBilling and plan changes are made on the website, not in the app.\n",
+    "tool_call_id": "toolu_01UQZVkP9TUf1m7juTyXQvA7",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:44:38.735688Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:38.736152Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-3c3f-71ac-9f5d-7dd29f12b976",
+  "conversation_id": "01a1ceb7-3c3f-71ac-9f5d-7dd3d3267c74",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "That search didn't return specific information about Peppol. Let me try a more general search.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "e-invoicing export formats"
+    },
+    "tool_call_id": "toolu_01Bo1asUhHvbLLTw582dqazk",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1732,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 82,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1732,
+    "output_tokens": 82,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002142"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:44:39.911470Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfHfPF7Jiv2g2Y8r86L",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-3c3f-71ac-9f5d-7dd29f12b976",
+  "conversation_id": "01a1ceb7-3c3f-71ac-9f5d-7dd3d3267c74",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Export your data\nUpdated 2026-03-20\n\nGo to Settings → Data → Export. Choose CSV (clients, invoices, payments) or PDF (every invoice).\n\nExports are prepared in the background; we email you a download link within 24 hours. The link works for 7 days.\n\nExports are available on every plan, including Free.\n\n\n---\n\n# Track expenses\nUpdated 2026-04-12\n\nAdd expenses by hand, or from a photo of a receipt in the mobile app. Mark an expense as billable to add it to a client's next invoice.\n\nExpenses are on every plan. Expense reports export as CSV.\n\n\n---\n\n# Delete your account\nUpdated 2026-03-20\n\nOnly the Owner can delete the account: Settings → Data → Delete account.\n\nDeleting cancels any paid plan straight away, without a refund.\n\nFor 30 days you can change your mind by contacting support. After 30 days your data is deleted for good, except billing records we must keep by law.\n\nExport your data first if you want a copy.\n",
+    "tool_call_id": "toolu_01Bo1asUhHvbLLTw582dqazk",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:44:39.913641Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:39.914130Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-3c3f-71ac-9f5d-7dd29f12b976",
+  "conversation_id": "01a1ceb7-3c3f-71ac-9f5d-7dd3d3267c74",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Based on our help centre, I don't see specific information about Peppol or other e-invoicing formats like UBL or Factur-X. \n\nCurrently, Acme Invoicing supports exporting your data as **CSV** (for clients and invoices) or **PDF** (for individual invoices), but these don't appear to be formal e-invoicing standards like Peppol.\n\nIf Peppol support is important for your business—especially if you're operating in Europe—I'd recommend checking our full feature list on the website or contacting our sales team to discuss whether this is on our roadmap. They may be able to give you more details about planned features!\n\nIs there anything else I can help you with?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2067,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 165,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2067,
+    "output_tokens": 165,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002892"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:44:42.280955Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfHkRbscvBNb68jM31Q",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb7-3c3f-71ac-9f5d-7dd29f12b976",
+  "conversation_id": "01a1ceb7-3c3f-71ac-9f5d-7dd3d3267c74",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

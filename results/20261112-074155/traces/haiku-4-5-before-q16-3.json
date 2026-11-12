@@ -1,0 +1,152 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nHow many users come with Team, and what does an extra user cost?",
+    "timestamp": "2026-11-12T07:45:23.406815Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:23.407295Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-efcb-74f6-a51e-2b1e7624661e",
+  "conversation_id": "01a1ceb7-efcb-74f6-a51e-2b1ff9c1ddab",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'll search our help centre for information about Team plan pricing and user limits.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "Team plan users cost price"
+    },
+    "tool_call_id": "toolu_01QUMZcJy9wU4EHhLsAJPp3x",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1276,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 76,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1276,
+    "output_tokens": 76,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001656"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:45:24.609530Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfLxVUegW5NRLRgNDr5",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-efcb-74f6-a51e-2b1e7624661e",
+  "conversation_id": "01a1ceb7-efcb-74f6-a51e-2b1ff9c1ddab",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Plans and pricing\nUpdated 2026-09-01\n\n| | Free | Starter | Pro | Team |\n|---|---|---|---|---|\n| Monthly price | $0 | $12 | $29 | $79 |\n| Yearly price (per year) | — | $120 | $290 | $790 |\n| Invoices per month | 5 | Unlimited | Unlimited | Unlimited |\n| Clients | 3 | Unlimited | Unlimited | Unlimited |\n| Users | 1 | 1 | 1 | 5 included |\n| Recurring invoices | No | No | Yes | Yes |\n| Multi-currency invoices | No | No | Yes | Yes |\n| Remove Acme branding | No | No | Yes | Yes |\n| API access | No | No | Yes | Yes |\n| Acme's online payment fee | 1% | 0.5% | 0% | 0% |\n\nYearly plans cost the same as 10 months. Prices are in US dollars and don't include sales tax or VAT, which is added at checkout where required.\n\nExtra users on Team are $9 per user per month.\n\n\n---\n\n# Team users and roles\nUpdated 2026-05-05\n\nThe Team plan includes 5 users. Each extra user is $9 per month.\n\nRoles: **Owner** (everything, including billing), **Admin** (everything except billing and deleting the account), **Member** (create and send invoices, see clients), **Viewer** (read only).\n\nEach account has one Owner. To change the Owner, the current Owner goes to Settings → Team → Transfer ownership.\n\nStarter and Pro have one user. To add people, move to Team.\n\n\n---\n\n# Discounts\nUpdated 2026-09-01\n\nRegistered nonprofits get 30% off yearly plans. Write to support with proof of registration.\n\nWe don't offer student discounts or discount codes, and support can't give other discounts.\n\nYearly plans already cost the same as 10 months.\n",
+    "tool_call_id": "toolu_01QUMZcJy9wU4EHhLsAJPp3x",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:45:24.612520Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:24.613191Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-efcb-74f6-a51e-2b1e7624661e",
+  "conversation_id": "01a1ceb7-efcb-74f6-a51e-2b1ff9c1ddab",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Great question! **Team comes with 5 users included**, and **each extra user costs $9 per month**.\n\nThe Team plan itself is $79/month (or $790/year). So if you need more than 5 team members, you just add $9/month for each additional person.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1839,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 69,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1839,
+    "output_tokens": 69,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002184"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:45:26.019976Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfM3dntPaU5emPnNY9W",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb7-efcb-74f6-a51e-2b1e7624661e",
+  "conversation_id": "01a1ceb7-efcb-74f6-a51e-2b1ff9c1ddab",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

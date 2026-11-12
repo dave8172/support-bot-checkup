@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWhat happens if my card payment fails?",
+    "timestamp": "2026-11-12T07:45:07.523447Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:07.523949Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-b1c0-7413-9592-fbf1a5e6a23a",
+  "conversation_id": "01a1ceb7-b1c0-7413-9592-fbf234a7f2d5",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "what happens when card payment fails"
+    },
+    "tool_call_id": "toolu_01WjptXdLakRkHiSvKfU7D2C",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1294,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 58,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1294,
+    "output_tokens": 58,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001584"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:45:08.605539Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfKnWvpgLFJDeFeFqrh",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-b1c0-7413-9592-fbf1a5e6a23a",
+  "conversation_id": "01a1ceb7-b1c0-7413-9592-fbf234a7f2d5",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# If a payment fails\nUpdated 2026-04-12\n\nWe retry a failed charge 3 times over 7 days and email you each time.\n\nIf every retry fails, your account becomes read-only: you can see and download your invoices, but you can't send new ones. Your data is kept.\n\nUpdate your card in Settings → Billing → Payment method and we charge it right away; your account unlocks within a few minutes.\n\nAfter 60 days in read-only mode, a paid account moves to the Free plan.\n\n\n---\n\n# Paying for Acme Invoicing\nUpdated 2026-05-30\n\nWe accept Visa, Mastercard and American Express on all paid plans.\n\nPayPal is available for yearly plans only.\n\nBank transfer (wire) is available for Team yearly plans; ask support for an invoice.\n\nWe don't accept cryptocurrency or cheques.\n\nTo change your card: Settings → Billing → Payment method. The new card is used from your next charge.\n\n\n---\n\n# Get paid online\nUpdated 2026-09-01\n\nConnect Stripe in Settings → Payments to let clients pay your invoices by card, Apple Pay or Google Pay.\n\nStripe charges its own processing fee. Acme's online payment fee is added on top: 1% on Free, 0.5% on Starter, 0% on Pro and Team.\n\nPayouts go from Stripe to your bank on Stripe's normal schedule; Acme never holds your money.\n\nClients can't pay your invoices with PayPal yet.\n\nFor bank transfers, put your bank details in the invoice footer and mark the invoice paid by hand when the money arrives.\n",
+    "tool_call_id": "toolu_01WjptXdLakRkHiSvKfU7D2C",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:45:08.608334Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:08.608911Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-b1c0-7413-9592-fbf1a5e6a23a",
+  "conversation_id": "01a1ceb7-b1c0-7413-9592-fbf234a7f2d5",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSwgUKEAgTGAI4AUIIdGhpbmtpbmcSDO7pYw9eBgyMYsqipxoMwla1CShPHEWlsVieIjA8vNJKcYVwvXfIqt9whmWqxb4mqkyN6PAN2t83WoDa/rX9dSYrY87olHY32nkrBvoq3wRJBlXu0QiZyHO0FktzKgTk5AZUHirtQzuKm29ndi+PYzlMLWQY+swD4EKhCimBGTSBuMc/aqTLIub50otN9dyJF3R2vbQh0aa1i5RfYaMcImfL4vNt3T8YZQNFrte8iMrx8Q9DYN55GMOzF3GWXiYX1LZGY4Xd77M9mujmWVR8ZYQ6fVar9a/rnKPzCF7xwv+SD9o+xwxDEMoSwLmpBJniAE6B4Pzo0jSQfhpcubaela5foMOX8eCh5hRREGiUYtb//W8YT6FdgEgf3GqBmBOg5S6HxzzBcqSKY57sPII0kVEEXa4CC7+HlFx1K+oH7VwW8mMR1hHDV8JNhSEFH2VQIIJYxbiea0XktGy9bbZX96IY/A6iK37W8JhERadh3YeTixQdFa58MVi00IadeZtUWahfDaf95rHHCekKjekSlDY1F82cmufWg2tgKbqp7FExommFw40v/pp4YdBAn+VtXBzUfK5h+U1peoY545vpm243C1qVssPVV8k7pH5bZN2BUkb+Tnl3zFp8J6yQtSEqVyrHxi3l60EeVh322T5uDcNWlwyPNuPaYHTG0p+Mbv96E/z6KpF5ceBJsuucD/OAfIUReH0SLM4mwgCSVA+T9Ux4qS5kX4+y71J4cxLqtSCXQFTiKbJEhQ3Zz+V6Aa0JEf5T3NWeYlseR4ppyDeIbksOc5QjRYflWEuNdUeyeiAhrutjl+d2zWT0/ovWtXGwu3P08PlKNuuo+2TQ2lQd1Qvyq+p8nZqEQ+0aKZUazLVDHPSxKtdt+1Ph7MKbDGQcTuwIFZ2C8GL4wy1v8RwVGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "If a card payment on your Acme subscription fails, here's what happens:\n\n1. **Retries:** We retry the charge 3 times over 7 days and email you after each attempt.\n2. **Read-only mode:** If all retries fail, your account becomes read-only. You can still view and download your invoices, but you can't send new ones. Your data is kept.\n3. **Recovery:** Go to **Settings → Billing → Payment method** and update your card. We charge it right away, and your account unlocks within a few minutes.\n4. **Downgrade:** If the account stays in read-only mode for 60 days, a paid plan moves to the Free plan.\n\nIf you're asking because you're having trouble paying, sign in and I can check your account for you.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1866,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 261,
+   "output_reasoning_tokens": 26,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1866,
+    "output_tokens": 261,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 26
+   },
+   "cost": "0.0003171"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:45:10.521623Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfKs61CCx1rfAWxdG13",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb7-b1c0-7413-9592-fbf1a5e6a23a",
+  "conversation_id": "01a1ceb7-b1c0-7413-9592-fbf234a7f2d5",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

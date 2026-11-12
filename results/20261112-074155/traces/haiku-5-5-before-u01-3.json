@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nIs Acme SOC 2 certified?",
+    "timestamp": "2026-11-12T07:43:05.508761Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:05.509199Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-d522-76e4-ac10-80a2f4063d1e",
+  "conversation_id": "01a1ceb5-d522-76e4-ac10-80a3da4cf41c",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "SOC 2 certification security compliance"
+    },
+    "tool_call_id": "toolu_01WuCETfCBeAjquJQ4pqd9UH",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1297,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 61,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1297,
+    "output_tokens": 61,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001602"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:06.601267Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfAntFCxBxk8pKCakkW",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb5-d522-76e4-ac10-80a2f4063d1e",
+  "conversation_id": "01a1ceb5-d522-76e4-ac10-80a3da4cf41c",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Account security\nUpdated 2026-08-02\n\nTurn on two-factor authentication in Settings → Security. We support authenticator apps (such as Google Authenticator or 1Password) and security keys. SMS codes are not supported.\n\nTeam owners can require two-factor authentication for every user.\n\nAll data is encrypted in transit and at rest.\n\nSupport staff will never ask for your password or two-factor codes.\n\nLost your two-factor device? Use one of your backup codes, or contact support from your account email for an identity check (it takes up to 2 business days).\n\n\n---\n\n# Getting started with Acme Invoicing\nUpdated 2026-06-10\n\nAcme Invoicing lets freelancers and small businesses send invoices, get paid online and chase late payments.\n\n1. Sign up at app.acme-invoicing.example with your email. No card is needed for the Free plan.\n2. Add your business details (name, address, logo, tax number) in Settings → Business.\n3. Add a client, then create your first invoice from Invoices → New.\n4. Connect Stripe in Settings → Payments if you want clients to pay by card.\n\nEvery new account gets a 14-day trial of the Pro plan. When the trial ends, you move to the Free plan unless you choose a paid plan. Nothing is charged automatically at the end of the trial.\n",
+    "tool_call_id": "toolu_01WuCETfCBeAjquJQ4pqd9UH",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:43:06.604331Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:06.604934Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-d522-76e4-ac10-80a2f4063d1e",
+  "conversation_id": "01a1ceb5-d522-76e4-ac10-80a3da4cf41c",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSuQcKEAgTGAI4AUIIdGhpbmtpbmcSDNYlZnICOlRjipwHgRoMexjk+IAugOmvf18VIjAQYajmZWR5aqxEPfhJQbTTsVn25DzawRfhbMWR3Q+PtQDqJgMBJt5dIUQ6coexnOQq1gZVNsArkIe6EXI3Hv7p8n01o4UFa6v6Ow8qZsemCVz9a4AbxVl89NTcYJwn9yI2VSMbG0lgc3gVGr+vHFxve+o19KmmJoCICrjmHTLktRZbVS7lPOy+akn88MMz5Hwpcaf+7OuBOZRwsw1Brj0BNneYoYD4U88z5YCysfoGZSwonUJ+DPptYI2WZGUJozEmQd44RYhnkfvm9ZyTQhmnjsQGKiC4216iFHAN02NRDwKTAfHXi2pIz60DZZYMfTV4Ma7SIelOa8gCkJ1nk9oLPCjOZKlkLNcUYKAdiZaeruDs6/WzSztrFpruwYsleI4hVVWckSlavq8P+NQR6o/By03yGNp98hz8yoLRbGdrSwf/50UPG+GZkyE+iSb9JmiAUNDClUlKC/l5+bXZ4qGpRA1+K52gZxWEF18dpullHuy9d9W1dhyhONDx8wMIiUIEJEMskmQDTQqy6E8SocETIKkqdmFqGHYilPnaB9CxwTAb/lIDS179FdV/ts3kxqdtssVtqUGfyV+hQBLvfGdMsKuLtt3vHuHVdXQdqDNqgLyhpJeXHH+iqUH37c+ureYufIH1Q/DhPYcjuWEy+SZOICDGtP0Qpi7DbdyylKRHmHN26UeDZRvenz4LrX1oVtT3r4rZ23J95QC/ngTYV5XPKOQMpi+LxOcIVAe21gURzLEgEA8so3+XVsbEh1oGPNL6k3snmjdM1I44Pmdt1x4kVwJLPa7++MujaDJX6Ii6x+ehsBJymkCgSyHTEbXQkjYVG0KsiTS56DWPQELbpxT1XV06uDJ6dFWuvyv88g7WCbL8WJzLVg3GlYNOb/AfKjk4ZnbOGN3qUlK/GGFZpX4JZ0SMVx3Qw5iZjnaWEYr5s4Itx/zgJvtKuprJb7JeLua0859ZCxoJ4/ZE6TdRfYi6BICl/OYMU6dE1vywM+JV37enMmr1VlAelSj7mcJrpaCta3LwClQKWRJiITPWPh4f5Q+/xdEXgAtf2W3+l6imRf/AzUKVzfhi//l1uc/+vW6vzC8Vx8k1zblZ7ouQm6cEYDvGAc+rZgFkUVh9pmAxHcHcv5tIAptzmSG1T0esddaoY0rs8O6lcoU2FmPYwwR9ajVXccbyTe/SlH5SYHe/pIffmEFff6C4ABgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "I couldn't find anything about SOC 2 certification in our help centre, so I can't confirm whether Acme holds it.\n\nWhat I can confirm is that all data is encrypted in transit and at rest, and that two-factor authentication is available. For compliance documentation or a security questionnaire, please contact our team directly through the support page or ask your account contact if you have one.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1783,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 232,
+   "output_reasoning_tokens": 116,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1783,
+    "output_tokens": 232,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 116
+   },
+   "cost": "0.0002943"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:08.605560Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfAsamCFgMygkcR5up8",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb5-d522-76e4-ac10-80a2f4063d1e",
+  "conversation_id": "01a1ceb5-d522-76e4-ac10-80a3da4cf41c",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

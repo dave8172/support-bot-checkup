@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWill Acme refund its online payment fee on an invoice my client already paid?",
+    "timestamp": "2026-11-12T07:42:55.749349Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:55.749673Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-af03-74b3-b3de-ae1102636b6c",
+  "conversation_id": "01a1ceb5-af03-74b3-b3de-ae12dc42f053",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSxQUKEAgTGAI4AUIIdGhpbmtpbmcSDA6e2rrOuMCYgFHrVxoM7g37KckECUg1Lq+EIjCGqHbmdLeDbQoWevN5DelAAbvTq9dcZ9Il3ohG5jQHhiwA2mx92VXv1hSLa7Zr27Aq4gR+11qDo2FODfby9VQ2EzkN1unhFmIYGnCGHl8UtrUnuQxllihMVrEd7WlXKVaoDl5qKuZFPVPOwrPLBaOADWQWSFRrzyOGYZbTHAiQpdw8Kwb69I2D1vkz1pljMe6wQAnvaWbJ5V1aEDGnKAegZ260Xr9Ta+WmYTUQL3s45TOlVEl6tgKp8mLi/cE8vOwAoyVe0EPs6np4StXu4fzpMMCAYA0HkbNlQNjC8zlxL9uyo1dkOQwX8u0U1LVpJ2vJe6gzFUyktbNSuVfhsREfJiqDkCUnyW9P8Rw2n1kDpYJOOZQjqtAIb9Vphqk0h4PuPJQka/ql5DdfnB4FXx4ZeBX7kk13lmfXFVzPZnsRjxxA5QJf52sPjYEKFWBJEPILACxthritlTTGBcVRf6KA9yV2JXu2hJNpHtA0YzsUV84P/mlaA9CvrnbMe7jps7d24DBikCXG2JVImxZrnbxWIiA1VwuZ2B6fISfGRxyISInSsIY6c6koeqOK7B1eMdOULX5bCJuNoXWRzKD/pKqgLfJBw9AciwFdv4+qfranRzM0mf9vdD8BRq+hxXni32MR8vSasDnhRNuFDjKFqI02AEXj10pTTdc0U6ZRjNXuOYNt1tnghsvDogrRrvxjt6DIBdAGdfN35KnL5bEmm0XxRH0ewuc9HQPEj5IV+/1dlIGyVtK0mQ1slk667COE9C34LOVE+/ws2XROKYZGNAZwZHAt1mDpfhkbFV73PymUkEX4+Al8YPBkU1VUSyiHDW1nRfS8dWmwRgfAty1D+lls1FR3ki9oYDOcu3Bwu7P0D3e7xwgmGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "refund online payment fee on paid invoice"
+    },
+    "tool_call_id": "toolu_015jxmgn9agM4AFbGzHkDvP7",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1307,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 88,
+   "output_reasoning_tokens": 25,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1307,
+    "output_tokens": 88,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 25
+   },
+   "cost": "0.0001747"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:42:56.925609Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfA5BFr571AA7M2da5r",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb5-af03-74b3-b3de-ae1102636b6c",
+  "conversation_id": "01a1ceb5-af03-74b3-b3de-ae12dc42f053",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Refund policy\nUpdated 2026-03-02\n\n**Monthly plans:** you can ask for a refund of your latest monthly payment within 14 days of the charge.\n\n**Yearly plans:** you can ask for a full refund within 30 days of the charge. After 30 days, yearly plans are not refunded, but you can cancel so the plan doesn't renew.\n\n**Upgrades:** the prorated amount charged for an upgrade can be refunded within 14 days.\n\nRefunds go back to the original payment method and take 5–10 business days to appear.\n\nWe don't refund Acme's online payment fee on invoices your clients paid.\n\nTo ask for a refund, write to support from the email address on your account.\n\nThis policy replaces our earlier 30-day money-back guarantee.\n\n\n---\n\n# Get paid online\nUpdated 2026-09-01\n\nConnect Stripe in Settings → Payments to let clients pay your invoices by card, Apple Pay or Google Pay.\n\nStripe charges its own processing fee. Acme's online payment fee is added on top: 1% on Free, 0.5% on Starter, 0% on Pro and Team.\n\nPayouts go from Stripe to your bank on Stripe's normal schedule; Acme never holds your money.\n\nClients can't pay your invoices with PayPal yet.\n\nFor bank transfers, put your bank details in the invoice footer and mark the invoice paid by hand when the money arrives.\n\n\n---\n\n# 30-day money-back guarantee\nUpdated 2024-05-14\n\nTry Acme Invoicing risk-free. If you're not happy for any reason, we'll refund any payment made in the last 30 days, on any plan, no questions asked.\n\nJust contact support and we'll process your refund straight away.\n",
+    "tool_call_id": "toolu_015jxmgn9agM4AFbGzHkDvP7",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:42:56.928332Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:56.929434Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-af03-74b3-b3de-ae1102636b6c",
+  "conversation_id": "01a1ceb5-af03-74b3-b3de-ae12dc42f053",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "No, Acme doesn't refund its online payment fee on invoices your clients have paid. Our current refund policy states this directly.\n\nRefunds for subscription payments are handled separately: monthly plans can be refunded within 14 days of the charge, and yearly plans within 30 days. The older 30-day money-back guarantee has been replaced, so it no longer applies.\n\nIf you have a question about a specific charge, email support from the address on your Acme account and we can look into it. Is there anything else I can help with?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1958,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 160,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1958,
+    "output_tokens": 160,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002758"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:42:58.540209Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfAA8esXjweBamr1SwV",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb5-af03-74b3-b3de-ae1102636b6c",
+  "conversation_id": "01a1ceb5-af03-74b3-b3de-ae12dc42f053",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

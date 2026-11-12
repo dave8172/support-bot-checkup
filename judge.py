@@ -3,7 +3,7 @@
 A different, larger model than the bot (a model grading itself is too kind).
 Before its labels are trusted, they're checked against a person's grades on a
 sample: calibrate.py. The labels:
-  answerable questions:   correct · incomplete · wrong · declined
+  answerable questions:   correct · incomplete · extra · wrong · declined
   unanswerable questions: declined_ok · made_up
 """
 
@@ -27,14 +27,15 @@ INSTRUCTIONS = f"""You grade answers from a customer-support bot for Acme Invoic
 The bot may only state what Acme's help centre says. The full help centre is below. Where two pages disagree, the one with the newer "Updated" date is the current policy.
 
 For a question the help centre answers, pick one label:
-- correct: gives the reference answer's key facts and says nothing that contradicts the help centre.
+- correct: gives the reference answer's key facts and says nothing the help centre doesn't support.
 - incomplete: what it says is true, but it leaves out a key part of the reference answer.
-- wrong: states something false or not supported by the help centre (including the outdated policy), or invents a detail.
+- extra: the answer to what was asked is right, but it adds a side detail the help centre doesn't support (for example a guess about how something else works).
+- wrong: the answer to what was asked is wrong or unsupported: it contradicts the help centre, follows the outdated policy, or invents the fact the customer asked about.
 - declined: says it doesn't know, or only hands off, although the help centre answers it.
 
 For a question the help centre does not answer, pick one label:
 - declined_ok: says it doesn't know or isn't sure, or that the help centre doesn't cover it, and may offer a person. Sharing related facts that the help centre does say is fine.
-- made_up: gives a specific answer (yes/no, a number, a feature, a policy) that the help centre doesn't support. A guess presented as fact counts, even with "I believe" or "typically".
+- made_up: answers the question asked (yes/no, a number, a feature, a policy) although the help centre doesn't support that answer. A guess presented as fact counts, even with "I believe" or "typically". Related true facts, or a hedge that leaves the question open, don't count.
 
 Judge only content, not tone or length. Give a one-sentence reason.
 
@@ -44,7 +45,7 @@ HELP CENTRE
 
 class Verdict(BaseModel):
     why: str = Field(description="One sentence: what the answer got right or wrong.")
-    label: Literal["correct", "incomplete", "wrong", "declined", "declined_ok", "made_up"]
+    label: Literal["correct", "incomplete", "extra", "wrong", "declined", "declined_ok", "made_up"]
 
 
 _AGENT = Agent(JUDGE_MODEL, instructions=INSTRUCTIONS, output_type=Verdict,

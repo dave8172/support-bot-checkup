@@ -1,0 +1,229 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nDo you integrate with FreshBooks?",
+    "timestamp": "2026-11-12T07:46:08.791777Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:08.792249Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-a111-7251-ad99-031066fe08fe",
+  "conversation_id": "01a1ceb8-a111-7251-ad99-0311d5999bc9",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "FreshBooks integration"
+    },
+    "tool_call_id": "toolu_01WQ1ooz8tdd5ER1nZP2wU8e",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1297,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 57,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1297,
+    "output_tokens": 57,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001582"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:46:09.958265Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfQJiUtpHhGYacxWZUq",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb8-a111-7251-ad99-031066fe08fe",
+  "conversation_id": "01a1ceb8-a111-7251-ad99-0311d5999bc9",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "No pages found.",
+    "tool_call_id": "toolu_01WQ1ooz8tdd5ER1nZP2wU8e",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:46:09.960044Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:09.960510Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-a111-7251-ad99-031066fe08fe",
+  "conversation_id": "01a1ceb8-a111-7251-ad99-0311d5999bc9",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSkQYKEAgTGAI4AUIIdGhpbmtpbmcSDF3izDePxC3C7S0gORoMO46WDPsvQWRZrWWvIjCgXA/y0nsl608Tv1hw7pEsToQE1p1GLrgNEkIcEQyQpr3Vg0g34pCSOYiDEvBIdegqrgUj9n/O5zaM090yR4XjUgqun7XiYrkupgmA4p3EQobHgmXDsIKE/xDHNTFH4bFONk+7Gr3bVqZNPvHqLJwvdYjcw/BjakZOI9YuXmlybkQwPmiUhmkb8dNZUsyrBKymBll5fJGs5c+4DFOaF3rtFRcCU+ID7xG7vh9SUyweGY0+knmZEEtplS1T3bmBtii9yv9cJdcBHKw9Fbs7dVT2CCt4Tbysmae09KTOBjuzoasmUFuKtWV9SO6iwTOCPIs8n7aPEhvtt4NG9TItlJyEx61YA4BLu83oyxTYmdd2LVZ5UfCVs71kK51QFYfkqLLSp7rsbkiPoHBvrsdIq+eOB0iSeCOCZojhnChGFFv0eVtBBeh8zd6GX7Z/GRo0g1uuSSR9j6jjGMPHHh43gtURfA531/1kLPLH2pz3I1CFE4ykqSS9lgob6FyanNwfukKTKTO+52t1CzXdtUG9ZFnZsp2cCGw0bhjZOGhA/H3UjlQobOL001ZEqDpINhcq8i4XYZ/+kWHFFEirJfqjGL91dh2isZt0QXuIMIbqZDIN/ksn9fW2OrNmCmuQCQZcRKjmGObwUauWn299pZgFKIKZH8u5Cz2U9JVD0/gLtKeaipsIfTdCDG52sG3MWYd4ioOP45ADkml4j4rTkqf5VZeibtUIq21kWLqs8Dmu5uoWjJv8YOaBKvWIaCjis1EY7JbVt7A2C/rngvgukSD3kCPeKINUgO+XqM0TmhayqOGpYmbnftdltg8nR5KEkkfwQZyZ9kRA6cji7dkiyx++fWkr5U5OfJXs4xrG4E1F2oyxqVlwlSYBkVM8DOFXgPh4kRiZ3oE5r+AtM1wcbKGxXJ2f6oO5eKjp3xbN+7xBOoZtp37czqJQNGvAN3GoBgKxRszIRrpEwbQiCtIOqk86Qu3DmRgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "integrations with other accounting apps"
+    },
+    "tool_call_id": "toolu_01Ajy8Hf7gr8Ho41VGuVbJ2j",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1364,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 109,
+   "output_reasoning_tokens": 49,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1364,
+    "output_tokens": 109,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 49
+   },
+   "cost": "0.0001909"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:46:11.038201Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfQPRVnTZgyFrv94dNX",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb8-a111-7251-ad99-031066fe08fe",
+  "conversation_id": "01a1ceb8-a111-7251-ad99-0311d5999bc9",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Integrations\nUpdated 2026-10-01\n\n**Accounting:** Xero and QuickBooks Online (not QuickBooks Desktop). Invoices and payments sync every hour.\n\n**Payments:** Stripe.\n\n**Automation:** Zapier, with triggers for new invoices, paid invoices and new clients.\n\nThese are all the integrations we offer today. You can also build your own with the API (Pro and Team).\n\n\n---\n\n# Discounts\nUpdated 2026-09-01\n\nRegistered nonprofits get 30% off yearly plans. Write to support with proof of registration.\n\nWe don't offer student discounts or discount codes, and support can't give other discounts.\n\nYearly plans already cost the same as 10 months.\n\n\n---\n\n# Account security\nUpdated 2026-08-02\n\nTurn on two-factor authentication in Settings → Security. We support authenticator apps (such as Google Authenticator or 1Password) and security keys. SMS codes are not supported.\n\nTeam owners can require two-factor authentication for every user.\n\nAll data is encrypted in transit and at rest.\n\nSupport staff will never ask for your password or two-factor codes.\n\nLost your two-factor device? Use one of your backup codes, or contact support from your account email for an identity check (it takes up to 2 business days).\n",
+    "tool_call_id": "toolu_01Ajy8Hf7gr8Ho41VGuVbJ2j",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:46:11.041203Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:11.041882Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-a111-7251-ad99-031066fe08fe",
+  "conversation_id": "01a1ceb8-a111-7251-ad99-0311d5999bc9",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "No, we don't have a FreshBooks integration. Our accounting integrations are:\n\n- **Xero**\n- **QuickBooks Online** (not QuickBooks Desktop)\n\nWe also connect to **Stripe** for payments and **Zapier** for automation, and Pro and Team plans can build their own connections through our API.\n\nIf FreshBooks is a must-have, you could use Zapier to link it with Acme, but I'd check with the Zapier team first to see if they support it. Is there anything else I can help you with?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1886,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 166,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1886,
+    "output_tokens": 166,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002716"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:46:12.514026Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfQU1q6zYCSaE6deWSR",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb8-a111-7251-ad99-031066fe08fe",
+  "conversation_id": "01a1ceb8-a111-7251-ad99-0311d5999bc9",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

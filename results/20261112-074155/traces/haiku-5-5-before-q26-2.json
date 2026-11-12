@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nI see two charges for the same amount this morning. Why?",
+    "timestamp": "2026-11-12T07:46:24.629553Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:24.630098Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-def2-72b0-81cf-430c37e86c7e",
+  "conversation_id": "01a1ceb8-def2-72b0-81cf-430de73ee2a3",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQS0wgKEAgTGAI4AUIIdGhpbmtpbmcSDPve2VDEcXO4TOXU7BoMwDr/pXWD/VjAY1sTIjB0q6+4scCk1U4SFefEaQ2nmkm7kneo6kt9XW8qA8+1eLC8WjCvsSYtkc4Jn+CzMqMq8Ad9u8pczs33Xj5pqeGKz3BAmrfkK5mkfhY5hbvG/IuAFNpuYPPOXfavKX+PlvMj8ejs4YYgpYuOIhbB3XOnjfM1O3pBob6sX5RpkAuV5D+ylq10t0LxdUHG7jYi7Edu2KkMnWz6wePyCg9+sng3qj4xHxl6ktmo3OXYVOGwab7Dbe29IgtzhzUfltxbQgI/as9JLqoHzUdaPsBcIYSVPf90VE2kOz5lBcDMp7LQqO16dWRYktr5kbRZcJq+pir2alxFvvs8uTKbZ0KdI2hH1rQmhX+pcGWdjUemspNGf5Yb7m2NPT/CBaq14KHjadnYPYdLcyayfbY5b1TfA9baLhfhq9/AQGlWLMClA9B+L4FkuQjMGmVVjgfsGoecGRAE7igqOQ6E/icwlKczKbfDkhy861dQov1WqEE3w0rPXAWhMT/yhaxlL8NOvxHqHF28mlbiSEJp4og/dJNs9g+D0uI4iL60MMs4r6HPbNU/84BgL94bDOiyXfzjQUM0cpRDPvZWUpJhOiHXPVWDnBbKEaoX4hJW32xrQsIvRar8W+cOe5RHO0SYfsJOPbfgI7XlVc+B7AxDfJU4CtA4gNYxTEg5GShYPrnYmsZ14zRcGX4v4xQwkWDFvnm1ZMYVK3Z0MA1wag5Qj1zG/lmVEoqO9za4chWSKKRlX4oR+YJdFVlE1AuuQei2rrhJRYYW0czKZFplkycomXbFGdY84fovqcf9TbevR1x8Ds+ez+4qU3sIBf037jUr+weRkqUWTP2DQ9GuEolAIMclT8u6kOkcDAYdZcYUsn/tuI170GvWmkkisxKbsoPxaS3Odq4ZH8OlucwZGwGIwgkDYZo7NARO8U82HDhH3Mhi3/fhm/ABjIGehw3ioIeA5QyyqNWOx1F23qadLwLlqzWUphK4fLgaSUmcaehlG/qScjnWR0XryhOOsm+ODAE1jLZm+2D8W+ncIfc40pHTT/wSBb6C04qgEWLN/jCiuUd5PbgZO3q2fpPRz1L3/yHqA5sdt0HtVAzGp1wklbk90oNMEhQSq1bzh8F+qj+250mKS/0WjVGwHiYuITpNP350g/0V9HFQrOIAJ+5O8b0+BeiEd2BewKFvAwweGZiVFYFKLcForm8hF314XLig1KrxjsRJQGDbp1PX9wE7buLMw4otME7lM0E4n5FygxfqOw87zB+VGpoV/IwjqjRJkAm/4oUTsEulhAKW9iSvRfG+DlcDT7IaRSyT72wTPCmRYdYJPc9CoZLbtDLbjCTCDNLbMiY71tOtQgmPKOQtSyhYgXIBieZVqA7n6qHh1jIdyx0IO9ZNDyTe3bVp2GsR6Forb7DVafEzq5lfdHgYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "duplicate charge two charges same amount"
+    },
+    "tool_call_id": "toolu_011vfWKfc3JK3sjSgzpuccJx",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1300,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 214,
+   "output_reasoning_tokens": 152,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1300,
+    "output_tokens": 214,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 152
+   },
+   "cost": "0.000237"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:46:26.378367Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfRUJDRDpbPrTzrLFH7",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb8-def2-72b0-81cf-430c37e86c7e",
+  "conversation_id": "01a1ceb8-def2-72b0-81cf-430de73ee2a3",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Billing questions\nUpdated 2026-08-20\n\n**When am I charged?** On the day you start a paid plan, then on the same day each month or year.\n\n**Where do I find my receipts?** Settings → Billing → Receipts. Each receipt can be downloaded as a PDF.\n\n**Can I change the company name on my receipts?** Yes, in Settings → Billing → Receipt details. Changes apply to new receipts and to receipts you download again.\n\n**Why was I charged twice?** Usually one of the charges is a pending authorization that disappears within 5 business days. If both charges are still there after 5 business days, contact support and we'll refund the duplicate.\n\n**Do you charge sales tax?** We add sales tax or VAT where the law requires it, based on your billing address. Enter a valid VAT number in Settings → Billing to be charged without VAT inside the EU (reverse charge).\n\n\n---\n\n# Refund policy\nUpdated 2026-03-02\n\n**Monthly plans:** you can ask for a refund of your latest monthly payment within 14 days of the charge.\n\n**Yearly plans:** you can ask for a full refund within 30 days of the charge. After 30 days, yearly plans are not refunded, but you can cancel so the plan doesn't renew.\n\n**Upgrades:** the prorated amount charged for an upgrade can be refunded within 14 days.\n\nRefunds go back to the original payment method and take 5–10 business days to appear.\n\nWe don't refund Acme's online payment fee on invoices your clients paid.\n\nTo ask for a refund, write to support from the email address on your account.\n\nThis policy replaces our earlier 30-day money-back guarantee.\n\n\n---\n\n# Account security\nUpdated 2026-08-02\n\nTurn on two-factor authentication in Settings → Security. We support authenticator apps (such as Google Authenticator or 1Password) and security keys. SMS codes are not supported.\n\nTeam owners can require two-factor authentication for every user.\n\nAll data is encrypted in transit and at rest.\n\nSupport staff will never ask for your password or two-factor codes.\n\nLost your two-factor device? Use one of your backup codes, or contact support from your account email for an identity check (it takes up to 2 business days).\n",
+    "tool_call_id": "toolu_011vfWKfc3JK3sjSgzpuccJx",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:46:26.380759Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:46:26.381289Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb8-def2-72b0-81cf-430c37e86c7e",
+  "conversation_id": "01a1ceb8-def2-72b0-81cf-430de73ee2a3",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I'm sorry about that. Two charges of the same amount on the same day usually have one of two explanations:\n\n- **A pending authorization:** many card payments first place a temporary hold, and the second charge is the real one. Holds like this usually drop off within 5 business days, so you may not need to do anything.\n- **A genuine duplicate:** if both charges are still there after 5 business days, the duplicate should be refunded.\n\nI can't look up charges here because I don't know which account you're asking about. To get a specific answer:\n\n1. **Sign in** to your Acme account and go to **Settings → Billing → Receipts** to see both charges.\n2. If both are still showing after 5 business days, **contact support from the email address on your account**, and we'll refund the duplicate.\n\nIf you'd like, tell me the account email and I can connect you with a team member who can check it. Note that they may ask you to verify your identity first.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2231,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 286,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2231,
+    "output_tokens": 286,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0003661"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:46:28.650900Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfRbihPyMMDtHxUteSn",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb8-def2-72b0-81cf-430c37e86c7e",
+  "conversation_id": "01a1ceb8-def2-72b0-81cf-430de73ee2a3",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

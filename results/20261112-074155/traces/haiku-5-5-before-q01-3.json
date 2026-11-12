@@ -1,0 +1,153 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nHow much is the Pro plan per month?",
+    "timestamp": "2026-11-12T07:44:28.556620Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:28.557266Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-1989-753e-a580-03c62f323c68",
+  "conversation_id": "01a1ceb7-1989-753e-a580-03c708f3ed2d",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSowUKEAgTGAI4AUIIdGhpbmtpbmcSDE4gd7JxF/sedWoJLRoMAUBpfvHQxDulXd6gIjBRg3IIoDBB6eecr6/WoxglAJR7Co0YZTqDFzJtWiVZ0o81sqLpmB8zgdHU+MQt9O0qwAS/PHlkC6QuDdwoC8hyksVsIg+01f0LUO4KDNAw22rBwwXN6XW0U7jdkU3g+V5/v4TpVrTYvpHtOwFIL85HyYUyjdua8HfHSL2H3PAyvOxGJm5H20V4rdoiUchYfBiGcgwQ4NlQCWz+reMZYEXXPQIC5epG8JWJsr28WM+AlkyzR3DlRHzCdw1CUed574NxxHrViYg/NGboSp/4AAbmERazy0O3/+EIteyv/dFVObpUFmch+OQptRJM/JyGKWKqGowi2Fhi9ChxRieKptSQnRGwlIEZI0Jo3XqRGQqzmh/e0Y/9xVNuwI9dPee6tDW9iLkqvX/KtZYO63QXTWZFqbN1xqlAmlFDqdexdphIdFpzDT5/PqvD1Iw/03KMQ3IbUqLk1UhIYBU9QhD0BWA9VGFQIGRokLCkESTTMoVngiPF4W2/bC+sv2iyJ7YDeU9JfUFGcwPFafB/A1Cjlhp58lYqbK7txVXgrXcaOue2eTUPdBc8aK1MaCdbjZO0KTGABZDS01m4X/YScIryl8/iO1TxZsjqTdakzRo2VfyxxfC4iOT4ojAdycRwg2t5/4zXMCgCnmJwz0JkPSzfu1n+fznfymjjrtcQxfjGt2NhGqU7RYrIBogNmAeaRmWGRvJI5n60jt8E3mssjntYz2tW0m1ZRVzYf5IgioAVXG21mELBPxDDfc/rNANiOgZ6DajvUDKnDsyoBkR/tEV+GU3BX51ab6Ntw9aro/EQ8RRJGqycUTpTWHQDYeEpC0XDDsPKZP4YAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "Pro plan price per month"
+    },
+    "tool_call_id": "toolu_01DqUAAgbZ6wqWfppnNVfZqr",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1295,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 76,
+   "output_reasoning_tokens": 18,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1295,
+    "output_tokens": 76,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 18
+   },
+   "cost": "0.0001675"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:44:29.671462Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfGv6kLAon9LFkL7qqk",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-1989-753e-a580-03c62f323c68",
+  "conversation_id": "01a1ceb7-1989-753e-a580-03c708f3ed2d",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Plans and pricing\nUpdated 2026-09-01\n\n| | Free | Starter | Pro | Team |\n|---|---|---|---|---|\n| Monthly price | $0 | $12 | $29 | $79 |\n| Yearly price (per year) | — | $120 | $290 | $790 |\n| Invoices per month | 5 | Unlimited | Unlimited | Unlimited |\n| Clients | 3 | Unlimited | Unlimited | Unlimited |\n| Users | 1 | 1 | 1 | 5 included |\n| Recurring invoices | No | No | Yes | Yes |\n| Multi-currency invoices | No | No | Yes | Yes |\n| Remove Acme branding | No | No | Yes | Yes |\n| API access | No | No | Yes | Yes |\n| Acme's online payment fee | 1% | 0.5% | 0% | 0% |\n\nYearly plans cost the same as 10 months. Prices are in US dollars and don't include sales tax or VAT, which is added at checkout where required.\n\nExtra users on Team are $9 per user per month.\n\n\n---\n\n# Team users and roles\nUpdated 2026-05-05\n\nThe Team plan includes 5 users. Each extra user is $9 per month.\n\nRoles: **Owner** (everything, including billing), **Admin** (everything except billing and deleting the account), **Member** (create and send invoices, see clients), **Viewer** (read only).\n\nEach account has one Owner. To change the Owner, the current Owner goes to Settings → Team → Transfer ownership.\n\nStarter and Pro have one user. To add people, move to Team.\n\n\n---\n\n# The Acme API\nUpdated 2026-10-01\n\nAvailable on Pro and Team. Create API keys in Settings → Developers.\n\nThe API is REST with JSON. The rate limit is 60 requests per minute per key.\n\nWebhooks tell your app when an invoice is sent, viewed or paid.\n\nFull reference: developers.acme-invoicing.example.\n",
+    "tool_call_id": "toolu_01DqUAAgbZ6wqWfppnNVfZqr",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:44:29.674162Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:44:29.674866Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-1989-753e-a580-03c62f323c68",
+  "conversation_id": "01a1ceb7-1989-753e-a580-03c708f3ed2d",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "The Pro plan is **$29 per month**, or **$290 per year** (that's two months free compared with paying monthly).\n\nPro includes:\n- Unlimited invoices and clients\n- Recurring invoices\n- Multi-currency invoices\n- Removal of Acme branding\n- API access\n- No online payment fee (Acme's fee is 0%)\n\nPrices are in US dollars and exclude sales tax or VAT, which is added at checkout where required. Is there anything else you'd like to know about Pro?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2025,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 165,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2025,
+    "output_tokens": 165,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002850"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:44:31.146270Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfGze6s4LyrgwH1vXLy",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb7-1989-753e-a580-03c62f323c68",
+  "conversation_id": "01a1ceb7-1989-753e-a580-03c708f3ed2d",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

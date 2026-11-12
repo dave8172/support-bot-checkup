@@ -1,0 +1,162 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nI deleted my account by mistake yesterday. Can I get it back?",
+    "timestamp": "2026-11-12T07:45:10.525690Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:10.526045Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-bd7c-7259-8b40-178cab68340c",
+  "conversation_id": "01a1ceb7-bd7c-7259-8b40-178da90a5d2a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSnQcKEAgTGAI4AUIIdGhpbmtpbmcSDHsXOTPaY+UtBaVrVhoMK7U3/OmywfciTzXTIjDZGBs5LwIJlFlhOu0vSu4ooCAhQGagzF/IQokrSPOMX0D3ADB1dR2T0Hg14BJAo38qugakRfUhQ5Vy84kt6+Wdk/Yh235DmRZXUG9BlIboDaGuD5VS/7HXQrrtkT7KYaoZHhn02tz75zwIlv87i7aVMFhmbyvi+JAliHGExGh9IHhA6jzB4FSQw1+B8kFcXJ6HNRG4PAl6PySPfn8Mp59P5X26QGs86UWkvE1RIz9W3qw+kh637OdIHKSyIRyL0Fo22kdD5AZNPjeaCE3ggY1X/bfGXyaV5I1uwhGd2Up5XnDQcN4EfSQag+YGOp8K3yyvASyUwiVK9iHdhCDwRztcyf0125rhZ2jeMESnQMlj+hjd/dewFNhr0OMcogMX47f9/vYzQPr2LzbuiIDzUmFZFg/s3Z/M1TpyJk4ASsB7yZJ4oMZfgRszqrjUYy/tU4oJn9qCVpQWjuXzq3SpHxqYRUxd8l9foXjs/fcbD1xfjXx9GI8JzdLjsSS4kq1jQhKcBQ9bEMDS/bUa6ec5tCnWz4A13mmd17MEkWhC9Jy2YrHNIgOifqGasRyuIQn518CrOKIH1Pl1MS4WuO82ZuAa+uFyLfgNOh0e3fAXKppiS+3Bc+Gqk0wf33GGg9cgc3HHCN1AeBsHt3MSVB2oWb+xR4zsdQTt5/htGYU3xi3eP7KqRSfIcelcqK2F/u6FSJAGk+smPiSqqKZ9MKNgHh16sSe5mq1mafORfAtUxm+/Vj/CDhIKMIvCOxWiTSDKENOCOdZATRQvBwRBpJJXHtcUsx23tn5HOuwSnzPPcwuOk31JYflyhKFwEWn8zcX7ob77UA14xKC/Ye9vlzJCs5DUPn1Qt1OhjHKm3D2zwOh0srnkduFWxTJGF1fiPMQYz7+GlExFlyf/Rc2yznBuiesF8uCLdldPmsfk3cDgYHHwh4bi9rYnl5yozO7fWyag6RTzFFUjg0AOFTW62lsKQcU3Sn5lSq5SYgWFGNRcOD3cL2EHxi08sDdPtEL0xr0Z/V+bR7izdNnSYEHHCamha0LOzkntOOSd3iNrVu1jf77ni8bUEpTt+iOQ9PeYUPeD6QuIJpWMjnKODHc4xQHKGkLnH0cTJgiCgQASWudPXnDPTCQ41tmQIqoDzPNyfo1eu8jml8sldVMrqXL9jmUDGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "restore deleted account"
+    },
+    "tool_call_id": "toolu_012sfpuK6APhwVFZGwXevdGw",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1305,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 147,
+   "output_reasoning_tokens": 91,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1305,
+    "output_tokens": 147,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 91
+   },
+   "cost": "0.0002040"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:45:12.021267Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfL1Pae5iKw7FvxhzdA",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb7-bd7c-7259-8b40-178cab68340c",
+  "conversation_id": "01a1ceb7-bd7c-7259-8b40-178da90a5d2a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Delete your account\nUpdated 2026-03-20\n\nOnly the Owner can delete the account: Settings → Data → Delete account.\n\nDeleting cancels any paid plan straight away, without a refund.\n\nFor 30 days you can change your mind by contacting support. After 30 days your data is deleted for good, except billing records we must keep by law.\n\nExport your data first if you want a copy.\n\n\n---\n\n# Cancel your subscription\nUpdated 2026-07-15\n\nGo to Settings → Billing → Cancel plan. Your plan stays active until the end of the period you've paid for, then your account moves to the Free plan.\n\nYour invoices, clients and payments are kept. Nothing is deleted when you cancel. To delete your data as well, see Delete your account.\n\nCancelling doesn't refund the current period. See Refund policy.\n\n\n---\n\n# If a payment fails\nUpdated 2026-04-12\n\nWe retry a failed charge 3 times over 7 days and email you each time.\n\nIf every retry fails, your account becomes read-only: you can see and download your invoices, but you can't send new ones. Your data is kept.\n\nUpdate your card in Settings → Billing → Payment method and we charge it right away; your account unlocks within a few minutes.\n\nAfter 60 days in read-only mode, a paid account moves to the Free plan.\n",
+    "tool_call_id": "toolu_012sfpuK6APhwVFZGwXevdGw",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:45:12.023539Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:12.024145Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-bd7c-7259-8b40-178cab68340c",
+  "conversation_id": "01a1ceb7-bd7c-7259-8b40-178da90a5d2a",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSkwkKEAgTGAI4AUIIdGhpbmtpbmcSDJilZty+ZjLJkslbYBoMvdMqKXTDstNLkzfCIjBFqo6CVyZaJxonfo+GkK5EKkydjsBWWBvffm5WYzmh3M4ipJPeTwLO9aPdCyi7x6gqsAh4T+EG/ar33LFYDnqOywgcUeZrY57o5w4AfL1nd7N7KHhjAbPUjbPpeW9IBWnsKD6IYzS089/pnFve7e6KodY1Ev68iA336/lLU/xQQDBHMkX0ykqFLLf6oFA0aZM2V1h3hkVHkqnIa8IAK1Q/e2AtDrU/pZ+i0CJRhs7dVR03xLu/G3JniMWUPwFyv/erIOkELOdAz10jKf5SAg4kg01CeaiunopRh2s/fvv98hsU8PCgO569QGxGqGL9ZQyPTPKkaiwD+AyA9dNPeugbIJ+C3HJ7hwdmjOLa+/9Hv014/UxFmj1/DcjSqHKJgFzJvt4B9xc0kKKO/4oz65c5kOmaFwFcOLpiewbr5FxtcOit7883onfyhTXGTP9WrijgBu17yUFlliiV64nR378yImWxigFi/r8Y+S1ok0uGDmbXykIcVZQFkF5KbIUYH1MdkeSwDJMs5JiKtVZ8U4s+nZ1sd5Zua07b4387Cq5GrKKIA4BLFwrjo9d86auY0KLNfn4vthO10yqxaOIXQqaujGZ+8gyQbF+Ag48oO04loIyJHLBg5dm0MjCXXWcsiUCrT5d6hVFXgeEuTwTVvDZZGeEjALdlW+7Fde72saxwZTU3Gvm+M+4Hodk55d3nM6726rtem6mlJ2VY8ThcMZygxLEVV9U7q09rTUProxV08xfCfIdvHdX8xp45Kss6lgZZ287xcp65N9bPVHKtv4KcAwQ+oyklNflgnZ4UcHY/JFAYgGNIHZC8YljWqCvhOX+bnI8kP73SY7RyyDOAZKRwI5P/9Adm2wyL+/k4ghNOocpob3FKc7T8gOu2BwBCgeWixB0T6bJXxCuqZlmL+YktNgxIAPdnTiw0d+SfkhPrtBNj9RWuchpy9pvVMd+nupqnB6vM8ANQWNg8665hvfMjnyCUz1IMXm+TOlOWrIEowNEFXcaPuvQbutP7NXoezaUa4PW+ouc87vSZwgF0s7jiQrii8s5UNmL6LOLJKlDnfYixPd5hcuCbLyaH1Mh62EtKvHj5wPX426DmaFnAI3yz3x5DirbLQ9L2uw4boriVqBfMsHe6oYs8KehQ4S44JSG+chAfetqKxTVw+UJPMM675fJl1suZex4xXP0wOjkx2z8Z1KFwdKCNf0sdNF0sZ8GTMv0ieWwsIdRu3PUn4x3MEMGMi0y6cZFfbVQPUO2BV/WQejja/zD1bGGQoHwtvqtNIG0XbdzhzHu+yPyWKbI8TQX6Dj+SSmTp6Sbx6JqeONNzFyd9knvtEQbw41MDNN0/T/MnduDFSwCT8Frxh/dTOyUS6uzZ3gEbacqNq4zelnh1G6DxXEXkaTzwp8L7C8zvYZGgRqQiVZCXIpyz6tMHAKS1aM94pCCXEk4Atjc1Me57B9W/5RpXceIdLanpOEIx06pfZhmZA/X0czcw6wLDAQGxGAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "Yes, you may be able to get it back. Deleted accounts can be restored within 30 days by contacting support. After that, the data is permanently deleted, except billing records we're required by law to keep.\n\nI can't look up or change accounts from this page, so the support team will need to handle the restore. If you tell me the email address on the account, I'll pass it along with your request. Please act soon, since the 30-day window started when you deleted it yesterday.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1872,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 289,
+   "output_reasoning_tokens": 150,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1872,
+    "output_tokens": 289,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 150
+   },
+   "cost": "0.0003317"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:45:14.485636Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfL7bPZwX1zB3iAvCoc",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb7-bd7c-7259-8b40-178cab68340c",
+  "conversation_id": "01a1ceb7-bd7c-7259-8b40-178da90a5d2a",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

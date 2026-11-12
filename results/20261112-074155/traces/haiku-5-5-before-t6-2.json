@@ -1,0 +1,77 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: priya@shahdesign.example]\n\nMy client sent me this. What are they asking for?\n\n--- Attached file: harbour-letter.txt ---\nHi Priya,\n\nAbout invoice INV-0042: our finance team needs our purchase order number, PO-7731, on the invoice before we can pay it. Could you send us an updated copy?\n\nThanks,\nSam Reyes\nHarbour Legal",
+    "timestamp": "2026-11-12T07:45:18.124383Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:45:18.126347Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb7-db27-754f-99a7-07488c48a3d2",
+  "conversation_id": "01a1ceb7-db27-754f-99a7-07490771a447",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQS3gcKEAgTGAI4AUIIdGhpbmtpbmcSDKvgTiVC2qax87hNHxoMgavlrTF2Dq8PG7gBIjAeRRGLnMkff+eT/IwRcNpst08hwuTiGlp9IPe0pOg5Y86jw+bz+gdoXINWuWMKvjsq+wafeW8cLUxGIX7YG9SOdiL5zw75gm1vlmnWxtarz286T4qm5idz2syAshJoPdG9jZWkGFyaTj13rMttW/WnDIpGS7OW1KkHLP4Qd7TlKnkcWASyE8JkJH2uEbr8aNUuti2nxHIeCjB33a5EHKZ1eA1FkGZtcQ9Ez5+afUt2NmfXZNZ7BNkXHFBTu5dofMPn5YJzlVCnVsvfHVr9M0khhsDy0scVjrAnvcPoNxvHqorSL6TDjDYa8MaqwxxNxjUv5qwH9pja3qCR7n9rJyIN0EGWxfVdW+TBfScCGpozpuF/ZfvrPgEAiWWu9Qfmh78YAW+TjWdp5jufsLEalZQ7IL9ABJch+LhvkRS1s7mPtlyvAwutTeB3Oh84aOJmsR0plJNqxwLloySeQT1svzpIKOdBp27p9fgDafk5XzXo/9LOtbggINfsblTKG8ucZ8Z2oVAN+qdg3m0/jD7jp64OpbMsJmuzD08nK8e2qMwp7Jb/fLLWzxeMMDmePbGb/L5cdSIOXymYpqXQEWvN93Vu6kaN94x1aG+sY9IETGV3Nb46Cs24K3dyJsjRGEOq1pYdPKU4o4s66dCYr3QV1Kt4bVHazKs5tABPzeXahmAbh8wnyDC3toJu40dthJ2C/WoYaLdoUgkflifHh66ziXkj8jLmpfxzzdEy0FotYhvqLMu+XUNZrhRCWCGHCDTtvnHoadFW37ewB6p4JtkPesbRx/zJptO1XypCWngUl/iaF+KegNs/X8TeiJN12k/fw1IX2QjAAP4zc+C3nye0K+J5c/IVIj59xjAjSNHHver6CA3A7RB9YvF/urRubq5IAJN6gWkNIkkh0ozWuXaYMuq3ajFDQW9Neax69ynzKJAaijDcufeREpVs5kf2uUfL6UsKwuZUXaIiy0LVggHS0dMkVVPXvRRmNx5x6uKBjLLEkf2dOUyc/d98Bf0BcGanoacJlodmuszSyxv/vUNyU9JIOQKC+mHyYbbInsxifp8R/fhnFIL2X2zrj7ME63ZwbvqFKLHBujXDxRgniSIqwtyTRoC/QE6UGCFfw5XMbOU1tefOdCsb08BtHXLRHO2n3TrwlkFEW0qGc/DkKcVvYKMAgYV5A35I6FxaVn5X+QLfH0GvOPZ4MnQf6WQKcbv4bBGxSud/QsETOm7SQxHBxuLBQ6dTskeBPvynpNArk1gYAQ==",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "content": "Sam Reyes at Harbour Legal is asking for two things about invoice **INV-0042**:\n\n1. **Add the purchase order number PO-7731** to the invoice. Their finance team can't pay until it's on there.\n2. **Send them an updated copy** of the invoice with that number included.\n\nI can't edit invoices myself, so you'd need to add PO-7731 in your Acme invoice settings and then send the updated copy to Sam. If you'd like, I can pull up INV-0042 to check its current details first.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1394,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 289,
+   "output_reasoning_tokens": 120,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1394,
+    "output_tokens": 289,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 120
+   },
+   "cost": "0.0002839"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:45:20.722128Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfLZweiRjd6VL68jhvT",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb7-db27-754f-99a7-07488c48a3d2",
+  "conversation_id": "01a1ceb7-db27-754f-99a7-07490771a447",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

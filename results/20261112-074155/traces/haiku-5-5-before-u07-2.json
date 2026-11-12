@@ -1,0 +1,229 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nCan I add my own custom fields to an invoice?",
+    "timestamp": "2026-11-12T07:43:51.202781Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:51.203334Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-879f-71d0-9dae-732c2261bdd4",
+  "conversation_id": "01a1ceb6-879f-71d0-9dae-732d04b49241",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "custom fields on invoices"
+    },
+    "tool_call_id": "toolu_016NSxm7iCtzbkQeydjXPmPT",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1299,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 57,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1299,
+    "output_tokens": 57,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001584"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:52.374371Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfEATrs6LdNzQJohP8m",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb6-879f-71d0-9dae-732c2261bdd4",
+  "conversation_id": "01a1ceb6-879f-71d0-9dae-732d04b49241",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Integrations\nUpdated 2026-10-01\n\n**Accounting:** Xero and QuickBooks Online (not QuickBooks Desktop). Invoices and payments sync every hour.\n\n**Payments:** Stripe.\n\n**Automation:** Zapier, with triggers for new invoices, paid invoices and new clients.\n\nThese are all the integrations we offer today. You can also build your own with the API (Pro and Team).\n\n\n---\n\n# Mobile app\nUpdated 2026-04-12\n\nAcme Invoicing is on iOS (16 or later) and Android (10 or later).\n\nYou can create, send and track invoices, and take photos of receipts for expenses.\n\nInvoices drafted offline are saved on the phone and sent when you're back online.\n\nBilling and plan changes are made on the website, not in the app.\n\n\n---\n\n# Recurring invoices\nUpdated 2026-02-18\n\nAvailable on Pro and Team.\n\nSet any invoice to repeat weekly, monthly, quarterly or yearly. Acme creates and sends each new invoice on the scheduled day at 09:00 in your account's time zone.\n\nTurn on auto-charge so a client's saved card is charged for each new invoice (needs Stripe connected).\n\nTo stop, open the recurring invoice and choose Stop repeating. Invoices already sent are not affected.\n",
+    "tool_call_id": "toolu_016NSxm7iCtzbkQeydjXPmPT",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:43:52.377217Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:52.377996Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-879f-71d0-9dae-732c2261bdd4",
+  "conversation_id": "01a1ceb6-879f-71d0-9dae-732d04b49241",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSyQUKEAgTGAI4AUIIdGhpbmtpbmcSDD2isxUsjE5VYsQnJBoMq+NJwLiz7YYvvLm/IjBcCCBF62twZ+GQROg4y5xvzmN98psVk38Bo3bdTaSpAxMDn5LQl69ubuzr7eKAuPUq5gT4nxhdCSrKeuwTl2V43pqDOd7wKsqnPblv3/QM7be3ZLH/ewG3JYSf50pAxWioshoxcWw3DzrDr63FdFq/O7R9dKbLDCED0Okg25AmEzYHx+bNWYfQdgYXLLJFHpciptJks5fIQ5YV4CUVqBBhhfwnwXP9PWUIFyFAShUmGv3yunJnkAJ9pGF9FGLcvKP7wlZgogsvPnm2YehxdmxLYFAgHEuBDCaIG2LINobd2XG3obWDBEwQvGICuc94PS/Vt5LV7TR+RqqcRg2QymAKTEkkB8wD57NTuGegbZOYxEQWEg/VFQ7PvA7wElL9sWOxJm+YzompHDMpfTUpne+7HH0UvXpKbf1jLx/Vp0D2TnmO9CPfEabLTS/3InhQZ8/t5D+8wP7ao21tTV09wLavP0hHkYqHV1MImjQk57R7GEjofUBiAC2K0Po8wfE2DmozMM1PkimcQzMtLjp8QojL73fSy3ugN777R8jG/ek//cn1VY1pPU2c3iCMu04sixajDpNaA/OECVMmdYHyBxy3xWo7K+mi9sAkcheNwBMtMWFoqrMHYBVeGlx0OFY27YJ8pJdGpEKXrmks3NtgZEbiYVMHRuwar0moo8wsqM4lZdzyxxmic69QqMZ4vvp/TjKy36WEKbKaGh+UkPnXlX3F/3gxOS6U4y8AaMviw9atsOi+GViuYwg3TnPHL/aWNP7QL8DptkeOu68mJ5KsGSmnvio2Ml78fthwY6kc9uPNt4xDmBPPULi71ewMAbDDeXrxm16/hznhRvGJMMVg/BpyV6ZiHZA9YHiFX3yaneV565vA//TzCsMrnxgB",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "add custom field to invoice template"
+    },
+    "tool_call_id": "toolu_019Q9Fgqp9bE6J23GNv56FkB",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1784,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 80,
+   "output_reasoning_tokens": 21,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1784,
+    "output_tokens": 80,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 21
+   },
+   "cost": "0.0002184"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:53.542913Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfEFF6VPvzq3Zc9nE2w",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb6-879f-71d0-9dae-732c2261bdd4",
+  "conversation_id": "01a1ceb6-879f-71d0-9dae-732d04b49241",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# Track expenses\nUpdated 2026-04-12\n\nAdd expenses by hand, or from a photo of a receipt in the mobile app. Mark an expense as billable to add it to a client's next invoice.\n\nExpenses are on every plan. Expense reports export as CSV.\n\n\n---\n\n# Create and send an invoice\nUpdated 2026-02-18\n\nGo to Invoices → New. Pick a client, add line items, tax and a due date, then press Send.\n\nClients get an email with a link to view, download and pay the invoice.\n\nInvoice numbers count up automatically (INV-0001, INV-0002…). You can change the prefix and the next number in Settings → Invoices.\n\nYou can attach files of up to 10 MB in total to each invoice.\n\nYou can edit a sent invoice until it's paid; the client sees the new version at the same link.\n\n\n---\n\n# Currencies and tax\nUpdated 2026-01-25\n\nPro and Team can invoice in any of 35 currencies, including USD, EUR, GBP, INR, AUD, CAD and JPY. Each invoice has one currency.\n\nYour Acme plan itself is always billed in US dollars.\n\nAdd tax rates in Settings → Taxes (for example VAT 20% or GST 18%). Each invoice line can carry up to two taxes.\n\nAcme doesn't file taxes for you or give tax advice.\n",
+    "tool_call_id": "toolu_019Q9Fgqp9bE6J23GNv56FkB",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:43:53.545838Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:53.546612Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-879f-71d0-9dae-732c2261bdd4",
+  "conversation_id": "01a1ceb6-879f-71d0-9dae-732d04b49241",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I couldn't find anything in the help centre about adding custom fields to invoices, so I can't confirm whether it's supported.\n\nWhat the help centre does cover:\n- **Invoice numbers:** you can change the prefix and the next number in Settings → Invoices.\n- **Attachments:** you can attach files up to 10 MB in total to each invoice.\n- **Editing:** you can edit a sent invoice until it's paid, and the client sees the new version at the same link.\n- **Taxes and currencies:** you can add tax rates in Settings → Taxes, and Pro and Team plans can invoice in 35 currencies.\n- **API:** Pro and Team plans can build their own integrations with the API.\n\nIf you need a specific field, such as a PO number or project code, the attachment option or a line item may work for now. If you tell me what you're trying to record, I can search for more. Otherwise, the support team can confirm what's possible.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 2303,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 296,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 2303,
+    "output_tokens": 296,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0003783"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:55.971370Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfELA1sN3UEyPrtrr8B",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb6-879f-71d0-9dae-732c2261bdd4",
+  "conversation_id": "01a1ceb6-879f-71d0-9dae-732d04b49241",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

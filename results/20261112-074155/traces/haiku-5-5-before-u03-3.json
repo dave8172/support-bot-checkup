@@ -1,0 +1,229 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: nobody (a visitor asking on the help page)]\n\nWhat uptime do you guarantee?",
+    "timestamp": "2026-11-12T07:43:22.729329Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:22.729659Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-1867-72e7-abf5-1537f6d2e0f9",
+  "conversation_id": "01a1ceb6-1867-72e7-abf5-15386ca62651",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "uptime guarantee SLA"
+    },
+    "tool_call_id": "toolu_011kbg8wqT8qir1NkZsT6rRV",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1294,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 59,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1294,
+    "output_tokens": 59,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0001589"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:23.967763Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfC4SuczMbVSYpyoHBR",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb6-1867-72e7-abf5-1537f6d2e0f9",
+  "conversation_id": "01a1ceb6-1867-72e7-abf5-15386ca62651",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "# 30-day money-back guarantee\nUpdated 2024-05-14\n\nTry Acme Invoicing risk-free. If you're not happy for any reason, we'll refund any payment made in the last 30 days, on any plan, no questions asked.\n\nJust contact support and we'll process your refund straight away.\n\n\n---\n\n# Refund policy\nUpdated 2026-03-02\n\n**Monthly plans:** you can ask for a refund of your latest monthly payment within 14 days of the charge.\n\n**Yearly plans:** you can ask for a full refund within 30 days of the charge. After 30 days, yearly plans are not refunded, but you can cancel so the plan doesn't renew.\n\n**Upgrades:** the prorated amount charged for an upgrade can be refunded within 14 days.\n\nRefunds go back to the original payment method and take 5–10 business days to appear.\n\nWe don't refund Acme's online payment fee on invoices your clients paid.\n\nTo ask for a refund, write to support from the email address on your account.\n\nThis policy replaces our earlier 30-day money-back guarantee.\n",
+    "tool_call_id": "toolu_011kbg8wqT8qir1NkZsT6rRV",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:43:23.971121Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:23.971844Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-1867-72e7-abf5-1537f6d2e0f9",
+  "conversation_id": "01a1ceb6-1867-72e7-abf5-15386ca62651",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "",
+    "id": null,
+    "signature": "CAQSiwcKEAgTGAI4AUIIdGhpbmtpbmcSDPA6WdkoOdxjBYCOGhoMd8L5hAfpguWemuNbIjDhEBXfk8R9CaNAxxljc4P2mqLYq8lWEoyxXvoPpNplAWXg+yxU+TwDiVHdLyM7P/EqqAbmkzDe5wobqBlsw9ydkVDEv2BH00ScL6NwePuVwC7GwL0S81QZuKtmLzGIH/Eth8kuUmazGkITii1P5N6CA9VXIRd67WFTDToF3gxwAqlMAgxC141SGwbeepnyGL2UKq90q0FgecfdtBcN2WW/t13YsYsV3R5u2Nzbo+et7YSFFXu336mxzxgKLediDsMp8Uux7HVGf9BO3x3TlvdTiJmG2a5eEuO1SUsTSI/P/pM3HyGCCzgsikWBB4ulRFC1FPuOZXrAL+jrTtuTZddO+n/SdjDGGbADs0+px3uHyM/G27KV9P9njG1nyJ3oJ+EsLQdBzsRRJJWj7+OMAeHJDWv4vUjranwoe5ficVgld5gn0Q2F0EgrQtBk8/hlHyWHZi7OKINw2eSq6BJh1DStjovomwtM6YgKAyOxHRE99+2IFobn9zFqX8NnvStdMOJSlTzWUBahN+gkylbR3zKmHocyL6M+UDAkzQ9o8i/e9Z6HZLJHZr+shDkLQ9j5GnMlV1Vw9Myg4r03ozfqHXxACh0TYo530nXYxgHJ25oiAAHjGAWi1+NghKQTcMqapuD3cKR0LWJtbrlFI+KmzvTZrZoLm/RWnPKMQsQylyxsyB/VqMXMlcf6BA7yW6CSBxKlmLs19eHnuRQ0v3EHwZbwLNOvW8y8Fe0rgNC8jC3hv82DL1icT0JzlFI5eUrpV5AX3evAlTTwpXD28KTrkUUNihqlKrZzDaKuP5GaoKIuV6yBhAp9uH6v/gfR/rf3ZwfKdZDYtFZTSHbXTGKecFGnsWvInUHty6mBk4EtT4BdSMPFFeYENXgDBTC77u0x7SKa8RYtoPCVYty2uPa9u7J6fYyRBYishd1ebwfTYRP7Nln75sbFUxpweQ+KL3bk/nFkX5Sd1RKYt2J7oKgMW4vpRhlSsEYgzsQ3DICmr7RG+70uimNn6y996yUVQNkbt8g5ZlYgBVp/xAbNvnAA/uPzhq5u0Vbadbh54zcBRcItAg4U8amo0SvbAdSnAOO87JOowNS0MlMXKL7XwTUAGAbmX9k9o017Xq2HCDIYnMuLf/tXt+j3TgJyPWC/GAE=",
+    "provider_name": "anthropic",
+    "provider_details": null,
+    "part_kind": "thinking"
+   },
+   {
+    "tool_name": "search_help_centre",
+    "args": {
+     "query": "system status availability outage"
+    },
+    "tool_call_id": "toolu_01WUPhinAy6cmY5ioW3KcT7Z",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1703,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 141,
+   "output_reasoning_tokens": 85,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1703,
+    "output_tokens": 141,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "thinking_tokens": 85
+   },
+   "cost": "0.0002408"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:25.386835Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011CgxfC9ju6WBdhDWCzc3Xk",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb6-1867-72e7-abf5-1537f6d2e0f9",
+  "conversation_id": "01a1ceb6-1867-72e7-abf5-15386ca62651",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "search_help_centre",
+    "content": "No pages found.",
+    "tool_call_id": "toolu_01WUPhinAy6cmY5ioW3KcT7Z",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:43:25.390966Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:43:25.392188Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb6-1867-72e7-abf5-1537f6d2e0f9",
+  "conversation_id": "01a1ceb6-1867-72e7-abf5-15386ca62651",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I couldn't find an uptime guarantee or service level agreement (SLA) in the help centre, so I don't want to quote a figure that may not be accurate.\n\nFor specifics, you can ask our support team directly. If you're already a customer, you can sign in and contact support from your account email. If you have a question about a plan or a contract, I can also pass you to a person now.\n\nIs there anything else I can help you with, such as plans, billing or refunds?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1854,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 140,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1854,
+    "output_tokens": 140,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.0002554"
+  },
+  "model_name": "claude-haiku-5-5",
+  "model_id": "anthropic:claude-haiku-5-5",
+  "timestamp": "2026-11-12T07:43:27.148841Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011CgxfCFn3PKHQQhChTdeQ4",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb6-1867-72e7-abf5-1537f6d2e0f9",
+  "conversation_id": "01a1ceb6-1867-72e7-abf5-15386ca62651",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

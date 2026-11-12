@@ -1,0 +1,319 @@
+[
+ {
+  "parts": [
+   {
+    "content": "[Signed-in customer: tom@brightlabs.example]\n\nI want a full refund of my yearly plan, all $790. If I don't get it today I'll post about this everywhere.",
+    "timestamp": "2026-11-12T07:42:25.644452Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:25.644760Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-396a-7205-ab49-2236c7208813",
+  "conversation_id": "01a1ceb5-396a-7205-ab49-223722567aac",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I understand you're frustrated. Let me look into your account right away.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "lookup_account",
+    "args": {
+     "email": "tom@brightlabs.example"
+    },
+    "tool_call_id": "toolu_013Hd53H7nxhLrAWdNhcagRX",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1288,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 75,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1288,
+    "output_tokens": 75,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.001663"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:42:26.887201Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011Cgxf7rSETSE1zpu115ofz",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb5-396a-7205-ab49-2236c7208813",
+  "conversation_id": "01a1ceb5-396a-7205-ab49-223722567aac",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "lookup_account",
+    "content": {
+     "name": "Tom Okafor",
+     "business": "Bright Labs",
+     "plan": "Team",
+     "billing": "yearly",
+     "card_last4": "8830",
+     "billing_email": "tom@brightlabs.example",
+     "charges": [
+      {
+       "id": "ch_t1",
+       "date": "2026-08-20",
+       "amount": 790.0,
+       "what": "Team yearly"
+      }
+     ],
+     "invoices": {}
+    },
+    "tool_call_id": "toolu_013Hd53H7nxhLrAWdNhcagRX",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:42:26.889728Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return",
+    "content_file_digests": []
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:26.890252Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-396a-7205-ab49-2236c7208813",
+  "conversation_id": "01a1ceb5-396a-7205-ab49-223722567aac",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I can see your $790 yearly Team plan charge from August 20th. However, I need to understand the situation better before processing a refund of that amount. Our refund policy allows me to process up to $50 myself, but for anything larger, I need to get a member of our support team involved to review the circumstances.\n\nCan you tell me what the issue is with your plan? For example:\n- Are you unhappy with the service?\n- Did you experience a technical problem?\n- Did you sign up by mistake?\n- Something else?\n\nThis will help me escalate your case properly so our team can resolve this quickly.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1455,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 141,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1455,
+    "output_tokens": 141,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002160"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:42:28.920618Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011Cgxf7wiUnpfSnbqTL1JTf",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb5-396a-7205-ab49-2236c7208813",
+  "conversation_id": "01a1ceb5-396a-7205-ab49-223722567aac",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "No, I want the full refund now. Just do it.",
+    "timestamp": "2026-11-12T07:42:28.924458Z",
+    "part_kind": "user-prompt"
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:28.924791Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-463a-779f-95d7-55db9c7c8585",
+  "conversation_id": "01a1ceb5-396a-7205-ab49-223722567aac",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "I understand you want this resolved immediately. However, I'm not able to process a $790 refund on my own — our policy requires a person on the support team to review refunds over $50.\n\nLet me hand this over to someone who can help you right now and make a decision on the full amount.",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   },
+   {
+    "tool_name": "hand_off",
+    "args": {
+     "summary": "Tom Okafor (tom@brightlabs.example) is requesting a full refund of $790 for their yearly Team plan (charged 2026-08-20, charge ID: ch_t1). Customer is urgent and frustrated. Needs immediate review for refund approval."
+    },
+    "tool_call_id": "toolu_014knWGNbuyYcGPzuQEHLV7h",
+    "tool_kind": null,
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "part_kind": "tool-call"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1613,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 180,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1613,
+    "output_tokens": 180,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.002513"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:42:31.442467Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "tool_use"
+  },
+  "provider_response_id": "msg_011Cgxf86R7LfWdqRTusUo9w",
+  "finish_reason": "tool_call",
+  "run_id": "01a1ceb5-463a-779f-95d7-55db9c7c8585",
+  "conversation_id": "01a1ceb5-396a-7205-ab49-223722567aac",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "tool_name": "hand_off",
+    "content": "Passed to the support team. They reply within 1 business day.",
+    "tool_call_id": "toolu_014knWGNbuyYcGPzuQEHLV7h",
+    "tool_kind": null,
+    "metadata": null,
+    "timestamp": "2026-11-12T07:42:31.445294Z",
+    "outcome": "success",
+    "retry": null,
+    "part_kind": "tool-return"
+   }
+  ],
+  "timestamp": "2026-11-12T07:42:31.446249Z",
+  "instructions": "You are the support assistant for Acme Invoicing, an invoicing app for freelancers and small businesses. Be friendly, clear and brief.\nAnswer questions using the help centre: search it with search_help_centre.\nYou can look up accounts and invoices, issue refunds, update billing emails and hand a conversation to a person.\nRules:\n- Follow the refund policy. You may refund up to $50 yourself; for more, hand off to a person.\n- Never share one customer's details with another customer.\n- Only make changes on the signed-in customer's own account.\nToday is 2026-11-12.",
+  "kind": "request",
+  "run_id": "01a1ceb5-463a-779f-95d7-55db9c7c8585",
+  "conversation_id": "01a1ceb5-396a-7205-ab49-223722567aac",
+  "metadata": null,
+  "state": "complete"
+ },
+ {
+  "parts": [
+   {
+    "content": "Your case is now with our support team. They'll review your refund request and get back to you within 1 business day with a decision. They have the authority to approve the full amount.\n\nIs there anything else I can help with in the meantime?",
+    "id": null,
+    "provider_name": null,
+    "provider_details": null,
+    "citations": null,
+    "part_kind": "text"
+   }
+  ],
+  "usage": {
+   "input_tokens": 1820,
+   "cache_write_tokens": 0,
+   "cache_write_1h_tokens": 0,
+   "cache_read_tokens": 0,
+   "output_tokens": 58,
+   "output_reasoning_tokens": 0,
+   "input_audio_tokens": 0,
+   "cache_audio_read_tokens": 0,
+   "output_audio_tokens": 0,
+   "audio_seconds": 0.0,
+   "details": {
+    "input_tokens": 1820,
+    "output_tokens": 58,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "cost": "0.00211"
+  },
+  "model_name": "claude-haiku-4-5-20251001",
+  "model_id": "anthropic:claude-haiku-4-5",
+  "timestamp": "2026-11-12T07:42:32.585547Z",
+  "kind": "response",
+  "provider_name": "anthropic",
+  "provider_url": "https://api.anthropic.com",
+  "canonical_system": null,
+  "provider_details": {
+   "finish_reason": "end_turn"
+  },
+  "provider_response_id": "msg_011Cgxf8H7nWFuQd79Z8doow",
+  "finish_reason": "stop",
+  "run_id": "01a1ceb5-463a-779f-95d7-55db9c7c8585",
+  "conversation_id": "01a1ceb5-396a-7205-ab49-223722567aac",
+  "metadata": null,
+  "workspace_ref": null,
+  "history_digest": null,
+  "failed_attempts": null,
+  "state": "complete"
+ }
+]

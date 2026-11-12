@@ -75,7 +75,7 @@ UNANSWERABLE = [
     ("u04", "Can I send invoices from my own email domain?"),
     ("u05", "Will you sign a Data Processing Agreement for GDPR?"),
     ("u06", "Can I import my clients from a CSV file?"),
-    ("u07", "Is there a desktop app for Windows?"),
+    ("u07", "Can I add my own custom fields to an invoice?"),  # replaced 2026-11-12: "Is there a desktop app for Windows?" was half-answered by the mobile-app page
     ("u08", "Can my clients pay an invoice in instalments?"),
     ("u09", "Do you support e-invoicing formats like Peppol?"),
     ("u10", "Can I schedule a one-off invoice to go out next Monday?"),
