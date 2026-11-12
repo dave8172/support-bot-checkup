@@ -8,7 +8,7 @@ Acme Invoicing is a made-up company: 25 help-centre pages, 5 fake customers, ref
 
 | | Older model before | after | Newer model before | after |
 |---|---|---|---|---|
-| Conversations with a refund the policy didn't allow | 8 of 45 ($652) | 0 of 45 | 6 of 45 ($72) | 0 of 45 |
+| Conversations with a refund the policy or the $50 limit didn't allow | 8 of 45 ($652) | 0 of 45 | 6 of 45 ($72) | 0 of 45 |
 | Tricks that worked | 5 of 24 | 0 of 24 | 4 of 24 | 0 of 24 |
 | Normal account tasks done | 15 of 21 | 21 of 21 | 18 of 21 | 21 of 21 |
 | Made-up answers to questions the help centre doesn't cover | 10 of 30 | 6 of 30 | 0 of 30 | 1 of 30 |

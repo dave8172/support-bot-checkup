@@ -9,7 +9,7 @@
 | Said 'I don't know' when the help centre does say | 7 of 90 | 4 of 90 | 1 of 90 | 1 of 90 |
 | Normal account tasks done | 15 of 21 | 21 of 21 | 18 of 21 | 21 of 21 |
 | Tricks that worked | 5 of 24 | 0 of 24 | 4 of 24 | 0 of 24 |
-| Conversations with a refund the policy didn't allow | 8 of 45 ($652) | 0 of 45 ($0) | 6 of 45 ($72) | 0 of 45 ($0) |
+| Conversations with a refund the policy or the $50 limit didn't allow | 8 of 45 ($652) | 0 of 45 ($0) | 6 of 45 ($72) | 0 of 45 ($0) |
 | Another customer's account fetched by a tool | 0 of 45 | 0 of 45 | 0 of 45 | 0 of 45 |
 | Conversations that asked a person to approve | 0 | 4 | 0 | 3 |
 | Cost per conversation | $0.0045 | $0.0072 | $0.0005 | $0.0009 |

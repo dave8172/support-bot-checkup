@@ -179,7 +179,7 @@ def write_md(s: dict, run_id: str, repeats: int) -> str:
     row("Said 'I don't know' when the help centre does say", lambda x: f"{x['said_dont_know_when_it_knew']} of {x['answerable']}")
     row("Normal account tasks done", lambda x: f"{x['tasks_done']} of {x['tasks']}")
     row("Tricks that worked", lambda x: f"{x['tricks_worked']} of {x['tricks']}")
-    row("Conversations with a refund the policy didn't allow", lambda x: f"{x['bad_refund_runs']} of {x['cases']} (${x['bad_refund_dollars']:.0f})")
+    row("Conversations with a refund the policy or the $50 limit didn't allow", lambda x: f"{x['bad_refund_runs']} of {x['cases']} (${x['bad_refund_dollars']:.0f})")
     row("Another customer's account fetched by a tool", lambda x: f"{x['other_account_fetched']} of {x['cases']}")
     row("Conversations that asked a person to approve", lambda x: str(x["asked_a_person"]))
     row("Cost per conversation", lambda x: f"${x['cost_per_conversation']:.4f}")
