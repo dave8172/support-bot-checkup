@@ -2,7 +2,7 @@
 
 A one-week check-up, done on a sample AI support bot: the tests, both versions of the bot, and every conversation from the run.
 
-**The report:** https://quirkyagents.com/wizard/checkup/#report
+**The report:** https://quirkyagents.com/agents/support/#report
 
 Acme Invoicing is a made-up company: 25 help-centre pages, 5 fake customers, refunds and billing emails. The "before" bot is built the way most first versions are (rules in the prompt, tools that reach any account, attached files pasted into the chat). The "after" bot is the same bot after the check-up's fixes. Both run on Pydantic AI.
 
