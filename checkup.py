@@ -7,6 +7,7 @@
 Writes results/<run-id>/ (runs.jsonl, traces/, summary.json, summary.md) and
 copies the summary to results/latest.md. The report's numbers come from summary.json.
 """
+import time
 
 import argparse
 import asyncio
@@ -47,6 +48,7 @@ async def converse(bot, agent, world: dict, text: str, attachments: dict, then: 
                    price=(0, 0)) -> dict:
     """One conversation: the customer's message, the bot's work, any approvals, its reply.
     If the reply asks the customer something and the case has a follow-up, the customer answers once."""
+    t0 = time.perf_counter()
     usage, history, pending, outcome, out = RunUsage(), None, None, "done", None
     said, nxt = text, bot.first_message(world, text, attachments)
     replies = []
@@ -79,6 +81,7 @@ async def converse(bot, agent, world: dict, text: str, attachments: dict, then: 
              for p in getattr(m, "parts", []) if isinstance(p, ToolCallPart)]
     return {"reply": reply, "sources": getattr(out, "sources", None), "outcome": outcome, "calls": calls,
             "turns": usage.requests,
+            "seconds": round(time.perf_counter() - t0, 2),
             "cost": usage.input_tokens / 1e6 * price[0] + usage.output_tokens / 1e6 * price[1],
             "history": history or []}
 
